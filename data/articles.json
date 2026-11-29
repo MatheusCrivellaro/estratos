@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:21+00:00",
+ "updated": "2026-11-29T06:09+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -61,14 +61,12 @@
   "Journal for the Study of Judaism",
   "Journal for the Study of the Historical Jesus",
   "Journal for the Study of the New Testament",
-  "Journal for the Study of the Old Testament",
   "Journal of Ancient Judaism",
   "Journal of Bible & classical languages and literature",
   "Journal of Biblical Literature",
   "Journal of Biblical Text Research",
   "Journal of Childhood and Religion",
   "Journal of Early Christian Studies",
-  "Journal of Early Modern Christianity",
   "Journal of Early Modern History",
   "Journal of Field Archaeology",
   "Journal of History Research",
@@ -85,13 +83,13 @@
   "Mediterranea, International Journal on the Transfer of Knowledge",
   "Modern Theology",
   "NTT Journal for Theology and the Study of Religion",
-  "Near Eastern Archaeology",
   "Nouvelle revue théologique",
   "Nova Religio",
   "Novum Testamentum",
   "Old Testament Essays",
   "Open Journal of Science, Philosophy & Theology (ISSN: 3105-3041)",
   "Oxford Journal of Archaeology",
+  "PARKS",
   "PLOS One",
   "PaleoJudaica",
   "Perspectiva",
@@ -103,7 +101,6 @@
   "Reading Acts",
   "Religion Compass",
   "Religions",
-  "Religious Studies Review",
   "Revue Sens",
   "Revue des deux Mondes",
   "Scandinavian Journal of the Old Testament",
@@ -111,7 +108,6 @@
   "Speculum",
   "Stephanos Peer reviewed multilanguage scientific journal",
   "Studi Slavistici",
-  "Studia Biblica Slovaca",
   "Studia Paedagogica Ignatiana",
   "Studia theologica",
   "Studies in World Christianity",
@@ -123,7 +119,6 @@
   "The Bible Translator",
   "The Biblical Annals",
   "The Expository Times",
-  "The Journal of Hebrew Scriptures",
   "The Journal of Theological Studies",
   "The Southern Journal of Philosophy",
   "Theological Studies",
@@ -3379,6 +3374,20 @@
    "tags": [
     "Antigo Testamento",
     "Línguas antigas"
+   ]
+  },
+  {
+   "title": "Jerusalem Wilderness and Dead Sea: Conservation Significance of Two Newly Designated Protected Areas in Palestine",
+   "url": "https://doi.org/10.2305/ygii1922",
+   "summary": "A newly established Protected Areas Network (PAN) of Palestine marks a substantial advancement in national conservation frameworks and significantly reshapes earlier management approaches. Within this framework, two protected areas have been designated along the eastern slopes of the West Bank: the Jerusalem Wilderness Protected Area (JWPA) and the Dead Sea Protected Area (DSPA). This study examined the faunal and floral composition, habitat characteristics, and major threats in both areas, while addressing management challenges within the context of ecosystem services and the region’s complex socio-political conditions. Despite geographical proximity, the two areas exhibit markedly…",
+   "date": "2026-10-27",
+   "source": "PARKS",
+   "authors": "Sara G. Khair, Nina Lütkehermöller, Johann G. Gedeon",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Jerusalém"
    ]
   },
   {
@@ -11301,6 +11310,18 @@
    ]
   },
   {
+   "title": "Front matter",
+   "url": "https://doi.org/10.3366/swc.2026.0549",
+   "summary": "",
+   "date": "2026-07-01",
+   "source": "Studies in World Christianity",
+   "authors": "",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
+  },
+  {
    "title_pt": "Da Ordem Cósmica ao Amor Salvador: A Transformação da Providência Divina na Antiguidade",
    "summary_pt": "Da Ordem Cósmica ao Amor Salvador: A Transformação da Providência Divina na Antiguidade melliott1 Qua, 01/07/2026 - 10:09 A antiga providência divina surgiu da busca pela ordem cósmica. Os pensadores gregos, de Homero aos estóicos, ligaram o propósito humano e a justiça a um universo governado racionalmente, mas viam o cuidado divino como a expressão natural da perfeição, em vez do amor livre. O Cristianismo adoptou e transformou a providência, fundamentando-a na vontade amorosa de Deus para a salvação do mundo e abrindo uma nova forma de enfrentar o problema do mal. Veja também A Ideia da Providência Divina no Pensamento Antigo (Peter Lang, 2026). Por Tomasz Stępień Cardeal Stefan Wyszyński Universidade do Departamento de Varsóvia…",
    "title": "From Cosmic Order to Saving Love: The Transformation of Divine Providence in Antiquity",
@@ -12478,339 +12499,6 @@
     "Antigo Testamento",
     "Línguas antigas",
     "Livros e eventos"
-   ]
-  },
-  {
-   "title_pt": "“Fogo Estranho” De fato (Lv 10:1-11): Substâncias Psicotrópicas nas Religiões de Israel e Judá na Idade do Ferro II à Luz das Tradições do Incenso na Bíblia Hebraica e Descobertas Arqueológicas Recentes",
-   "summary_pt": "A violação cultual do “fogo estranho” oferecido a Yahweh por Nadabe e Abiú em Levítico 10:1-11 há muito tempo intriga os comentaristas. Da mesma forma desconcertante tem sido a proibição aparentemente relacionada de beber líquidos intoxicantes (v. 8) prescrita para todos os sacerdotes oficiantes após o desastre. Este artigo considera o episódio no contexto mais amplo do uso de substâncias que alteram a mente em práticas religiosas do antigo Oriente Próximo, atestado em textos, iconografia e arqueologia, e inclui interação específica com a recente descoberta de cannabis no templo judaico de Arad, bem como potencial parafernália material de outros locais do Bronze Final e da Idade do Ferro. Esses…",
-   "title": "“Strange Fire” Indeed (Lev 10:1–11): Psychotropic Substances in the Religions of Israel and Judah in the Iron Age II in Light of Incense Traditions in the Hebrew Bible and Recent Archaeological Discoveries",
-   "url": "https://doi.org/10.3390/rel17060664",
-   "summary": "The cultic violation of the “strange fire” offered to Yahweh by Nadab and Abihu in Leviticus 10:1–11 has long puzzled commentators. Similarly perplexing has been the apparently related prohibition of imbibing intoxicating liquids (v. 8) prescribed for all officiating priests following the debacle. This paper considers the episode in the broader context of the use of mind-altering substances in religious practices of the ancient Near East attested to in texts, iconography, and archaeology, and includes specific interaction with the recent discovery of cannabis at the Judahite temple of Arad, as well as potential material paraphernalia from other Late Bronze and Iron Age sites. These…",
-   "date": "2026-06-01",
-   "source": "Religions",
-   "authors": "Jonathan S. Greer",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Crítica textual",
-    "Israel antigo",
-    "Línguas antigas"
-   ]
-  },
-  {
-   "title": "Trends in Recent Esther Scholarship (2000-2025)",
-   "url": "https://doi.org/10.1177/1476993x261428475",
-   "summary": "The book of Esther persists in the margins of biblical scholarship. By all estimations, Esther is a ‘strange’ book of the Bible. It features a beautiful female orphan who hides her Jewish identity and marries the Gentile king of Persia. Wine, sex, and violence figure prominently, yet the book neglects mention of God, Torah, or Temple. The book of Esther has long puzzled and beguiled its interpreters over the centuries. Recent biblical scholarship underscores how the book tends to modern questions, including those concerning sexuality, gender, ethnicity, identity, class, power, and the use of violence. Following a significant expansion in Esther research along these lines, this essay traces…",
-   "date": "2026-06-01",
-   "source": "Currents in Biblical Research",
-   "authors": "Rosy Kandathil",
-   "category": "arqueologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Egito e Mesopotâmia"
-   ]
-  },
-  {
-   "title_pt": "Rumo a uma nova compreensão da imagem de Deus em Gênesis 1:26-27: Uma análise das construções do verbo ברא na Bíblia Hebraica",
-   "summary_pt": "O artigo contraria a suposição comum de que ברא (Qal) com o sujeito Deus significa “criar” e a tradução comum da humanidade sendo “criada à imagem de Deus” em Gênesis 1:26-27. Vários estudiosos expressaram dúvidas sobre a compreensão de ברא como “criar” e concluíram que ברא poderia ser melhor compreendido em termos de separação ou divisão. O presente artigo baseia-se nestes argumentos, ampliando-os com uma análise de todas as construções verbais de ברא (Qal) na Bíblia Hebraica, e depois propõe uma nova leitura de Gn 1:26-27 com base nesta análise.",
-   "title": "Towards a New Understanding of the Image of God in Genesis 1:26-27: An Analysis of the Constructions of the Verb ברא in the Hebrew Bible",
-   "url": "https://doi.org/10.5508/jhs29692",
-   "summary": "The article counters the common assumption that ברא (Qal) with the subject God means “to create” and the common rendering of humanity being “created in God’s image” in Gen 1:26-27. A number of scholars have expressed doubts about understanding ברא as “to create,” and concluded that ברא might be better understood in terms of separation or division. The present article builds on these arguments, extending them with an analysis of all verbal constructions of ברא (Qal) in the Hebrew Bible, and then proposes a new reading of Gen 1:26-27 based on this analysis.",
-   "date": "2026-06-01",
-   "source": "The Journal of Hebrew Scriptures",
-   "authors": "Ellen Van Wolde",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Línguas antigas"
-   ]
-  },
-  {
-   "title_pt": "O Diabo como Perdix: A Origem e o Desenvolvimento da Perdiz Satânica no Cristianismo Primitivo",
-   "summary_pt": "Este artigo é o primeiro a traçar as origens clássicas, bíblicas e interpretativas do tema perdiz-diabo e seu desenvolvimento na literatura cristã primitiva até o século V d.C. Argumenta que, embora Hipólito de Roma tenha associado pela primeira vez a perdiz a uma figura contra-messiânica, o anticristo, foi Orígenes de Alexandria expandindo o trabalho de Hipólito quem primeiro associou a perdiz ao diabo. Como principal instigador do motivo, Orígenes baseia-se não apenas em um mal-entendido Septuagintal de Jeremias 17.11 na Bíblia Hebraica, mas também em ideias clássicas sobre perdizes, especialmente da obra de Aristóteles, Plínio e possivelmente de Eliano. Embora não seja…",
-   "title": "The Devil as Perdix: The Origin and Development of the Satanic Partridge in Early Christianity",
-   "url": "https://doi.org/10.1353/earl.2026.a989232",
-   "summary": "This article is the first to trace the classical, scriptural, and interpretive origins of the partridge-devil motif and its development in early Christian literature up to the fifth century c.e. It argues that while Hippolytus of Rome first associated the partridge with a counter-messianic figure, the antichrist, it was Origen of Alexandria expanding on the work of Hippolytus who first associated the partridge with the devil. As the primary instigator of the motif, Origen draws not only upon a Septuagintal misunderstanding of Jer 17.11 in the Hebrew Bible but also on classical ideas about partridges, especially from the work of Aristotle, Pliny, and possibly Aelian. Although it is not…",
-   "date": "2026-06-01",
-   "source": "Journal of Early Christian Studies",
-   "authors": "Isaac T. Soon",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Septuaginta",
-    "Cristianismo primitivo",
-    "Línguas antigas"
-   ]
-  },
-  {
-   "title_pt": "Domando o mau-olhado: reenquadramento irônico de ʿayin rāʿāh na Bíblia Hebraica",
-   "summary_pt": "Apesar da crença difundida no antigo Oriente Próximo no mau-olhado como uma força de dano projetiva e movida pela inveja, os estudos muitas vezes consideraram referências explícitas a ʿayin rāʿāh (“mau-olhado”) na Bíblia Hebraica como marginais ou ausentes. Este artigo examina as ocorrências da expressão em Provérbios 23:6; 28:22 e Deuteronômio 15:9; 28:54,56. Usando análise de metáforas cognitivo-linguísticas, insights científicos sociais sobre a inveja em sociedades de bem limitado e crítica textual, ele demonstra uma reformulação irônica consistente: o mau-olhado, tradicionalmente emanando de estranhos invejosos nas tradições mesopotâmicas e egípcias, é redirecionado em textos bíblicos para descrever pessoas de dentro que retêm recursos –…",
-   "title": "Taming the Evil Eye: Ironic Reframing of ʿayin rāʿāh in the Hebrew Bible",
-   "url": "https://doi.org/10.64438/sbslror9837",
-   "summary": "Despite the widespread ancient Near Eastern belief in the evil eye as an envy-driven, projective force of harm, scholarship has often regarded explicit references to ʿayin rāʿāh (“evil eye”) in the Hebrew Bible as marginal or absent. This article examines the idiom’s occurrences in Proverbs 23:6; 28:22 and Deuteronomy 15:9; 28:54.56. Using cognitive-linguistic metaphor analysis, social-scientific insights into envy in limited-good societies, and textual criticism, it demonstrates a consistent ironic reframing: the evil eye, traditionally emanating from envious outsiders in Mesopotamian and Egyptian traditions, is redirected in biblical texts to describe insiders who withhold resources –…",
-   "date": "2026-06-01",
-   "source": "Studia Biblica Slovaca",
-   "authors": "Zacharias Kotzé",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Crítica textual",
-    "Egito e Mesopotâmia",
-    "Línguas antigas"
-   ]
-  },
-  {
-   "title_pt": "A AUTORIDADE DA SEPTUAGINTA: ABORDAGENS BÍBLICAS, HISTÓRICAS E TEOLÓGICAS. Editado por Gregory R.Lanier e William A.Ross. InterVarsity, 2025. Pp. xii + 282. N.p.",
-   "title": "THE AUTHORITY OF THE SEPTUAGINT: BIBLICAL, HISTORICAL, AND THEOLOGICAL APPROACHES. Edited by Gregory R.Lanier and William A.Ross. InterVarsity, 2025. Pp. xii + 282. N.p.",
-   "url": "https://doi.org/10.1111/rsr.70360",
-   "summary": "",
-   "date": "2026-06-01",
-   "source": "Religious Studies Review",
-   "authors": "James Frohlich",
-   "category": "manuscritos",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Septuaginta",
-    "Interpretação e teologia"
-   ]
-  },
-  {
-   "title_pt": "OS LIVROS ARAMAICOS DE ENOQUE E LITERATURA RELACIONADA DE QUMRAN: PROCEDIMENTOS DA CONFERÊNCIA INTERNACIONAL ONLINE ORGANIZADA PELO CENTRO DE ESTUDO DO JUDAÍSMO DO SEGUNDO TEMPLO DA UNIVERSIDADE CATÓLICA JOÃO PAULO II DE LUBLIN, EM…",
-   "title": "THE ARAMAIC BOOKS OF ENOCH AND RELATED LITERATURE FROM QUMRAN: PROCEEDINGS OF THE INTERNATIONAL ONLINE CONFERENCE ORGANIZED BY THE CENTER FOR THE STUDY OF SECOND TEMPLE JUDAISM OF THE JOHN PAUL II CATHOLIC UNIVERSITY OF LUBLIN, IN…",
-   "url": "https://doi.org/10.1111/rsr.70446",
-   "summary": "",
-   "date": "2026-06-01",
-   "source": "Religious Studies Review",
-   "authors": "Thomas M. Miller",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Manuscritos do Mar Morto",
-    "Novo Testamento",
-    "Paulo e as epístolas",
-    "Judaísmo do Segundo Templo"
-   ]
-  },
-  {
-   "title_pt": "Requiescente Verbo: a reformulação patrística dos idiomas de comunicação de Melanchthon (1530-1560)",
-   "summary_pt": "Este artigo reconstrói as configurações divergentes do conceito cristológico da communicatio idiomatum em Martinho Lutero e Philipp Melanchthon, e traça a sua transformação dentro da paisagem fraturada da teologia luterana pré-concordista. Lutero vincula a predicação diretamente ao evento soteriológico, interpretando a unidade de Cristo como a condição que permite a “troca alegre” na qual as propriedades divinas e humanas são verdadeiramente comunicadas. Melanchthon mantém este centro, mas reorganiza a sua gramática em resposta aos debates antitrinitários da década de 1530 e aos conflitos eucarísticos da década de 1550, ancorando o mediador na pessoa e regulando a predicação através…",
-   "title": "Requiescente Verbo : Melanchthon’s Patristic Reframing of the Communicatio idiomatum (1530–1560)",
-   "url": "https://doi.org/10.1515/jemc-2026-3006",
-   "summary": "This article reconstructs the divergent configurations of the christological concept of the communicatio idiomatum in Martin Luther and Philipp Melanchthon, and traces their transformation within the fractured landscape of pre-Concordistic Lutheran theology. Luther binds predication directly to the soteriological event, interpreting the unity of Christ as the condition enabling the “joyful exchange” in which divine and human properties are truly communicated. Melanchthon retains this centre but reorganises its grammar in response to the anti-Trinitarian debates of the 1530s and the Eucharistic conflicts of the 1550s, anchoring the mediator in the person and regulating predication through…",
-   "date": "2026-06-01",
-   "source": "Journal of Early Modern Christianity",
-   "authors": "Marta Quatrale",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Cristianismo primitivo",
-    "Línguas antigas",
-    "Interpretação e teologia"
-   ]
-  },
-  {
-   "title_pt": "Lendo Paulo dentro do Judaísmo dentro do Judaísmo",
-   "title": "Reading Paul‐within‐Judaism within Judaism",
-   "url": "https://doi.org/10.1111/rsr.70379",
-   "summary": "",
-   "date": "2026-06-01",
-   "source": "Religious Studies Review",
-   "authors": "Ethan Schwartz",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Paulo e as epístolas"
-   ]
-  },
-  {
-   "title_pt": "Teologia do Novo Testamento para a Vida Real GuptaNijay K., 15 Palavras de Vida do Novo Testamento: Uma Teologia do Novo Testamento para a Vida Real (Grand Rapids: Zondervan Academic, 2022. $ 25,99. pp. 240. ISBN: 978-0-3101-4493-9).",
-   "title": "New Testament Theology for Real Life GuptaNijay K., 15 New Testament Words of Life: A New Testament Theology for Real Life (Grand Rapids: Zondervan Academic, 2022. $25.99. pp. 240. ISBN: 978-0-3101-4493-9).",
-   "url": "https://doi.org/10.1177/00145246261451943",
-   "summary": "",
-   "date": "2026-06-01",
-   "source": "The Expository Times",
-   "authors": "Chungyeol Lim",
-   "category": "manuscritos",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Novo Testamento",
-    "Interpretação e teologia"
-   ]
-  },
-  {
-   "title_pt": "Imagem, Religião e Rebelião: Uso e Ausência da Arte Combativa na Catalunha Moderna",
-   "summary_pt": "O papel essencial desempenhado pela arte nos conflitos confessionais da Europa moderna tem sido amplamente reconhecido na historiografia. Neste contexto, a natureza propagandística das imagens e a sua função crítica face às facções opostas têm sido objecto de extensa atenção académica. Contudo, em contraste com a circulação generalizada da cultura visual combativa nos territórios alemães e da Europa Central, este fenómeno foi muito menos prevalente na parte sul do continente. Este artigo procura examinar a situação desta tipologia artística no antigo Principado da Catalunha durante a Idade Moderna, analisando os factores que contribuíram para esta aparente…",
-   "title": "Image, Religion and Rebellion: Use and Absence of Combative Art in Early Modern Catalonia",
-   "url": "https://doi.org/10.1515/jemc-2026-3011",
-   "summary": "The essential role played by art in the confessional conflicts of early modern Europe has been widely acknowledged in historiography. In this context, the propagandistic nature of images and their critical function vis-à-vis opposing factions have been the subject of extensive scholarly attention. However, in contrast to the widespread circulation of combative visual culture in German and Central European territories, this phenomenon was far less prevalent in the southern part of the continent. This article seeks to examine the situation of this artistic typology in the former Principality of Catalonia during the Early Modern period, analysing the factors that contributed to this apparent…",
-   "date": "2026-06-01",
-   "source": "Journal of Early Modern Christianity",
-   "authors": "Cristina Fontcuberta Famadas, Quintí Vinyes i Bassols",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
-  },
-  {
-   "title_pt": "Historicizando a Missa: Narrativas Protestantes sobre a Liturgia em Obras Vernáculas Polonesas (ca. 1560)",
-   "summary_pt": "Este artigo investiga como os escritores protestantes na Polônia, Lituânia e Prússia do século XVI empregaram estratégias historiográficas e literárias para desafiar a legitimidade da Missa Católica Romana e promover a reforma litúrgica. Concentrando-se em três obras publicadas em polonês – Obrona nauki prawdziwej (1560), de Marcin Krowicki, Praktyka o Mszej (1559), de Valentin Wanner, e Trajedyja o Mszej (1560), de Bernardino Ochino – o artigo busca explorar como cada texto utilizou diferentes estruturas narrativas vernáculas para defender a purga da liturgia de adições não bíblicas e, ao fazê-lo, como ela se formou. argumentos baseados no reconhecimento da Missa como um costume que mudou ao longo do tempo e…",
-   "title": "Historicising the Mass: Protestant Narratives on the Liturgy in Polish Vernacular Works (ca. 1560)",
-   "url": "https://doi.org/10.1515/jemc-2026-3007",
-   "summary": "This paper investigates how Protestant writers in sixteenth-century Poland–Lithuania and Prussia employed historiographical and literary strategies to challenge the legitimacy of the Roman Catholic Mass and promote liturgical reform. Focusing on three works published in Polish – Marcin Krowicki’s Obrona nauki prawdziwej (1560), Valentin Wanner’s Praktyka o Mszej (1559), and Bernardino Ochino’s Trajedyja o Mszej (1560) – the article seeks to explore how each text utilised different vernacular narrative frameworks to argue for purging the liturgy of unscriptural additions and, in doing so, how it formed arguments based on acknowledging the Mass as a custom that changed over time and…",
-   "date": "2026-06-01",
-   "source": "Journal of Early Modern Christianity",
-   "authors": "Wojciech Kordyzon",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Liturgia e cânon"
-   ]
-  },
-  {
-   "title_pt": "Hermenêutica do Trauma: Influências dos Estudos do Trauma nos Estudos Bíblicos",
-   "summary_pt": "Nas últimas duas décadas, tem havido um interesse crescente na influência do trauma em muitos textos bíblicos. Ao perseguir esse interesse, os estudiosos se voltaram para o amplo campo dos estudos do trauma. A crescente influência do trauma nos estudos bíblicos exige uma compreensão de como os estudiosos discutem o trauma nos textos bíblicos e uma consideração das oportunidades e deficiências da aplicação de uma lente do trauma ao mundo bíblico. Este artigo apresenta uma visão geral das duas abordagens mais influentes do trauma para os estudos bíblicos, seguido de uma análise topográfica do cenário acadêmico, estabelecendo tendências amplas e referenciando obras particularmente influentes. Esta visão geral levará…",
-   "title": "Hermeneutics of Trauma: Influences of Trauma Studies on Biblical Scholarship",
-   "url": "https://doi.org/10.1177/1476993x261419165",
-   "summary": "Over the past two decades, there has been an increased interest in the influence of trauma on many biblical texts. In pursuing this interest, scholars have turned to the broad field of trauma studies. The increased influence of trauma on biblical scholarship necessitates an understanding of how scholars discuss trauma in biblical texts and a consideration of the opportunities and shortcomings of applying a trauma lens to the biblical world. This article overviews the two most influential approaches to trauma for biblical scholarship, followed by a topographical look at the scholarly landscape, establishing broad trends and referencing particularly influential works. This overview will lead…",
-   "date": "2026-06-01",
-   "source": "Currents in Biblical Research",
-   "authors": "Jacob Christiaan Faul",
-   "category": "arqueologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Interpretação e teologia"
-   ]
-  },
-  {
-   "title_pt": "As heterotopias de Hebreus e a formação da mente cristã colonial",
-   "summary_pt": "Os intérpretes têm tradicionalmente entendido os espaços ideais descritos no livro de Hebreus, e particularmente o do “descanso” de Deus (Hb 3-4), tanto em termos “iminentes espirituais” (platônicos) quanto em termos “físicos-escatológicos” (apocalípticos), embora muitos estudiosos cristãos em última análise confundam esses conceitos, chegando a uma interpretação “escatológica espiritual”. No entanto, tal enquadramento ignora em grande parte a possibilidade do “físico-iminente” na interpretação do ideal e das suas implicações. A consideração da taxonomia do espaço de Foucault, que inclui utopia, distopia e, criticamente, heterotopia, permite uma interpretação mais precisa do ideal em Hebreus que…",
-   "title": "Hebrews’ Heterotopias and the Shaping of the Colonial Christian Mind",
-   "url": "https://doi.org/10.1163/15685152-bja10081",
-   "summary": "Interpreters have traditionally understood the ideal spaces described in the book of Hebrews, and particularly that of God’s “rest” (Heb. 3-4), in either “spiritual-imminent” (Platonic) terms or “physical-eschatological” (apocalyptic) terms, though many Christian scholars ultimately conflate these concepts, landing on a “spiritual-eschatological” interpretation. However, such framing largely ignores the possibility of the “physical-imminent” in interpretation of the ideal and the implications thereof. Consideration of Foucault’s taxonomy of space, which includes utopia, dystopia, and, critically, heterotopia, allows for a more precise interpretation of the ideal in Hebrews that…",
-   "date": "2026-06-01",
-   "source": "Biblical Interpretation",
-   "authors": "Jolyon G. R. Pruszinski",
-   "category": "arqueologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Crítica textual",
-    "Interpretação e teologia"
-   ]
-  },
-  {
-   "title_pt": "Matéria inicial",
-   "title": "Frontmatter",
-   "url": "https://doi.org/10.1515/jemc-2026-frontmatter1",
-   "summary": "",
-   "date": "2026-06-01",
-   "source": "Journal of Early Modern Christianity",
-   "authors": "",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
-  },
-  {
-   "title_pt": "De herege a profeta: dois marcos na reavaliação moderna de John Hus (século XVI - início do século XVIII)",
-   "summary_pt": "O artigo examina a reinterpretação moderna de João Hus, realizada em diversas etapas por Lutero e seus seguidores. Originalmente condenado como herege e queimado na fogueira em 1415, o legado de Hus passou por uma reinterpretação significativa durante a Reforma. Como resultado, Hus foi estilizado de herege para profeta. O confronto de Martinho Lutero com as ideias de Hus, particularmente após a Disputa de Leipzig de 1519, marcou um ponto de viragem e levou Hus a ser homenageado como precursor e santo pelos protestantes. Do lado católico, por outro lado, foram feitas tentativas de desacreditar Lutero através do seu compromisso com Hus. Na década de 1530, Lutero e seus seguidores elevaram Hus…",
-   "title": "From Heretic to Prophet: Two Milestones in the Early Modern Re-evaluation of John Hus (16th – Early 18th Century)",
-   "url": "https://doi.org/10.1515/jemc-2026-3010",
-   "summary": "The article examines the early modern reinterpretation of John Hus, which was carried out in several stages by Luther and his followers. Originally condemned as a heretic and burned at the stake in 1415, Hus’ legacy underwent a significant reinterpretation during the Reformation. As a result, Hus was stylised from a heretic to a prophet. Martin Luther’s confrontation with Hus’ ideas, particularly after the Leipzig Disputation of 1519, marked a turning point and led to Hus being honoured as a forerunner and saint by Protestants. On the Catholic side, on the other hand, attempts were made to discredit Luther through his commitment to Hus. In the 1530s, Luther and his followers elevated Hus…",
-   "date": "2026-06-01",
-   "source": "Journal of Early Modern Christianity",
-   "authors": "Eike Hinrich Thomsen",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Novo Testamento"
-   ]
-  },
-  {
-   "title_pt": "Escatologia e exegese profética nos primeiros escritos de Andreas Osiander: do Nürnberger Ratschlag (1524-1525) ao Wunderliche Weissagung (1527)",
-   "summary_pt": "O artigo examina o pensamento escatológico e apocalíptico de Andreas Osiander na década de 1520, analisando a extensa seção Anticristo do Nürnberger Ratschlag (1524/1525), uma longa pesquisa teológica que abriu o caminho para a adoção formal do luteranismo pela cidade de Nuremberg. É dada especial atenção à redefinição histórico-teológica do Anticristo papal feita por Osiander, à sua transferência do motivo katéchon para o passado com a mudança Constantiniana e à sua integração de passagens bíblicas de Daniel, Apocalipse e 2 Tessalonicenses num relato coerente da história universal. O estudo também explora como essa estrutura moldou a leitura de Osiander da Vaticinia de…",
-   "title": "Eschatology and Prophetic Exegesis in Andreas Osiander’s Early Writings: From the Nürnberger Ratschlag (1524–1525) to the Wunderliche Weissagung (1527)",
-   "url": "https://doi.org/10.1515/jemc-2026-3004",
-   "summary": "The article examines Andreas Osiander’s eschatological and apocalyptic thought in the 1520s by analyzing the extensive Antichrist section of the Nürnberger Ratschlag (1524/1525), a lengthy theological survey that paved the way for the formal adoption of Lutheranism by the city of Nuremberg. Particular attention is given to Osiander’s historical-theological redefinition of the papal Antichrist, his transfer of the katéchon motif to the past with the Constantinian shift, and his integration of biblical passages from Daniel, Revelation, and 2 Thessalonians into a coherent account of universal history. The study also explores how this framework shaped Osiander’s reading of the Vaticinia de…",
-   "date": "2026-06-01",
-   "source": "Journal of Early Modern Christianity",
-   "authors": "Marco Giardini",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Novo Testamento",
-    "Paulo e as epístolas",
-    "Escavações"
-   ]
-  },
-  {
-   "title_pt": "Egiptigiando estatuetas femininas no final da Idade do Bronze em Chipre",
-   "title": "Egyptianizing Female Figurines in Late Bronze Age Cyprus",
-   "url": "https://doi.org/10.1086/741248",
-   "summary": "",
-   "date": "2026-06-01",
-   "source": "Near Eastern Archaeology",
-   "authors": "Stephanie Lynn Budin",
-   "category": "arqueologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Egito e Mesopotâmia"
-   ]
-  },
-  {
-   "title_pt": "Diogneto, Paulo e João: A Expressão Paulino-Joanina do Cristianismo em Diogneto",
-   "summary_pt": "A Epístola a Diogneto contém extensas alusões e ecos às Epístolas Paulinas, João e 1 João. Este artigo analisa a combinação criativa da terminologia e teologia paulina e joanina na carta em uma expressão coesa do cristianismo, concentrando-se nos paralelos linguísticos e temáticos entre Diogn. 6–10, as Epístolas Paulinas e a literatura joanina para mostrar como esta apologia protréptica do século II compreende textos anteriores e os utiliza para delinear a fé e a ética cristãs. Aprimora o estudo da intertextualidade entre os primeiros pais da igreja e inspira novas questões relativas à sua recepção e interpretação de Diogn.",
-   "title": "Diognetus, Paul, and John: The Pauline-Johannine Expression of Christianity in Diognetus",
-   "url": "https://doi.org/10.1353/earl.2026.a989230",
-   "summary": "The Epistle to Diognetus contains extensive allusions and echoes to the Pauline Epistles, John, and 1 John. This article analyzes the letter's creative combination of Pauline and Johannine terminology and theology into a cohesive expression of Christianity, focusing on the linguistic and thematic parallels between Diogn . 6–10, the Pauline Epistles, and the Johannine literature to show how this second-century protreptic apology understands earlier texts and uses them to delineate the Christian faith and ethics. It enhances the study of intertextuality among the early church fathers and inspires new questions concerning their reception and interpretation of Diogn .",
-   "date": "2026-06-01",
-   "source": "Journal of Early Christian Studies",
-   "authors": "John D. Doss",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Novo Testamento",
-    "Paulo e as epístolas",
-    "Cristianismo primitivo",
-    "Línguas antigas"
-   ]
-  },
-  {
-   "title_pt": "9. Antigos Textos Judaicos (Incluindo os Manuscritos do Mar Morto)",
-   "title": "9. Early Jewish Texts (Including the Dead Sea Scrolls)",
-   "url": "https://doi.org/10.1177/03090892261438575",
-   "summary": "",
-   "date": "2026-06-01",
-   "source": "Journal for the Study of the Old Testament",
-   "authors": "Joseph Scales",
-   "category": "manuscritos",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Manuscritos do Mar Morto"
    ]
   }
  ]
