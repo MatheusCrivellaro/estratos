@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:44+00:00",
+ "updated": "2026-11-30T06:49+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -74,6 +74,7 @@
   "Journal of Mediterranean Archaeology",
   "Judaica. Neue digitale Folge",
   "Karanos. Bulletin of Ancient Macedonian Studies",
+  "Karto-Teka Gdańska",
   "Khoa Học Công Giáo và Đời Sống",
   "Live Science",
   "Logos et Praxis",
@@ -123,7 +124,6 @@
   "The Southern Journal of Philosophy",
   "Theological Studies",
   "Theology and the World",
-  "Theology in Scotland",
   "Trio",
   "Tyndale House",
   "Verbum Vitae",
@@ -133,6 +133,17 @@
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "What Animals Teach Us About Families",
+   "url": "https://www.ancientjewreview.com/read/2026/11/30/what-animals-teach-us-about-families",
+   "summary": "Berkowitz’s book traces four separate biblical laws whose observance depends on animal family-relationships: the prohibition against cooking a kid in its mother’s milk; the edict that one must not separate a newborn animal from its mother for the first week; the prohibition against slaughtering an animal and its parent on the same day; and a law over which much ink has been spilled, which requires a person to send away a mother bird before taking her eggs.",
+   "date": "2026-11-30",
+   "source": "Ancient Jew Review",
+   "category": "historia",
+   "kind": "revista",
+   "peer": false,
+   "tags": []
+  },
   {
    "title": "The Relevance of Memory Studies and Pepsi Machines to the Historical Jesus",
    "url": "https://ehrmanblog.org/the-relevance-of-memory-studies-and-pepsi-machines-to-the-historical-jesus/",
@@ -2896,6 +2907,18 @@
     "Cristianismo primitivo",
     "Livros e eventos"
    ]
+  },
+  {
+   "title": "Front matter",
+   "url": "https://doi.org/10.3366/swc.2026.0562",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "Studies in World Christianity",
+   "authors": "",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
   },
   {
    "title": "Editorial: Yale-Edinburgh Conference in São Paulo: Christianity, Democracy and Nationalism",
@@ -10130,6 +10153,21 @@
    ]
   },
   {
+   "title": "Konflikt jako stały aspekt rzeczywistości, w której powstawała Biblia hebrajska: kilka uwag historycznych o prowincji Jehud w epoce perskiej Conflict as a Constant Aspect of the Reality in which the Hebrew Bible Was Created: Some…",
+   "url": "https://doi.org/10.26881/kg.2026.1.01",
+   "summary": "Artykuł omawia różne konflikty, jakie zachodziły w prowincji Jehud w epoce perskiej. Konflikty pomiędzy mieszkańcami prowincji a ich sąsiadami, oraz napięcia między różnymi grupami wewnątrz prowincji, w tym zwłaszcza religijnymi, rysują się jako ważny i stały aspekt tamtych czasów. Tekst stawia hipotezę, że ówczesne konflikty stanowiły ten aspekt rzeczywistości historycznej, który w ogromnym stopniu wpływał na autorów Biblii hebrajskiej w epoce perskiej. Konkluzją tekstu jest twierdzenie, że bez wiedzy o rzeczywistości historycznej, tutaj ilustrowanej konfliktami, nie da się właściwie zinterpretować oryginalnego tekstu Biblii.",
+   "date": "2026-08-13",
+   "source": "Karto-Teka Gdańska",
+   "authors": "Łukasz Niesiołowski-Spanò",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Antigo Testamento",
+    "Línguas antigas"
+   ]
+  },
+  {
    "title_pt": "Lucas usou fontes para sua história de Paulo, mas não aquelas que você pensa",
    "summary_pt": "Lucas usou fontes para sua história de Paulo, mas não aquelas que você pensa melliott1 Qua, 12/08/2026 - 09:34 O relato de Lucas sobre Paulo em Atos é melhor entendido como baseado em múltiplas fontes de testemunhas oculares dentro do círculo paulino, em vez de nas cartas de Paulo ou na companhia constante de Lucas com Paulo. Barnabé, Silas e possivelmente Timóteo forneceram informações sobre diferentes estágios do ministério de Paulo, ao passo que o próprio Lucas se tornou testemunha ocular apenas durante os últimos anos de Paulo. Veja também O Enigma de Paulo em Atos: Uma Interpretação Histórica e Linguística (Routledge, 2026). Por Nathan Nadeau Seminário Batista de Toronto McMaster Divinity College Research Fellow Agosto de 2026 Introdução e comentários sobre Atos…",
    "title": "Luke Used Sources for His Story of Paul, but Not the Ones You Think",
@@ -11337,18 +11375,6 @@
    ]
   },
   {
-   "title": "Front matter",
-   "url": "https://doi.org/10.3366/swc.2026.0549",
-   "summary": "",
-   "date": "2026-07-01",
-   "source": "Studies in World Christianity",
-   "authors": "",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
-  },
-  {
    "title_pt": "Da Ordem Cósmica ao Amor Salvador: A Transformação da Providência Divina na Antiguidade",
    "summary_pt": "Da Ordem Cósmica ao Amor Salvador: A Transformação da Providência Divina na Antiguidade melliott1 Qua, 01/07/2026 - 10:09 A antiga providência divina surgiu da busca pela ordem cósmica. Os pensadores gregos, de Homero aos estóicos, ligaram o propósito humano e a justiça a um universo governado racionalmente, mas viam o cuidado divino como a expressão natural da perfeição, em vez do amor livre. O Cristianismo adoptou e transformou a providência, fundamentando-a na vontade amorosa de Deus para a salvação do mundo e abrindo uma nova forma de enfrentar o problema do mal. Veja também A Ideia da Providência Divina no Pensamento Antigo (Peter Lang, 2026). Por Tomasz Stępień Cardeal Stefan Wyszyński Universidade do Departamento de Varsóvia…",
    "title": "From Cosmic Order to Saving Love: The Transformation of Divine Providence in Antiquity",
@@ -12508,24 +12534,6 @@
    "peer": false,
    "tags": [
     "Jerusalém"
-   ]
-  },
-  {
-   "title_pt": "“Direitos dos Animais e a Bíblia Hebraica” por Saul M. Olyan",
-   "summary_pt": "Revisão de Saul M. Olyan, Animal Rights and the Hebrew Bible (Nova York: Oxford University Press, 2023) pp. £ 65,55",
-   "title": "“Animal Rights and the Hebrew Bible” by Saul M. Olyan",
-   "url": "https://doi.org/10.15664/tis.v33i1.3185",
-   "summary": "Review ofSaul M. Olyan, Animal Rights and the Hebrew Bible (New York: Oxford University Press, 2023) pp. 160, ISBN 978-0197609385. £65.55",
-   "date": "2026-06-02",
-   "source": "Theology in Scotland",
-   "authors": "Edmund Jessop",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Línguas antigas",
-    "Livros e eventos"
    ]
   }
  ]
