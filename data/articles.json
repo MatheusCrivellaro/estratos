@@ -1,9 +1,10 @@
 {
- "updated": "2026-11-30T19:11+00:00",
+ "updated": "2026-12-01T14:50+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
   "Al-Adyan: Journal of Religious Studies",
+  "American Benedictine Review",
   "Anaquel de Estudios Árabes",
   "Ancient Jew Review",
   "Annals of Social Sciences & Management Studies",
@@ -41,6 +42,7 @@
   "French Studies",
   "GEM: Germanistica Euromediterrae",
   "Gnosis",
+  "Historische Zeitschrift",
   "Horizons in Biblical Theology",
   "INTERNATIONAL JOURNAL OF RELIGIOUS AND CULTURAL PRACTICE",
   "Infectious Diseases Now",
@@ -85,7 +87,6 @@
   "Modern Theology",
   "Music & Letters",
   "NTT Journal for Theology and the Study of Religion",
-  "Nouvelle revue théologique",
   "Nova Religio",
   "Novum Testamentum",
   "Old Testament Essays",
@@ -134,6 +135,112 @@
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "Who Were the Phoenicians?",
+   "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/who-were-the-phoenicians/",
+   "summary": "With a commercial empire that lasted a millennium, the Phoenicians were major players in the ancient Mediterranean world. Spreading their culture and goods, they came into contact with many different groups, but their relationship with the Israelites was distinct.",
+   "date": "2026-12-01",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Israel antigo"
+   ]
+  },
+  {
+   "title": "Tomb of the Ptolemies found in Alexandria?",
+   "url": "http://paleojudaica.blogspot.com/2026/12/tomb-of-ptolemies-found-in-alexandria.html",
+   "summary": "EGYPTIAN ARCHAEOLOGY: Days Before Hanukkah, Archaeologists May Have Found the Tomb of the Greek King Who Tried to Enter the Holy of Holies (Sarah Katz, Israel 365).Massive foundations uncovered beneath a park in Alexandria may belong to the royal tomb built by Ptolemy IV, the Greek ruler who stormed the Temple in Jerusalem, and possibly the resting place of Alexander the Great. The Greek empires",
+   "date": "2026-12-01",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Jerusalém",
+    "Egito e Mesopotâmia",
+    "Línguas antigas"
+   ]
+  },
+  {
+   "title": "The Teachings of Neilos of Ancyra: Three Essential Works from Early Christianity by Tim Vivian (review)",
+   "url": "https://doi.org/10.1353/ben.2026.a1007549",
+   "summary": "",
+   "date": "2026-12-01",
+   "source": "American Benedictine Review",
+   "authors": "Greg Peters",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Cristianismo primitivo"
+   ]
+  },
+  {
+   "title": "Telling Fortunes with New Testament Manuscripts",
+   "url": "https://ehrmanblog.org/telling-fortunes-with-new-testament-manuscripts/",
+   "summary": "I am just now coming back from my annual Society of Biblical Literature meeting, a professional conference where thousands of biblical scholars from around the world come together and, among other things, present papers on the scholarship they have been doing. One of the topics I'm perennially interested in involves the surviving manuscripts of the",
+   "date": "2026-12-01",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Novo Testamento",
+    "Crítica textual",
+    "Livros e eventos"
+   ]
+  },
+  {
+   "title": "On the search for Cleopatra's lost tomb",
+   "url": "http://paleojudaica.blogspot.com/2026/12/on-search-for-cleopatras-lost-tomb.html",
+   "summary": "EGYPTIAN ARCHAEOLOGY: The Search for Cleopatra’s Lost Tomb From Alexandria to Taposiris Magna. Cleopatra VIII, the last Ptolemaic ruler of Egypt, was buried in a joint tomb with her Roman general lover, Mark Antony, which archaeologists are still searching for (Jessica Suess, The Collector). This is outside my expertise, but this article looks like a quite comprehensive survey of the problem of",
+   "date": "2026-12-01",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Novo Testamento",
+    "Escavações",
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "Madaba: The World’s Oldest Holy Land Map",
+   "url": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/artifacts-and-the-bible/madaba-the-worlds-oldest-holy-land-map/",
+   "summary": "In 1884, the local community in Madaba, Jordan, made an incredible discovery, the oldest Holy Land map in the world. The now-famous Madaba Map, however,",
+   "date": "2026-12-01",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": []
+  },
+  {
+   "title": "Karla Boersma / Herman J. Selderhuis (Eds.), Money in Early Modern Christianity. (Refo500 Academic Studies, Vol. 108.) Göttingen, Vandenhoeck & Ruprecht 2025",
+   "url": "https://doi.org/10.1515/hzhz-2026-1380",
+   "summary": "",
+   "date": "2026-12-01",
+   "source": "Historische Zeitschrift",
+   "authors": "Klaus Unterburger",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
+  },
+  {
+   "title": "Have they found the Cumaean Sibyl's cave?",
+   "url": "http://paleojudaica.blogspot.com/2026/12/have-they-found-cumaean-sibyls-cave.html",
+   "summary": "THE VEILED ANTIQUITY BLOG: The Cave They Found Under Virgil's Directions (HT Rogue Classicism).An archaeologist read Book 6 of the Aeneid, walked into a tunnel on the Cumae acropolis, and announced he had found the Sibyl's cave. The tunnel turned out to be three centuries older than Virgil and probably military. Nobody has managed to prove him wrong.Whatever the merits of the cave identification,",
+   "date": "2026-12-01",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": []
+  },
   {
    "title": "Why does Jesus have two family trees?",
    "url": "https://tyndalehouse.com/2026/11/30/why-does-jesus-have-two-family-trees/",
@@ -214,6 +321,20 @@
    ]
   },
   {
+   "title": "Politeness and solidarity among ordinary people in ancient Egyptian society",
+   "url": "https://phys.org/news/2026-11-politeness-solidarity-ordinary-people-ancient.html",
+   "summary": "Were the ancient Egyptians polite out of obligation or out of self-interest? This is the central question of the book '(Im)politeness in Ancient Egypt,' published by Brill and co-edited by Aurore Motte, a research fellow in the Department of Egyptology at the University of Liège, and Victoria Almansa-Villatoro, an assistant professor at Yale University. In her own contribution, Motte examines how the elite of the Old Kingdom made ordinary people speak.",
+   "date": "2026-11-30",
+   "source": "Phys.org - Arqueologia",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia",
+    "Livros e eventos"
+   ]
+  },
+  {
    "title": "Old Testament Messianic Prophecies",
    "url": "https://tyndalehouse.com/2026/11/30/old-testament-messianic-prophecies/",
    "summary": "Tony Watkins and James Bejon sat down to discuss some aspects of the Old Testament prophecies concerning the incarnation for the Tyndale House Podcast. Hannah Austen reflects on some of the ideas they discussed. The incarnation is the most extraordinary event in history: God taking on human flesh as a vulnerable baby, born to a ...",
@@ -240,6 +361,35 @@
     "Novo Testamento",
     "Jesus histórico",
     "Escavações"
+   ]
+  },
+  {
+   "title": "Coin of Antiochus IV excavated in ancient farmhouse in Israel",
+   "url": "http://paleojudaica.blogspot.com/2026/11/coin-of-antiochus-iv-excavated-in.html",
+   "summary": "NUMISMATICS: Ahead of Hanukkah, ancient coin from the age of the Maccabees unearthed in Israel. A bronze coin bearing Antiochus’ name and an elephant’s head symbolizing his military might was discovered alongside the remains of a 2,300-year-old farmhouse; the artifact dates to the years preceding the Maccabean Revolt (Ynet News). For more one elephants in the Maccabean book traditions see here",
+   "date": "2026-11-30",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Judaísmo do Segundo Templo",
+    "Epigrafia e inscrições",
+    "Escavações"
+   ]
+  },
+  {
+   "title": "Charred Papyrus Fragments Offer Clues to Egyptian Curse Ritual",
+   "url": "https://archaeology.org/news/2026/11/30/charred-papyrus-fragments-offer-clues-to-egyptian-curse-ritual/",
+   "summary": "COPENHAGEN, DENMARK—According to a statement released by the University of Copenhagen, 40 charred papyrus fragments",
+   "date": "2026-11-30",
+   "source": "Archaeology Magazine",
+   "category": "ciencia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Crítica textual",
+    "Egito e Mesopotâmia"
    ]
   },
   {
@@ -1958,6 +2108,20 @@
    "peer": false,
    "tags": [
     "Escavações"
+   ]
+  },
+  {
+   "title": "Book Review: Africa Bible Commentary , Yacouba Sanon, Elizabeth W. Mburu, and Nathan H. Chiroma SanonYacoubaMburuElizabeth W.ChiromaNathan H., eds. Africa Bible Commentary, Second Edition, Grand Rapids: Zondervan Academic, 2025. 2035 pp.…",
+   "url": "https://doi.org/10.1177/20516770261501527",
+   "summary": "",
+   "date": "2026-11-12",
+   "source": "The Bible Translator",
+   "authors": "Brigitte Rabarijaona",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Livros e eventos"
    ]
   },
   {
@@ -12590,99 +12754,6 @@
    "tags": [
     "Cristianismo primitivo",
     "Interpretação e teologia"
-   ]
-  },
-  {
-   "title_pt": "Tel Shor: os vasos de vidro",
-   "summary_pt": "Entre os vasos de vidro de Tel Shor encontra-se uma tigela fundida adornada com decoração de contas, datada do final do período helenístico, o que contribui para os escassos dados atuais sobre a distribuição deste tipo bastante raro. Uma garrafa do século III dC, desenterrada ao lado de uma garrafa de barro do período romano, apoia a atribuição do túmulo em que foram encontrados ao período romano.",
-   "title": "Tel Shor: The Glass Vessels",
-   "url": "https://doi.org/10.70967/3078-8528.1075",
-   "summary": "Among the glass vessels from Tel Shor is a cast bowl adorned with beaded decoration, dated to the late Hellenistic period, which contributes to the currently meager data on the distribution of this quite rare type. A third-century CE bottle, unearthed alongside a Roman-period clay bottle, supports the attribution of the tomb in which they were found to the Roman period.",
-   "date": "2026-06-03",
-   "source": "Qadum: Journal of Excavation Reports from Israel",
-   "authors": "Tamar Winter",
-   "category": "arqueologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Escavações"
-   ]
-  },
-  {
-   "title_pt": "Tel Shor: alças de ânfora estampadas",
-   "summary_pt": "A escavação em Tel Shor rendeu três cabos de ânfora carimbados e datados: dois rodianos, datados de 158-137 aC, e um knidiano, datado do terceiro quartel do século II aC.",
-   "title": "Tel Shor: Stamped Amphora Handles",
-   "url": "https://doi.org/10.70967/3078-8528.1074",
-   "summary": "The excavation at Tel Shor yielded three closely dated stamped amphora handles: two Rhodian, dating to 158–137 BCE, and one Knidian, dating to the third quarter of the second century BCE.",
-   "date": "2026-06-03",
-   "source": "Qadum: Journal of Excavation Reports from Israel",
-   "authors": "Donald T. Ariel, Tania Panagou",
-   "category": "arqueologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Escavações"
-   ]
-  },
-  {
-   "title_pt": "Tel Shor: joias, vestidos e artigos cosméticos de três enterros persas",
-   "summary_pt": "A escavação a noroeste de Tel Shor expôs os restos parciais de um cemitério do período persa. Dentro do cemitério havia três tumbas intactas, duas pertencentes a mulheres adultas e uma a uma criança de sexo indeterminado. Os bens funerários incluem um rico conjunto de joias, incluindo brincos e anéis, pingentes, contas para colares e alguns artigos de vestuário e cosméticos. O bom estado de conservação dos túmulos permitiu estudar os itens funerários no seu contexto arqueológico. Dois dos túmulos eram excepcionalmente ricos em achados, indicando o elevado status social do falecido.",
-   "title": "Tel Shor: Jewelry, Dress and Cosmetic Articles from Three Persian Burials",
-   "url": "https://doi.org/10.70967/3078-8528.1076",
-   "summary": "The excavation northwest of Tel Shor exposed the partial remains of a Persian-period cemetery. Within the burial site were three intact tombs, two belonging to adult females and one to a child of undetermined sex. The burial goods include a rich corpus of jewelry, comprising earrings and finger rings, pendants, beads for necklaces and a few dress and cosmetic articles. The good state of preservation of the tombs allowed the funerary items to be studied in their archaeological context. Two of the tombs were exceptionally rich in finds, indicating the high social status of the deceased.",
-   "date": "2026-06-03",
-   "source": "Qadum: Journal of Excavation Reports from Israel",
-   "authors": "Amir Golani, Eli Yannai",
-   "category": "arqueologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Escavações",
-    "Egito e Mesopotâmia"
-   ]
-  },
-  {
-   "title_pt": "Suriano A., Caminhos narrativos através de Mamre e Sodoma. O Carvalho e o Portão, col. A Biblioteca de Estudos da Bíblia Hebraica/Antigo Testamento 745, Londres, T&T Clark, 2025, 198 p., 85,00 £. ISBN 9780567718655.",
-   "title": "S uriano A., Narrative Paths Through Mamre and Sodom. The Oak and the Gate, coll. The Library of Hebrew Bible/Old Testament Studies 745, Londres, T&T Clark, 2025, 198 p., 85,00 £. ISBN 9780567718655.",
-   "url": "https://doi.org/10.3917/nrt.483.0125a",
-   "summary": "",
-   "date": "2026-06-03",
-   "source": "Nouvelle revue théologique",
-   "authors": "D. Manens",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Línguas antigas"
-   ]
-  },
-  {
-   "title_pt": "Randall L. McKinion e Jason K. Lee, Joshua (Kerux)",
-   "summary_pt": "Como encontro literatura rabínica interpretada nas Escrituras?",
-   "title": "Randall L. McKinion and Jason K. Lee, Joshua (Kerux)",
-   "url": "https://readingacts.com/2026/06/03/randall-l-mckinion-and-jason-k-lee-joshua-kerux/",
-   "summary": "How do I find Scripture interpreted rabbinic literature?",
-   "date": "2026-06-03",
-   "source": "Reading Acts",
-   "category": "teologia",
-   "kind": "blog",
-   "peer": false,
-   "tags": []
-  },
-  {
-   "title_pt": "Perfis intelectuais no Talmud e no Midrash",
-   "summary_pt": "Argumentarei que no período Amoraico, o Talmud de Jerusalém pode não ter sido tão único e inovador de uma forma que difere de todas as outras compilações rabínicas. Em vez disso, o Talmud e o Midrash Amoraico podem ter participado de debates semelhantes, muitas vezes assumindo posições diferentes sobre as mesmas questões.",
-   "title": "Intellectual Profiles in both Talmud and Midrash",
-   "url": "https://www.ancientjewreview.com/read/2026/6/1/intellectual-profiles-in-both-talmud-and-midrash",
-   "summary": "I will argue that in the Amoraic period, the Jerusalem Talmud may not have been quite so unique and innovative in a way that differs from all other rabbinic compilations. Rather the Talmud and the Amoraic Midrash may rather have participated in similar debates, often taking different stands on the same issues.",
-   "date": "2026-06-03",
-   "source": "Ancient Jew Review",
-   "category": "historia",
-   "kind": "revista",
-   "peer": false,
-   "tags": [
-    "Jerusalém"
    ]
   }
  ]
