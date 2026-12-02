@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:50+00:00",
+ "updated": "2026-12-02T15:56+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -74,12 +74,12 @@
   "Journal of History Research",
   "Journal of Language, Culture, and Religion",
   "Journal of Mediterranean Archaeology",
+  "Journal of Translation",
   "Judaica. Neue digitale Folge",
   "Karanos. Bulletin of Ancient Macedonian Studies",
   "Karto-Teka Gdańska",
   "Khoa Học Công Giáo và Đời Sống",
   "Live Science",
-  "Logos et Praxis",
   "M/C Journal",
   "MELUS: Multi-Ethnic Literature of the United States",
   "Madang: Journal of Contextual Theology",
@@ -135,6 +135,130 @@
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "Solid Rock Hebrew Bible: The First Eclectic Edition of the Complete Old Testament?",
+   "url": "https://doi.org/10.54395/jot-rev-tvdlsrhb",
+   "summary": "The appearance of the Solid Rock Hebrew Bible (SRHB) is an attempt to respond to the need of Bible translators (and others) for text-critical guidance and to the paucity of accessible resources. The SRHB is a revised Masoretic text rather than a truly eclectic edition. The text-critical principles underlying it are: (1) the rejection of conjectural emendations; (2) evidence from ancient versions treated on par with Hebrew manuscripts; and (3) the easier of two readings is preferred. Not only are these principles diametrically opposed to the time-honored principles of textual criticism, but they are also applied very inconsistently. Brown owes this methodological short-circuiting to his…",
+   "date": "2026-12-02",
+   "source": "Journal of Translation",
+   "authors": "Theo A.W. van der Louw",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Antigo Testamento",
+    "Crítica textual",
+    "Línguas antigas"
+   ]
+  },
+  {
+   "title": "Miniature Codices in Early Christianity. By Michael J. Kruger",
+   "url": "https://doi.org/10.1093/jts/flag082",
+   "summary": "",
+   "date": "2026-12-02",
+   "source": "The Journal of Theological Studies",
+   "authors": "Brent Nongbri",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Crítica textual",
+    "Cristianismo primitivo"
+   ]
+  },
+  {
+   "title": "Herodian-era monumental tombs near Jericho",
+   "url": "http://paleojudaica.blogspot.com/2026/12/herodian-era-monumental-tombs-near.html",
+   "summary": "FUNERARY ARCHAEOLOGY: Three Monumental Tombs from the Herodian Period Discovered in Jericho, Palestine (Leman Altuntaş, Arkeonews).Archaeologists working near the ancient city of Jericho in Palestine have discovered three monumental tombs dating to the Herodian period, approximately 2,000 years ago. The burial chambers contain wooden coffins, decorated limestone burial containers, fragments of",
+   "date": "2026-12-02",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": []
+  },
+  {
+   "title": "Getting “Canceled” in Ancient Rome",
+   "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-rome/getting-canceled-in-ancient-rome/",
+   "summary": "“Cancel Culture” is a term familiar to most of us. Stories of public figures losing jobs, platforms, and reputations after falling afoul of the prevailing",
+   "date": "2026-12-02",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": []
+  },
+  {
+   "title": "Big coin discovery at El-Araj",
+   "url": "http://paleojudaica.blogspot.com/2026/12/big-coin-discovery-at-el-araj.html",
+   "summary": "NUMISMATICS: More Than 400 Ancient Coins Unearthed in the Search for Biblical Bethsaida (Leman Altuntaş, Arkeonews).Archaeologists investigating the possible location of biblical Bethsaida, the ancient fishing settlement associated with Jesus and his disciples, discovered more than 400 coins during excavations at El-Araj. The discovery adds new material evidence to a long-running archaeological",
+   "date": "2026-12-02",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Jesus histórico",
+    "Epigrafia e inscrições",
+    "Escavações"
+   ]
+  },
+  {
+   "title": "Back to Ugarit",
+   "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/back-to-ugarit/",
+   "summary": "After nearly a decade and a half, archaeologists have returned to northwestern Syria, digging in the shadow of the important Late Bronze Age (c. 1550–1200",
+   "date": "2026-12-02",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "Abassid-era incantation bowls excavated in Ramla",
+   "url": "http://paleojudaica.blogspot.com/2026/12/abassid-era-incantation-bowls-excavated.html",
+   "summary": "HEBREW UNIVERSITY PRESS RELEASE: Rare 1,000-year-old ‘magic bowls’ unearthed in Ramla in central Israel.Jerusalem, Israel, Dec. 01, 2026 (GLOBE NEWSWIRE) -- Archaeologists have uncovered two rare, approximately 1,000-year-old ceramic “magic bowls” in Ramla, marking the first discovery of their kind in a scientific archaeological excavation in Israel. Dating to the Abbasid period (8th–10th",
+   "date": "2026-12-02",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Jerusalém",
+    "Escavações",
+    "Línguas antigas"
+   ]
+  },
+  {
+   "title": "A New Testament Manuscript Used as a Magical Amulet",
+   "url": "https://ehrmanblog.org/a-new-testament-manuscript-used-as-a-magical-amulet/",
+   "summary": "Yesterday I talked about how biblical manuscripts could be used for fortune-telling. They could also serve as \"magic-charms\" to ward off evil. Here is how I talked about one such item many years ago. ****************************** A new discovery has been made of an ancient amulet, of interes t to students of the Bible. It",
+   "date": "2026-12-02",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Novo Testamento",
+    "Crítica textual"
+   ]
+  },
+  {
+   "title": "2,200-year-old coin of 'evil' king's war elephant discovered in Israel‪ —‬ and it has a connection to the first Hanukkah",
+   "url": "https://www.livescience.com/archaeology/middle-east/2-200-year-old-coin-of-evil-kings-war-elephant-discovered-in-israel-and-it-has-a-connection-to-the-first-hanukkah",
+   "summary": "Archaeologists unexpectedly discovered a coin that was made just before the Maccabean revolt that led to the first Hanukkah, and features the name of a Seleucid king known by his enemies as \"The Evil One.\"",
+   "date": "2026-12-02",
+   "source": "Live Science",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Judaísmo do Segundo Templo",
+    "Epigrafia e inscrições"
+   ]
+  },
   {
    "title": "Who Were the Phoenicians?",
    "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/who-were-the-phoenicians/",
@@ -193,6 +317,19 @@
    ]
   },
   {
+   "title": "Prehistoric Settlement Uncovered in Egypt’s Western Desert",
+   "url": "https://archaeology.org/news/2026/12/01/prehistoric-settlement-uncovered-in-egypts-western-desert/",
+   "summary": "CAIRO, EGYPT—According to an Ahram Online report, traces of a prehistoric settlement have been discovered",
+   "date": "2026-12-01",
+   "source": "Archaeology Magazine",
+   "category": "ciencia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
    "title": "On the search for Cleopatra's lost tomb",
    "url": "http://paleojudaica.blogspot.com/2026/12/on-search-for-cleopatras-lost-tomb.html",
    "summary": "EGYPTIAN ARCHAEOLOGY: The Search for Cleopatra’s Lost Tomb From Alexandria to Taposiris Magna. Cleopatra VIII, the last Ptolemaic ruler of Egypt, was buried in a joint tomb with her Roman general lover, Mark Antony, which archaeologists are still searching for (Jessica Suess, The Collector). This is outside my expertise, but this article looks like a quite comprehensive survey of the problem of",
@@ -240,6 +377,32 @@
    "kind": "blog",
    "peer": false,
    "tags": []
+  },
+  {
+   "title": "Alexander the Great's tomb complex has been found in Alexandria, archaeologist claims",
+   "url": "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims",
+   "summary": "An archaeologist in Egypt claims to have found the burial complex of Alexander the Great, but others want to see more evidence.",
+   "date": "2026-12-01",
+   "source": "Live Science",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "2026 Annual Appeal Announcement – In Search of Q: A Counterpoint for CARE with Dr. Bart Ehrman & Dr. Mark Goodacre",
+   "url": "https://ehrmanblog.org/appeal2026/",
+   "summary": "Two scholars. One hypothetical source. Two very different conclusions. What happens when two leading biblical scholars examine the same evidence and arrive at entirely different conclusions? We are pleased to announce that for the 2026 Ehrman Blog Annual Appeal, we're bringing together Dr. Bart Ehrman and Dr. Mark Goodacre for a special discussion about one",
+   "date": "2026-12-01",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Novo Testamento"
+   ]
   },
   {
    "title": "Why does Jesus have two family trees?",
@@ -11329,6 +11492,20 @@
    ]
   },
   {
+   "title": "Book Review: Oral Bible Translation and Biblical Performance in Southern Siberia: A Design for a Performance-Based Oral Bible Translation in the Southern Altai Language (Siberia) , Bronwen Cleaver CleaverBronwen. Oral Bible Translation…",
+   "url": "https://doi.org/10.1177/20516770261454188",
+   "summary": "",
+   "date": "2026-07-14",
+   "source": "The Bible Translator",
+   "authors": "Fausto Liriano",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Livros e eventos"
+   ]
+  },
+  {
    "title_pt": "Uma perspectiva de longa duração da sustentabilidade doméstica no início da Idade do Bronze no sul do Levante: reciclagem de pedra fundamental em Tell eṣ-Ṣâfi/Gath, Israel",
    "title": "A Longue Durée Perspective of Household Sustainability in the Early Bronze Age Southern Levant: Groundstone Recycling at Tell eṣ-Ṣâfi/Gath, Israel",
    "url": "https://doi.org/10.1080/00934690.2026.2696687",
@@ -12719,41 +12896,6 @@
     "Antigo Testamento",
     "Egito e Mesopotâmia",
     "Línguas antigas"
-   ]
-  },
-  {
-   "title_pt": "Como a Bíblia Hebraica se tornou um livro cristão",
-   "summary_pt": "Como a Bíblia Hebraica se tornou um livro cristão melliott1 Qui, 04/06/2026 - 09:35 As tradições bíblicas cristãs medievais e primitivas se desenvolveram ao longo de séculos de cópia, tradução, correção e interpretação. A história da Bíblia é menos como uma árvore que se ramifica para fora e mais como rios fluindo juntos, à medida que as correntes textuais hebraicas, gregas e latinas moldaram as Escrituras cristãs através da Septuaginta, da Vulgata de Jerônimo, da Hebraica Veritas, dos debates canônicos e das tradições judaica, católica, protestante e ortodoxa oriental. Veja também Escritura Compartilhada – Fés Divididas: O Encontro Judaico-Cristão Medieval sobre a Bíblia Hebraica/Antigo Testamento (Brill, 2026). Por Frans van Liere Universidade Calvin…",
-   "title": "How the Hebrew Bible Became a Christian Book",
-   "url": "https://bibleinterp.arizona.edu/articles/how-hebrew-bible-became-christian-book",
-   "summary": "How the Hebrew Bible Became a Christian Book melliott1 Thu, 06/04/2026 - 09:35 Medieval and early Christian biblical traditions developed through centuries of copying, translation, correction, and interpretation. The Bible’s history is less like one tree branching outward and more like rivers flowing together, as Hebrew, Greek, and Latin textual streams shaped Christian Scripture through the Septuagint, Jerome’s Vulgate, Hebraica Veritas, canon debates, and Jewish, Catholic, Protestant, and Eastern Orthodox traditions. See also Shared Scripture – Divided Faiths: The Medieval Jewish-Christian Encounter over the Hebrew Bible / Old Testament (Brill, 2026). By Frans van Liere Calvin University…",
-   "date": "2026-06-04",
-   "source": "Bible & Interpretation",
-   "category": "historia",
-   "kind": "revista",
-   "peer": false,
-   "tags": [
-    "Antigo Testamento",
-    "Septuaginta",
-    "Cristianismo primitivo",
-    "Línguas antigas"
-   ]
-  },
-  {
-   "title_pt": "BATISMO E TRANSGRESSÃO NO CRISTIANISMO ANTIGO",
-   "summary_pt": "O sacramento do batismo foi crucial para a formação da identidade religiosa nos primeiros séculos do Cristianismo. O ato do batismo tem um significado simbólico profundo e é percebido na cultura do cristianismo primitivo como um símbolo de salvação de uma perspectiva soteriológica. O objetivo deste artigo é identificar a relação entre batismo e transgressão no cristianismo primitivo. Esta relação foi complexa e multifacetada, abrangendo debates sobre a natureza do pecado, a dinâmica complexa da iniciação religiosa e as controvérsias teológicas, e a transgressividade como uma característica da Queda. O batismo, um dos sacramentos centrais do cristianismo primitivo, foi além de uma…",
-   "title": "BAPTISM AND TRANSGRESSION IN EARLY CHRISTIANITY",
-   "url": "https://doi.org/10.15688/lp.jvolsu.2026.1.11",
-   "summary": "The sacrament of baptism was crucial to the formation of religious identity in the early centuries of Christianity. The act of baptism has profound symbolic significance and is perceived in the culture of early Christianity as a symbol of salvation from a soteriological perspective. The aim of this article is to identify the relationship between baptism and transgression in early Christianity. This relationship was complex and multifaceted, encompassing debates about the nature of sin, the complex dynamics of religious initiation and theological controversies, and transgressiveness as a characteristic of the Fall. Baptism, one of the central sacraments of early Christianity, went beyond a…",
-   "date": "2026-06-04",
-   "source": "Logos et Praxis",
-   "authors": "Zoe Tsiami",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Cristianismo primitivo",
-    "Interpretação e teologia"
    ]
   }
  ]
