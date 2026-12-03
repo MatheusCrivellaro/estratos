@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:56+00:00",
+ "updated": "2026-12-03T20:24+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -11,7 +11,6 @@
   "Archaeology Magazine",
   "Archimag",
   "Archiving Conference",
-  "Arquivo Maaravi: Revista Digital de Estudos Judaicos da UFMG",
   "Asian Theatre Journal",
   "Athens Journal of History",
   "Australian Energy Producers Journal",
@@ -27,6 +26,7 @@
   "Bulletin for Biblical Research",
   "CARAKA: Jurnal Teologi Biblika dan Praktika",
   "COMMUNIO VIATORUM",
+  "Church Archaeology",
   "Claroscuro. Revista del Centro de Estudios sobre Diversidad Cultural",
   "Coram Mundo: Jurnal Teologi dan Pendidikan Agama Kristen",
   "Currents in Biblical Research",
@@ -136,6 +136,75 @@
  ],
  "articles": [
   {
+   "title": "Sifting project finds bulla bearing image of goddess Tyche",
+   "url": "http://paleojudaica.blogspot.com/2026/12/sifting-project-finds-bulla-bearing.html",
+   "summary": "TEMPLE MOUNT WATCH: Rare Hanukkah-era seal discovered in soil from Jerusalem’s Temple Mount. The 2,100-year-old clay seal, believed to depict Tyche, the Greek goddess of fortune, may be the first of its kind found in Jerusalem; its design resembles artifacts from the reign of Antiochus IV, whose policies sparked the Maccabean revolt (Shilo Freid, Ynet News).Although the goddess frequently",
+   "date": "2026-12-03",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Jerusalém",
+    "Judaísmo do Segundo Templo",
+    "Epigrafia e inscrições",
+    "Línguas antigas"
+   ]
+  },
+  {
+   "title": "On the James Ossuary",
+   "url": "http://paleojudaica.blogspot.com/2026/12/on-james-ossuary.html",
+   "summary": "THE BIBLE AND INTERPRETATION: Revisiting the James Ossuary (B&I Editors).The defensible scholarly summary remains the same: an ancient box, a disputed inscription, and an unestablished identification with Jesus’ family. The antiquity of the box, the authenticity and date of its inscription, and the identification of the people named in it are separate issues and require separate arguments.",
+   "date": "2026-12-03",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Jesus histórico",
+    "Epigrafia e inscrições"
+   ]
+  },
+  {
+   "title": "More on Ancient Magical Amulets and the New Testament",
+   "url": "https://ehrmanblog.org/using-magical-amulets-to-reconstruct-the-new-testament/",
+   "summary": "The study of ancient amulets containing bits of the New Testament is a decidedly esoteric field. But there are definitely experts on it! Here is a guest post on the matter from years ago done by Brice Jones, a textual specialist on this topic, who has written some of the definitive work about it. In",
+   "date": "2026-12-03",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Novo Testamento"
+   ]
+  },
+  {
+   "title": "Galileo may have built a remarkable telescope that history forgot",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
+   "summary": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist. If confirmed, the finding would push back the known history of four-lens telescopes by more than a decade. It could also provide unprecedented insight into Galileo’s experiments with optical technology.",
+   "date": "2026-12-03",
+   "source": "ScienceDaily - Arqueologia",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Crítica textual"
+   ]
+  },
+  {
+   "title": "390 skulls excavated under Cartagena's Roman amphitheatre",
+   "url": "http://paleojudaica.blogspot.com/2026/12/390-skulls-excavated-under-cartagenas.html",
+   "summary": "PUNIC WATCH: 390 skulls found under the Cartagena amphitheater that could be from the time of Scipio. The director of the excavations considers that it is an “exceptional” finding ().BARCELONA Excavations being carried out at the Roman amphitheatre of Cartagena (Murcia) have brought to light 390 human skulls, as well as nearly 300 bone remains and 22 horse skulls, which could correspond to the",
+   "date": "2026-12-03",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Escavações"
+   ]
+  },
+  {
    "title": "Solid Rock Hebrew Bible: The First Eclectic Edition of the Complete Old Testament?",
    "url": "https://doi.org/10.54395/jot-rev-tvdlsrhb",
    "summary": "The appearance of the Solid Rock Hebrew Bible (SRHB) is an attempt to respond to the need of Bible translators (and others) for text-critical guidance and to the paucity of accessible resources. The SRHB is a revised Masoretic text rather than a truly eclectic edition. The text-critical principles underlying it are: (1) the rejection of conjectural emendations; (2) evidence from ancient versions treated on par with Hebrew manuscripts; and (3) the easier of two readings is preferred. Not only are these principles diametrically opposed to the time-honored principles of textual criticism, but they are also applied very inconsistently. Brown owes this methodological short-circuiting to his…",
@@ -189,6 +258,19 @@
    "tags": []
   },
   {
+   "title": "Family Returns Ancient Coffin Lid to Egypt",
+   "url": "https://archaeology.org/news/2026/12/02/family-returns-ancient-coffin-lid-to-egypt/",
+   "summary": "LONDON, ENGLAND—Ahram Online reports that a coffin lid estimated to be 2,350 years old has",
+   "date": "2026-12-02",
+   "source": "Archaeology Magazine",
+   "category": "ciencia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
    "title": "Big coin discovery at El-Araj",
    "url": "http://paleojudaica.blogspot.com/2026/12/big-coin-discovery-at-el-araj.html",
    "summary": "NUMISMATICS: More Than 400 Ancient Coins Unearthed in the Search for Biblical Bethsaida (Leman Altuntaş, Arkeonews).Archaeologists investigating the possible location of biblical Bethsaida, the ancient fishing settlement associated with Jesus and his disciples, discovered more than 400 coins during excavations at El-Araj. The discovery adds new material evidence to a long-running archaeological",
@@ -214,6 +296,21 @@
    "peer": false,
    "tags": [
     "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "Archaeologist claims, 'I uncovered Alexander the Great's lost tomb'",
+   "url": "https://www.israelhayom.com/2026/12/02/alexander-the-great-tomb-claim-alexandria/",
+   "summary": "Greek archaeologist Kalliopi Limneos-Papakosta says nearly two decades of excavations beneath an Alexandria park uncovered part of Alexander the Great's royal burial complex, while Egyptian authorities and independent experts urge caution and note that no human remains have been found.",
+   "date": "2026-12-02",
+   "source": "Israel Hayom - Arqueologia",
+   "category": "arqueologia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Escavações",
+    "Egito e Mesopotâmia",
+    "Línguas antigas"
    ]
   },
   {
@@ -258,6 +355,17 @@
     "Judaísmo do Segundo Templo",
     "Epigrafia e inscrições"
    ]
+  },
+  {
+   "title": "1,000-year-old 'magic' bowls discovered in Israel are covered with pseudo-Arabic writing meant to ward off the evil eye",
+   "url": "https://www.livescience.com/archaeology/middle-east/1-000-year-old-magic-bowls-discovered-in-israel-are-covered-with-pseudo-arabic-writing-meant-to-ward-off-the-evil-eye",
+   "summary": "Two 1,000-year-old \"magic\" bowls were found in the ruins of a spacious Islamic-period home in Israel. They were likely meant to ward off the evil eye.",
+   "date": "2026-12-02",
+   "source": "Live Science",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": []
   },
   {
    "title": "Who Were the Phoenicians?",
@@ -981,6 +1089,18 @@
     "Israel antigo",
     "Egito e Mesopotâmia"
    ]
+  },
+  {
+   "title": "Society for Church Archaeology Officers 2025–26",
+   "url": "https://doi.org/10.3828/churcharch.2026.26.10",
+   "summary": "",
+   "date": "2026-11-24",
+   "source": "Church Archaeology",
+   "authors": "",
+   "category": "arqueologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
   },
   {
    "title": "Ross and Lanier, Israel’s Scriptures in the New Testament (Hendrickson)",
@@ -11397,6 +11517,21 @@
    ]
   },
   {
+   "title": "The Mysterious Mouse Deer: Unclean Animals in the Kambera (Eastern Sumbanese) Bible and Precedents in Malay and Indonesian Translations",
+   "url": "https://doi.org/10.1177/20516770261456119",
+   "summary": "Of names chosen for unclean animals in a translation of the Old Testament in the Kambera language of eastern Sumba, most are Kambera names for animals corresponding closely to kinds specified in the original Hebrew. The main exception is the four unclean “beasts” of Lev 11.4-7 and Deut 14.7-8, of which only the pig is designated with a Kambera term. Naming the other three are adaptations of names used in the Indonesian Bible of 1974. Two designate the camel and the hare, while the rock hyrax is replaced by a quite different animal. But both translations exhibit a discrepancy between Leviticus and Deuteronomy, for replacing the hyrax in Leviticus is the mouse deer ( Tragulus spp.), and in…",
+   "date": "2026-07-16",
+   "source": "The Bible Translator",
+   "authors": "Gregory Forth",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Antigo Testamento",
+    "Línguas antigas"
+   ]
+  },
+  {
    "title": "Sacred Text, Human Choices: An Ethics of Difference for Bible Translation",
    "url": "https://doi.org/10.1177/20516770261456189",
    "summary": "This article explores an ethics of difference for Bible translation, drawing on Lawrence Venuti’s work. I contrast the instrumental view, which conceptualizes translation as neutral meaning transfer, with the contextual view, which recognizes translation as interpretive and culturally embedded, involving both representation and transformation. I advocate for the contextual paradigm. Through examples from biblical texts, such as Hebrew אֱמוּנָה “faithfulness” and Greek πίστις “faith,” I demonstrate how translation choices reflect cultural and theological frameworks. I therefore propose viewing Bible translations as cultural testimonies: unique articulations of God’s revelation within…",
@@ -12864,38 +12999,6 @@
     "Manuscritos do Mar Morto",
     "Crítica textual",
     "Interpretação e teologia"
-   ]
-  },
-  {
-   "title_pt": "A obra do homem espiritual como transformação chamada a perdurar: uma visão do pensamento paulino",
-   "summary_pt": "Trabalho e transformação estão inegavelmente ligados. No entanto, ambos os termos podem ser entendidos de diversas maneiras. Vivemos num mundo onde muitas atividades que antes eram realizadas por pessoas são agora realizadas por máquinas. A questão é: se chamamos isso de “trabalho”, podemos falar de um trabalho propriamente humano? E, em caso afirmativo, como o definiríamos ou em que basearíamos a nossa definição? A noção de transformação pode nos ajudar nesta questão: todo trabalho transforma a realidade de alguma forma, mas existe um tipo de transformação que só pode ocorrer com um trabalho verdadeiramente humano. É aqui que, ao introduzir os termos “novidade” e “espírito”, podemos chegar a uma proposta concreta sobre o tema: verdadeiramente…",
-   "title": "The Work of the πνευματικὸς ἄνθρωπος as a Transformation Called to Endure: A Vision from Pauline Thought",
-   "url": "https://doi.org/10.3390/rel17060679",
-   "summary": "Work and transformation are undeniably linked. However, both terms can be understood in diverse ways. We live in a world where many activities that were recently performed by people are now carried out by machines. The question is: if we call this “work,” can we speak of a work that is properly human? And, if so, how would we define it, or what would we base our definition on? The notion of transformation can help us with this question: all work transforms reality in some way, but there is a type of transformation that can only occur with work that is truly human. It is here that, by introducing the terms “novelty” and “spirit,” we can arrive at a concrete proposal on the subject: truly…",
-   "date": "2026-06-05",
-   "source": "Religions",
-   "authors": "Juan-Luis Caballero",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Paulo e as epístolas"
-   ]
-  },
-  {
-   "title": "Debate historiográfico e usos do passado na construção do exílio babilônico na Bíblia Hebraica Historiographical Debate and Uses of the Past in the Construction of the Babylonian Exile in the Hebrew Bible",
-   "url": "https://doi.org/10.35699/1982-3053.2026.65260",
-   "summary": "Um dos eventos mais importantes na cronologia interna da Bíblia Hebraica é o chamado “Exílio Babilônico”, no qual os habitantes de Judá teriam sido deportados para a Babilônia após o ocaso do reino judaíta, situado na primeira metade do século VI AEC. Embora a documentação bíblica e extrabíblica ateste deportações, a construção literária bíblica sobre esse tema é profundamente ideológica, refletindo a visão da elite judaíta exilada e desconsiderando ou caracterizando negativamente os grupos que permaneceram em Judá. Questiona-se, assim, em que medida tais textos contêm memórias históricas. Apresentamos dois grupos interpretativos: um que minimiza seu valor histórico e outro que admite a…",
-   "date": "2026-06-05",
-   "source": "Arquivo Maaravi: Revista Digital de Estudos Judaicos da UFMG",
-   "authors": "Matheus Da Silva Carmo",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Egito e Mesopotâmia",
-    "Línguas antigas"
    ]
   }
  ]
