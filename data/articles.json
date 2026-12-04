@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:24+00:00",
+ "updated": "2026-12-04T13:42+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -135,6 +135,37 @@
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "Antiochus IV Elephant Coin Unearthed in Israel",
+   "url": "https://www.biblicalarchaeology.org/daily/archaeology-today/antiochus-iv-elephant-coin-unearthed-in-israel/",
+   "summary": "The Israel Antiquities Authority (IAA) announced the discovery of a Hellenistic-period farmstead in Ness Ziona in central Israel, where a bronze coin was found that",
+   "date": "2026-12-04",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Epigrafia e inscrições",
+    "Escavações"
+   ]
+  },
+  {
+   "title": "Temple Economy and the Production of Scriptural Scrolls in Late Second Temple Judea",
+   "url": "https://doi.org/10.30965/21967954-bja10101",
+   "summary": "This study proposes a new model for understanding scriptural transmission in late Second Temple Judea by reframing scroll production as an institutional economy. The expansion of synagogue networks created sustained demand for scriptural scrolls, while the Jerusalem Temple’s sacrificial system concentrated animal hides, which were the primary raw material for parchment, under priestly control. The intersection of synagogue demand and Temple supply enabled large-scale, Temple-centered scroll production. Non-Qumran Judean Desert manuscripts reflect participation in this network and show convergence toward proto-Masoretic textual forms. These material and institutional conditions of scroll…",
+   "date": "2026-12-03",
+   "source": "Journal of Ancient Judaism",
+   "authors": "William Schniedewind",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Manuscritos do Mar Morto",
+    "Jerusalém",
+    "Crítica textual",
+    "Judaísmo do Segundo Templo"
+   ]
+  },
   {
    "title": "Sifting project finds bulla bearing image of goddess Tyche",
    "url": "http://paleojudaica.blogspot.com/2026/12/sifting-project-finds-bulla-bearing.html",
