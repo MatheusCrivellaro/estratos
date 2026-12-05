@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:42+00:00",
+ "updated": "2026-12-05T01:43+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -136,6 +136,76 @@
  ],
  "articles": [
   {
+   "title": "Paul, the Superhero",
+   "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/paul-the-superhero/",
+   "summary": "There are lots of miracles in the Book of Acts. To be fair, we find many “signs and wonders” in other parts of the New",
+   "date": "2026-12-04",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Paulo e as epístolas"
+   ]
+  },
+  {
+   "title": "On the Jerusalem Temples",
+   "url": "http://paleojudaica.blogspot.com/2026/12/on-jerusalem-temples.html",
+   "summary": "HANUKKAH IS COMING: How the construction, desecration and destruction of Jerusalem’s ancient temples shaped Judaism – and Hanukkah (Samuel L. Boyd, The Conversation).The holiday’s name means “dedication,” highlighting the temple’s importance for Jewish cultures. This temple, in fact, was the second version, after the first place of worship to the Jewish deity was destroyed in 586 B.C.E.. As a",
+   "date": "2026-12-04",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Jerusalém",
+    "Antigo Testamento",
+    "Liturgia e cânon"
+   ]
+  },
+  {
+   "title": "Mystery Syriac manuscript seized in Turkey",
+   "url": "http://paleojudaica.blogspot.com/2026/12/mystery-syriac-manuscript-seized-in.html",
+   "summary": "APPREHENDED: Turkish authorities bust illegal sale of smuggled 900-year-old Hebrew, Aramaic manuscript - report. Authorities seized 18 leather leaves of the manuscript during the operation. Four suspects were reportedly arrested (Jerusalem Post). Hmmm ... The photograph is illegible, but you can pause the video on good images of the leaves of the manuscript. It is written in Syriac Estragelo",
+   "date": "2026-12-04",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Jerusalém",
+    "Crítica textual",
+    "Cristianismo primitivo",
+    "Línguas antigas"
+   ]
+  },
+  {
+   "title": "Islamic-Era Bowls Bearing “Magic” Incantations Unearthed in Israel",
+   "url": "https://archaeology.org/news/2026/12/04/islamic-era-bowls-bearing-magic-incantations-unearthed-in-israel/",
+   "summary": "RAMLA, ISRAEL—Two “incantation bowls” dated to the Islamic period have been unearthed in central Israel",
+   "date": "2026-12-04",
+   "source": "Archaeology Magazine",
+   "category": "ciencia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Escavações"
+   ]
+  },
+  {
+   "title": "Hanukkah 2025",
+   "url": "http://paleojudaica.blogspot.com/2026/12/hanukkah-2025.html",
+   "summary": "HAPPY HANUKKAH (CHANUKKAH, CHANUKAH, HANNUKAH) to all those celebrating! The eight-day festival begins tonight at sundown. Last year's Hanukkah post is here. It links to earlier and some subsequent Hanukkah/Hasmonean-era-related posts. In addition, see here, here, here, here and here. Visit PaleoJudaica daily for the latest news on ancient Judaism and the biblical world.",
+   "date": "2026-12-04",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Judaísmo do Segundo Templo"
+   ]
+  },
+  {
    "title": "Antiochus IV Elephant Coin Unearthed in Israel",
    "url": "https://www.biblicalarchaeology.org/daily/archaeology-today/antiochus-iv-elephant-coin-unearthed-in-israel/",
    "summary": "The Israel Antiquities Authority (IAA) announced the discovery of a Hellenistic-period farmstead in Ness Ziona in central Israel, where a bronze coin was found that",
@@ -147,6 +217,48 @@
    "tags": [
     "Epigrafia e inscrições",
     "Escavações"
+   ]
+  },
+  {
+   "title": "A Hanukkah story about the appearance of impropriety",
+   "url": "http://paleojudaica.blogspot.com/2026/12/a-hanukkah-story-about-appearance-of.html",
+   "summary": "DR. SHAYNA SHEINFELD: Marit Ayin, Appearances Worth Dying For—A Chanukah Story (TheTorah.com).During the persecution that sparked the Maccabean revolt, the elderly scribe Eleazar, ordered to eat pig or die, is offered a way to save his life: eat his own kosher meat and only pretend. He chooses death instead, fearing that young Jews will think he has abandoned Jewish law and follow his example.",
+   "date": "2026-12-04",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Antigo Testamento",
+    "Crítica textual",
+    "Judaísmo do Segundo Templo"
+   ]
+  },
+  {
+   "title": "Where Is Biblical Gilgal?",
+   "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/where-is-biblical-gilgal/",
+   "summary": "A memorial to the Israelite crossing of the Jordan River, a place of sacrifice, the location of King Agag’s death, Gilgal may be one of",
+   "date": "2026-12-03",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Israel antigo"
+   ]
+  },
+  {
+   "title": "What Does the Mesha Stele Say?",
+   "url": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/what-does-the-mesha-stele-say/",
+   "summary": "The Mesha Stele details the victories of King Mesha of Moab over the kingdoms of Israel and Judah. It was found at Dibon, the capital",
+   "date": "2026-12-03",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Epigrafia e inscrições",
+    "Israel antigo"
    ]
   },
   {
