@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:43+00:00",
+ "updated": "2026-12-05T16:14+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -72,6 +72,7 @@
   "Journal of Early Modern History",
   "Journal of Field Archaeology",
   "Journal of History Research",
+  "Journal of Indian Medical Heritage",
   "Journal of Language, Culture, and Religion",
   "Journal of Mediterranean Archaeology",
   "Journal of Translation",
@@ -135,6 +136,34 @@
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "VanderKam, The Jerusalem Temple after the Exile (Brill)",
+   "url": "http://paleojudaica.blogspot.com/2026/12/vanderkam-jerusalem-temple-after-exile.html",
+   "summary": "NEW BOOK FROM BRILL:The Jerusalem Temple after the Exile Series: Supplements to the Journal for the Study of Judaism, Volume: 227 Author: James C. VanderKam The book assembles and analyzes the literary and archaeological information regarding the temple that stood in Jerusalem from 515-20 BCE. The chapters in the book are ordered chronologically and focus attention on what the sources",
+   "date": "2026-12-05",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Jerusalém",
+    "Livros e eventos"
+   ]
+  },
+  {
+   "title": "The Many, Disparate Views of Christ Among Early Christians: A New Thread!",
+   "url": "https://ehrmanblog.org/the-many-disparate-views-of-christ-among-early-christians-a-new-thread/",
+   "summary": "I have decided to devote a thread to the various ways of understanding Christ (the “Christology”) of early Christianity. It’s hard for many people today to realize that the views people have today (e.g., that Christ was fully human and fully divine) were not original to Christianity and that by the time the modern views",
+   "date": "2026-12-05",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Cristianismo primitivo",
+    "Interpretação e teologia"
+   ]
+  },
   {
    "title": "Paul, the Superhero",
    "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/paul-the-superhero/",
@@ -330,6 +359,20 @@
    "category": "ciencia",
    "kind": "noticia",
    "peer": false,
+   "tags": [
+    "Crítica textual"
+   ]
+  },
+  {
+   "title": "Classification of Pāṭhabhedas (~Variant Readings) in the Nidānasthāna of Carakasaṃhitā Based on Textual Errors in Textual Criticism",
+   "url": "https://doi.org/10.4103/jimh.jimh_95_26",
+   "summary": "The Carakasaṃhitā , one of the foundational texts of Ayurveda, has undergone a long process of transmission through oral recitation, manuscript copying, commentarial interpretation, and printed editions, resulting in numerous pāṭhabheda (variant readings). Although such variants are frequently documented, systematic textual-critical analysis of their origin and nature remains limited. This study analyzed pāṭhabheda identified in the Nidānasthāna of the Carakasaṃhitā and classified them according to the recognized categories of textual corruption in textual criticism. The Carakasaṃhitā with Āyurvedadīpikā commentary edited by Yadavji Trikamji Acharya was adopted as the mātṛkā (base text).…",
+   "date": "2026-12-03",
+   "source": "Journal of Indian Medical Heritage",
+   "authors": "Sudhakar Subramanya, Asit Kumar Panja",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
    "tags": [
     "Crítica textual"
    ]
