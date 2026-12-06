@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:33+00:00",
+ "updated": "2026-12-06T16:16+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -136,6 +136,33 @@
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "Shapiro & Sabar, Ketubah Renaissance (JPS)",
+   "url": "http://paleojudaica.blogspot.com/2026/12/shapiro-sabar-ketubah-renaissance-jps.html",
+   "summary": "NEW BOOK FROM THE JEWISH PUBLICATION SOCIETY:Ketubah Renaissance The Artful Modern Revival of the Jewish Marriage Contract Categories: Award Winners & Finalists, Culture, Art & Music, History, Holidays & Lifecycle, New & Noteworthy Tags: Art, Judaica, ketubah, ketubot, marriage Michael Shapiro (author) Shalom Sabar (foreword) About the Book  28th Annual Foreword INDIES Book of",
+   "date": "2026-12-06",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Livros e eventos"
+   ]
+  },
+  {
+   "title": "Did Jesus “Become” the Son of God? Adoptionist Christologies",
+   "url": "https://ehrmanblog.org/did-jesus-become-the-son-of-god-adoptionist-christologies/",
+   "summary": "This now is the first of my posts dealing with various views of Christ that could be found in the second and third centuries. Each of these views was considered true, correct, biblical, apostolic, and orthodox by the Christians who held them. Christians with other views considered them (all the other views) heretical. You yourself",
+   "date": "2026-12-06",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Jesus histórico",
+    "Interpretação e teologia"
+   ]
+  },
   {
    "title": "VanderKam, The Jerusalem Temple after the Exile (Brill)",
    "url": "http://paleojudaica.blogspot.com/2026/12/vanderkam-jerusalem-temple-after-exile.html",
@@ -6656,19 +6683,6 @@
    ]
   },
   {
-   "title_pt": "Introdução",
-   "title": "Introduction",
-   "url": "https://doi.org/10.1163/15685179-bja10087",
-   "summary": "",
-   "date": "2026-10-01",
-   "source": "Dead Sea Discoveries",
-   "authors": "Matthew Goff, Elisa Uusimäki",
-   "category": "manuscritos",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
-  },
-  {
    "title": "Editorial Foreword",
    "url": "https://doi.org/10.1177/1476993x261496165",
    "summary": "",
@@ -10033,6 +10047,19 @@
    ]
   },
   {
+   "title_pt": "Introdução",
+   "title": "Introduction",
+   "url": "https://doi.org/10.3167/ej.2026.590202",
+   "summary": "From 20–22 May 2025, the research project ‘Trials and Transmissions: Mapping the Legacy of the German Refugee Rabbinate’ of LMU München and the Jüdisches Museum Franken in Fürth invited a group of experts to a workshop to gain a larger global and comparative perspective on the cultural transfers, the discussions, constructions, deconstructions and uses of their ‘Jewish heritage’ by refugee rabbis who had left Germany during the Nazi period and beyond. The event was generously supported by the Hanns-Seidel-Stiftung in Munich, the Münchner Universitätsgesellschaft , the Bavarian-American Academy and the Wissenschaftliche Arbeitsgemeinschaft der Leo-Baeck-Institute in Deutschland and was…",
+   "date": "2026-09-01",
+   "source": "European Judaism",
+   "authors": "Cornelia Wilhelm",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
+  },
+  {
    "title_pt": "Como o Dr. Rabino Bradley Shavit Artson mudou de ideia?",
    "summary_pt": "SIMPÓSIO: MUDEI DE IDEIA: Quando parei de ver a Bíblia apenas como boa, ela melhorou (Dr. Rabino Bradley Shavit Artson, TheTorah.com). Por volta do meio da escola rabínica, à medida que me aprofundava no Tanakh e na lei rabínica, e tinha acesso tanto à academia moderna quanto ao parshanut tradicional, continuei encontrando passagens impossíveis de domesticar. Neste ponto, minha estratégia original começou a",
    "title": "How did Dr. Rabbi Bradley Shavit Artson change his mind?",
@@ -10101,6 +10128,21 @@
    "tags": [
     "Cristianismo primitivo",
     "Interpretação e teologia"
+   ]
+  },
+  {
+   "title_pt": "Editorial",
+   "title": "Editorial",
+   "url": "https://doi.org/10.3167/ej.2026.590201",
+   "summary": "It is a privilege to welcome as guest editor of this issue Dr Cornelia Wilhelm, Professor of Jewish History and Culture at the Historical Seminar of Ludwig-Maximilians Universität-München. Our collaboration goes back to a conference organised by Tobias Grill and Dr Wilhelm in Tutzing, Germany, in October 2009. The theme was ‘German Rabbis Abroad’, and they gave the introductory lecture on ‘German Rabbis Abroad as Cultural Agents?’ I contributed a paper on ‘Rabbi Dr Werner Van der Zyl and the Creation of Leo Baeck College. The German Rabbinate Abroad: Transferring German Jewish Modernity Into the World?’ The organisers agreed to edit the proceedings of the conference for publication in this…",
+   "date": "2026-09-01",
+   "source": "European Judaism",
+   "authors": "Jonathan Magonet",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Livros e eventos"
    ]
   },
   {
@@ -11248,19 +11290,6 @@
    "tags": []
   },
   {
-   "title_pt": "Editorial",
-   "title": "Editorial",
-   "url": "https://doi.org/10.1177/0142064x261462469",
-   "summary": "",
-   "date": "2026-08-01",
-   "source": "Journal for the Study of the New Testament",
-   "authors": "J. Andrew Doole, Kyu Seop Kim",
-   "category": "manuscritos",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
-  },
-  {
    "title_pt": "Colaboradores",
    "title": "Contributors",
    "url": "https://doi.org/10.1177/0142064x261462466",
@@ -11314,7 +11343,7 @@
    "date": "2026-07-31",
    "source": "Journal of Bible & classical languages and literature",
    "authors": "Minsu Oh",
-   "category": "manuscritos",
+   "category": "historia",
    "kind": "periodico",
    "peer": true,
    "tags": [
