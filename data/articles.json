@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:57+00:00",
+ "updated": "2026-12-07T19:24+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -41,6 +41,7 @@
   "Folia Orientalia",
   "French Studies",
   "GEM: Germanistica Euromediterrae",
+  "Glotta",
   "Gnosis",
   "Historische Zeitschrift",
   "Horizons in Biblical Theology",
@@ -136,6 +137,115 @@
  ],
  "articles": [
   {
+   "title": "Was Elisha the first (recorded) miracle worker?",
+   "url": "http://paleojudaica.blogspot.com/2026/12/was-elisha-first-recorded-miracle-worker.html",
+   "summary": "DR. REV. RUTH SAUERWEIN: Elisha, the First Miracle Worker—and Then YHWH Was Written In (TheTorah.com).Elisha floats an ax head, fills a widow’s jars with oil, and feeds a hundred men with twenty loaves—without invoking YHWH. These stories may be the earliest miracle-worker narratives we have. Later biblical editors attributed Elisha’s wonders to YHWH, thus bringing the genre into Israel’s",
+   "date": "2026-12-07",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Antigo Testamento"
+   ]
+  },
+  {
+   "title": "Tomb of Ancient Greek Noblewoman Discovered",
+   "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/tomb-of-ancient-greek-noblewoman-discovered/",
+   "summary": "During salvage excavations in central Greece, archaeologists discovered a cemetery dating to the Archaic and Classical periods (c. 800–323 BCE). It was what they discovered",
+   "date": "2026-12-07",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Escavações",
+    "Línguas antigas"
+   ]
+  },
+  {
+   "title": "Three recent Hanukkah-related discoveries",
+   "url": "http://paleojudaica.blogspot.com/2026/12/three-recent-hanukkah-related.html",
+   "summary": "FOR HANUKKAH: Trio of new archaeological finds illuminates Hanukkah’s complex history. A Hasmonean coin, a Seleucid clay seal and currency showing a Greek war elephant provide historical links to the Maccabean Revolt and the Jewish victory over Hellenist rule (Zev Stub, Times of Israel).On the eve of Hanukkah, a Hasmonean-era coin bearing a design that appears on Israel’s modern two-shekel coin",
+   "date": "2026-12-07",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Judaísmo do Segundo Templo",
+    "Epigrafia e inscrições",
+    "Línguas antigas"
+   ]
+  },
+  {
+   "title": "S11 E3 The date of Christmas with Tom Schmidt",
+   "url": "https://tyndalehouse.com/2026/12/07/s11-e3-the-date-of-christmas-with-tom-schmidt/",
+   "summary": "In this week’s Advent episode , we speak with Tom Schmidt, an early church historian, about one of Christmas’s most enduring questions: Why do Christians celebrate Jesus’s birth on December 25th? In this episode, he discusses two major theories. The calculation Hypothesis Early Christians attempted to calculate the date of Jesus’s birth using biblical chronology ...",
+   "date": "2026-12-07",
+   "source": "Tyndale House",
+   "category": "manuscritos",
+   "kind": "instituicao",
+   "peer": false,
+   "tags": [
+    "Jesus histórico",
+    "Cristianismo primitivo"
+   ]
+  },
+  {
+   "title": "On Magdala",
+   "url": "http://paleojudaica.blogspot.com/2026/12/on-magdala.html",
+   "summary": "ARCHAEOLOGY: Magdala: The Greek-Named Galilee Port Linked to Mary Magdalene (STAFF, Greek City Times). A good, brief overview. For many PaleoJudaica posts on the Magdala stone, the ancient city of Magdala, and its two synagogues, start here (cf. here). Visit PaleoJudaica daily for the latest news on ancient Judaism and the biblical world.",
+   "date": "2026-12-07",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Jesus histórico",
+    "Línguas antigas",
+    "Liturgia e cânon"
+   ]
+  },
+  {
+   "title": "Mummy label with drawing of Horus: A 2,000-year-old 'toe tag' that accompanied a mummy from the embalmer to the cemetery",
+   "url": "https://www.livescience.com/archaeology/ancient-egyptians/mummy-label-with-drawing-of-horus-a-2-000-year-old-toe-tag-that-accompanied-a-mummy-from-the-embalmer-to-the-cemetery",
+   "summary": "Mummy labels in Roman-era Egypt included information about the deceased and were affixed to their corpse, like an ancient toe tag.",
+   "date": "2026-12-07",
+   "source": "Live Science",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "Jerusalem Camp of the Tenth Legion Found?",
+   "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-rome/jerusalem-camp-of-tenth-legion-found/",
+   "summary": "Early Roman-period road and ashlar curb excavated outside Jerusalem’s Old City walls. Photo by Broshi Mt. Zion Expedition. Many of us are fascinated by the",
+   "date": "2026-12-07",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Jerusalém",
+    "Escavações"
+   ]
+  },
+  {
+   "title": "What Does the Parable of the Talents Mean?",
+   "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-interpretation/what-does-the-parable-of-the-talents-mean/",
+   "summary": "Richard L. Rohrbaugh examines the Parable of the Talents’ meaning in his Biblical Views column “Reading the Bible Through Ancient Eyes” in BAR.",
+   "date": "2026-12-06",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": []
+  },
+  {
    "title": "Shapiro & Sabar, Ketubah Renaissance (JPS)",
    "url": "http://paleojudaica.blogspot.com/2026/12/shapiro-sabar-ketubah-renaissance-jps.html",
    "summary": "NEW BOOK FROM THE JEWISH PUBLICATION SOCIETY:Ketubah Renaissance The Artful Modern Revival of the Jewish Marriage Contract Categories: Award Winners & Finalists, Culture, Art & Music, History, Holidays & Lifecycle, New & Noteworthy Tags: Art, Judaica, ketubah, ketubot, marriage Michael Shapiro (author) Shalom Sabar (foreword) About the Book  28th Annual Foreword INDIES Book of",
@@ -161,6 +271,17 @@
     "Jesus histórico",
     "Interpretação e teologia"
    ]
+  },
+  {
+   "title": "Who Was St. Nicholas?",
+   "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/post-biblical-period/who-was-st-nicholas/",
+   "summary": "The legend of jolly old St. Nicholas evolved into Santa Claus in Christmas tradition, but who was St. Nicholas?",
+   "date": "2026-12-05",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": []
   },
   {
    "title": "VanderKam, The Jerusalem Temple after the Exile (Brill)",
@@ -578,6 +699,21 @@
    "kind": "noticia",
    "peer": false,
    "tags": []
+  },
+  {
+   "title": "‘Fiery grief’? A reassessment of the semantics of πυρόω in JIGRE 32, 37 and 83 (Leontopolis), the Septuagint and Paul (1Cor 7:9 and 2Cor 11:29)",
+   "url": "https://doi.org/10.13109/glot.2026.102.2.208",
+   "summary": "",
+   "date": "2026-12-01",
+   "source": "Glotta",
+   "authors": "Lucia Prauscello",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Paulo e as epístolas",
+    "Septuaginta"
+   ]
   },
   {
    "title": "Who Were the Phoenicians?",
@@ -3754,6 +3890,21 @@
    "tags": [
     "Novo Testamento",
     "Jesus histórico"
+   ]
+  },
+  {
+   "title": "Charles L. Quarles. New Testament Textual Criticism for the 21st Century: A Practical Guide",
+   "url": "https://doi.org/10.5325/bullbiblrese.36.1.0108",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "Bulletin for Biblical Research",
+   "authors": "Sungmin J. Park",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Novo Testamento",
+    "Crítica textual"
    ]
   },
   {
@@ -12794,7 +12945,7 @@
    "date": "2026-06-22",
    "source": "Biblical Interpretation",
    "authors": "Ekaterina E. Kozlova",
-   "category": "teologia",
+   "category": "arqueologia",
    "kind": "periodico",
    "peer": true,
    "tags": [
