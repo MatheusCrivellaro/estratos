@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:02+00:00",
+ "updated": "2026-12-07T06:57+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -90,7 +90,6 @@
   "NTT Journal for Theology and the Study of Religion",
   "Nova Religio",
   "Novum Testamentum",
-  "Old Testament Essays",
   "Open Journal of Science, Philosophy & Theology (ISSN: 3105-3041)",
   "Oxford Journal of Archaeology",
   "PARKS",
@@ -13069,56 +13068,6 @@
    "kind": "revista",
    "peer": false,
    "tags": []
-  },
-  {
-   "title": "The Abrahamic Call through Canonical Criticism: Genesis 12:1-9 and the Theological Reorientation of Scripture",
-   "url": "https://doi.org/10.17159/2312-3621/2026/v39n1a2",
-   "summary": "This study carries out an exegetical-theological analysis of Gen 12:1-9 through the canonical approach, highlighting the final form of the pericope as the locus of revelation and theological meaning. The canonical approach studies biblical passages within their canonical setting, taking into consideration the nature of their assigned authority. The study critiques the limitations of historical-critical approaches and proposes the canonical approach as a complementary hermeneutic that underscores theological coherence, intertextual resonance, and ecclesial relevance. The article argues that when Gen 12:1-9 is read from a canonical perspective, it manifests a coherent theological trajectory…",
-   "date": "2026-06-09",
-   "source": "Old Testament Essays",
-   "authors": "Michael Seheri",
-   "category": "manuscritos",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Novo Testamento",
-    "Liturgia e cânon",
-    "Interpretação e teologia"
-   ]
-  },
-  {
-   "title": "Septuagint Production and Reception: Conceptualising the LXX as 'African'",
-   "url": "https://doi.org/10.17159/2312-3621/2026/v39n1a9",
-   "summary": "This article reflects on the question of how we might understand the Septuagint to be 'African' and why such a designation is significant. African biblical scholarship has borrowed from African American biblical scholarship an interest in the Bible in Africa and as African. The article focuses on notions of African place, African identity, African production and African reception. The article undertakes an in-depth analysis of ancient African production and reception of the Septuagint, before turning to contemporary African reception, with a particular emphasis on socially engaged reception. The article understands that in contemporary LXX textual criticism production is reception,…",
-   "date": "2026-06-09",
-   "source": "Old Testament Essays",
-   "authors": "Gerald West",
-   "category": "manuscritos",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Crítica textual",
-    "Septuaginta",
-    "Interpretação e teologia"
-   ]
-  },
-  {
-   "title": "A Second Temple Priestly Elijah Tradition in Malachi",
-   "url": "https://doi.org/10.17159/2312-3621/2026/v39n1a4",
-   "summary": "This article demonstrates that the figures of Phineas and Elijah are conflated within the Hebrew Bible. This conflation occurs via literary connections between portrayals of Elijah in Kings and Phineas in Numbers. The conflation is shown to be assumed by the book of Malachi and is considered important for understanding key texts within the book of Malachi. This conflation makes sense of the eschatological Elijah tradition found in the appendix of Malachi which is otherwise unprecedented within the Hebrew Bible. The resulting priestly Elijah via the conflation of the prophet with the priest Phineas is shown to have rhetorical power for the book of Malachi which castigates corrupt priests…",
-   "date": "2026-06-09",
-   "source": "Old Testament Essays",
-   "authors": "Matthew Montgomery",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Judaísmo do Segundo Templo",
-    "Línguas antigas",
-    "Interpretação e teologia"
-   ]
   }
  ]
 }
