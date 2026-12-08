@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:24+00:00",
+ "updated": "2026-12-08T10:40+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -179,6 +179,21 @@
    ]
   },
   {
+   "title": "The Authority of the Septuagint after the Reformation",
+   "url": "https://textandcanon.org/the-authority-of-the-septuagint-after-the-reformation/",
+   "summary": "A depiction of the Westminster Assembly as painted by John Rogers Herbert. Image source As my previous article explained, the sixteenth-century Protestant Reformers were certainly aware of the discrepancies between the Hebrew text and the Septuagint, but none of them ever developed a significant view of the issue. The Reformers were basically content to assume the primacy of the Hebrew text, with some of them being willing to critique",
+   "date": "2026-12-07",
+   "source": "Text & Canon Institute",
+   "category": "manuscritos",
+   "kind": "instituicao",
+   "peer": false,
+   "tags": [
+    "Novo Testamento",
+    "Septuaginta",
+    "Línguas antigas"
+   ]
+  },
+  {
    "title": "S11 E3 The date of Christmas with Tom Schmidt",
    "url": "https://tyndalehouse.com/2026/12/07/s11-e3-the-date-of-christmas-with-tom-schmidt/",
    "summary": "In this week’s Advent episode , we speak with Tom Schmidt, an early church historian, about one of Christmas’s most enduring questions: Why do Christians celebrate Jesus’s birth on December 25th? In this episode, he discusses two major theories. The calculation Hypothesis Early Christians attempted to calculate the date of Jesus’s birth using biblical chronology ...",
@@ -223,15 +238,14 @@
   {
    "title": "Jerusalem Camp of the Tenth Legion Found?",
    "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-rome/jerusalem-camp-of-tenth-legion-found/",
-   "summary": "Early Roman-period road and ashlar curb excavated outside Jerusalem’s Old City walls. Photo by Broshi Mt. Zion Expedition. Many of us are fascinated by the",
+   "summary": "Many of us are fascinated by the Roman Empire, especially when its story intersects with Jewish and Christian history. One of the most famous such",
    "date": "2026-12-07",
    "source": "Biblical Archaeology Society",
    "category": "arqueologia",
    "kind": "revista",
    "peer": false,
    "tags": [
-    "Jerusalém",
-    "Escavações"
+    "Jerusalém"
    ]
   },
   {
@@ -3890,6 +3904,21 @@
    "tags": [
     "Novo Testamento",
     "Jesus histórico"
+   ]
+  },
+  {
+   "title": "David Davage, Mikael Larsson, and Lena-Sofia Tiemeyer, eds. Metaphors in the Prophetic Literature of the Hebrew Bible and Beyond",
+   "url": "https://doi.org/10.5325/bullbiblrese.36.1.0085",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "Bulletin for Biblical Research",
+   "authors": "Ross D. Harmon",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Antigo Testamento",
+    "Línguas antigas"
    ]
   },
   {
@@ -12945,7 +12974,7 @@
    "date": "2026-06-22",
    "source": "Biblical Interpretation",
    "authors": "Ekaterina E. Kozlova",
-   "category": "arqueologia",
+   "category": "teologia",
    "kind": "periodico",
    "peer": true,
    "tags": [
@@ -13193,32 +13222,6 @@
     "Novo Testamento",
     "Cristianismo primitivo"
    ]
-  },
-  {
-   "title_pt": "Como chegamos à Bíblia: A história das Escrituras",
-   "summary_pt": "Dirk Jongkind analisa detalhadamente a história de como a Bíblia chegou até nós.",
-   "title": "How we got the Bible: The story of Scripture",
-   "url": "https://tyndalehouse.com/2026/06/10/how-we-got-the-bible/",
-   "summary": "Dirk Jongkind takes a long look at the story of how the Bible came to us.",
-   "date": "2026-06-10",
-   "source": "Tyndale House",
-   "category": "manuscritos",
-   "kind": "instituicao",
-   "peer": false,
-   "tags": []
-  },
-  {
-   "title_pt": "Resposta do autor: Moulie Vidas sobre a ascensão do Talmud",
-   "summary_pt": "“The Rise of Talmud conclui com o argumento de que o Talmud era distinto porque centrava os humanos na leitura de outros humanos, em oposição aos humanos que leem Deus; vamos concluir este artigo com um argumento para os humanos lerem outros humanos em oposição às máquinas.”",
-   "title": "Author Response: Moulie Vidas on the Rise of Talmud",
-   "url": "https://www.ancientjewreview.com/read/2026/5/28/author-response-moulie-vidas-on-the-rise-of-talmud",
-   "summary": "“The Rise of Talmud concludes with the argument that Talmud was distinctive because it centered humans reading other humans, as opposed to humans reading God; let this piece conclude with an argument for humans reading other humans as opposed to machines.”",
-   "date": "2026-06-10",
-   "source": "Ancient Jew Review",
-   "category": "historia",
-   "kind": "revista",
-   "peer": false,
-   "tags": []
   }
  ]
 }
