@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:13+00:00",
+ "updated": "2026-12-09T10:18+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -90,7 +90,6 @@
   "Music & Letters",
   "NTT Journal for Theology and the Study of Religion",
   "Nova Religio",
-  "Novum Testamentum",
   "Open Journal of Science, Philosophy & Theology (ISSN: 3105-3041)",
   "Oxford Journal of Archaeology",
   "PARKS",
@@ -106,9 +105,9 @@
   "Religion Compass",
   "Religions",
   "Revue Sens",
-  "Revue des deux Mondes",
   "Scandinavian Journal of the Old Testament",
   "ScienceDaily - Arqueologia",
+  "Sociopolitical Sciences",
   "Speculum",
   "Stephanos Peer reviewed multilanguage scientific journal",
   "Studi Slavistici",
@@ -136,6 +135,19 @@
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "Visual Exemplars",
+   "url": "https://www.ancientjewreview.com/read/2026/12/7/visual-exemplars",
+   "summary": "It is still too rare to encounter a scholar steeped in Jewish literary traditions, equipped with art-historical methods, and with direct access to so many synagogues in the Middle East and ongoing projects in Israel. It is also more important than ever to grow the field of Jewish art history, which destabilizes stereotypical constructions of the artless, legalistic, hypertextual yet material Jew.",
+   "date": "2026-12-09",
+   "source": "Ancient Jew Review",
+   "category": "historia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Liturgia e cânon"
+   ]
+  },
   {
    "title": "The Ebionites: Jewish-Christians Who Did Not Think Jesus Was God",
    "url": "https://ehrmanblog.org/the-ebionites-jewish-christians-who-did-not-think-jesus-was-god/",
@@ -2220,21 +2232,6 @@
    "peer": false,
    "tags": [
     "Egito e Mesopotâmia"
-   ]
-  },
-  {
-   "title": "Jesus, the Poor, and Divine Repayment",
-   "url": "https://doi.org/10.1163/17455197-bja10065",
-   "summary": "This article argues that the historical Jesus urged his hearers to practice almsgiving and that this aspect of his message was shaped by a Jewish interpretive matrix that affirmed two related convictions: (1) good deeds accrue heavenly credit, and (2) sins incur spiritual debt (e.g., Anderson 2009, 2013; Gregory 2010). First, the article looks at the way scholars have noted the development of this conceptual outlook in early Jewish sources. Second, it shows how this interpretive framework is recurrently attested in our accounts of Jesus’s teachings (e.g., Eubank 2013, Giambrone 2017). Finally, that Jesus employed such imagery is supported by his effects—Paul and other early Jesus followers…",
-   "date": "2026-11-17",
-   "source": "Journal for the Study of the Historical Jesus",
-   "authors": "Michael Patrick Barber",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Jesus histórico",
-    "Paulo e as epístolas"
    ]
   },
   {
@@ -4540,22 +4537,6 @@
    "tags": [
     "Crítica textual",
     "Línguas antigas"
-   ]
-  },
-  {
-   "title": "Teaching the Historical Jesus: Can We Drop the Quests Already?",
-   "url": "https://doi.org/10.1163/17455197-bja10066",
-   "summary": "This article offers a critical reflection on the teaching of the historical Jesus in undergraduate theological education, with particular attention to the continued pedagogical use of the so-called “Quests for the Historical Jesus.” Writing from a Nordic theological context, the author reflects on developing and teaching a bachelor-level New Testament course within a Lutheran educational framework shaped by historical-critical methods and increasing methodological plurality. The article examines how introductory textbooks commonly present historical Jesus research through the narrative of the Three Quests. The author questions whether this historiographical framework remains pedagogically…",
-   "date": "2026-10-27",
-   "source": "Journal for the Study of the Historical Jesus",
-   "authors": "Anna Rebecca Solevåg",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Novo Testamento",
-    "Jesus histórico",
-    "Interpretação e teologia"
    ]
   },
   {
@@ -6898,6 +6879,22 @@
    ]
   },
   {
+   "title": "Teaching the Historical Jesus: Can We Drop the Quests Already?",
+   "url": "https://doi.org/10.1163/17455197-bja10066",
+   "summary": "This article offers a critical reflection on the teaching of the historical Jesus in undergraduate theological education, with particular attention to the continued pedagogical use of the so-called ‘Quests for the Historical Jesus.’ Writing from a Nordic theological context, the author reflects on developing and teaching a bachelor-level New Testament course within a Lutheran educational framework shaped by historical-critical methods and increasing methodological plurality. The article examines how introductory textbooks commonly present historical Jesus research through the narrative of the Three Quests. The author questions whether this historiographical framework remains pedagogically…",
+   "date": "2026-10-01",
+   "source": "Journal for the Study of the Historical Jesus",
+   "authors": "Anna Rebecca Solevåg",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Novo Testamento",
+    "Jesus histórico",
+    "Interpretação e teologia"
+   ]
+  },
+  {
    "title": "Roman Crucifixion Methods Reveal the History of Crucifixion",
    "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/crucifixion/roman-crucifixion-methods-reveal-the-history-of-crucifixion/",
    "summary": "What do we know about the history of crucifixion? Hershel Shanks looks at evidence of Roman crucifixion methods as analyzed from the remains found in Jerusalem of a young man crucified in the first century A.D.",
@@ -7005,6 +7002,21 @@
     "Novo Testamento",
     "Judaísmo do Segundo Templo",
     "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "Jesus, the Poor, and Divine Repayment",
+   "url": "https://doi.org/10.1163/17455197-bja10065",
+   "summary": "This article argues that the historical Jesus urged his hearers to practice almsgiving and that this aspect of his message was shaped by a Jewish interpretive matrix that affirmed two related convictions: (1) good deeds accrue heavenly credit, and (2) sins incur spiritual debt (e.g., Anderson 2009, 2013; Gregory 2010). First, the article looks at the way scholars have noted the development of this conceptual outlook in early Jewish sources. Second, it shows how this interpretive framework is recurrently attested in our accounts of Jesus’s teachings (e.g., Eubank 2013, Giambrone 2017). Finally, that Jesus employed such imagery is supported by his effects – Paul and other early Jesus…",
+   "date": "2026-10-01",
+   "source": "Journal for the Study of the Historical Jesus",
+   "authors": "Michael Patrick Barber",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Jesus histórico",
+    "Paulo e as epístolas"
    ]
   },
   {
@@ -11492,6 +11504,21 @@
    "tags": []
   },
   {
+   "title": "The role of Christianity in the fate of Russian women (philosophical and theological discussions of the late 19th – early 20th centuries)",
+   "url": "https://doi.org/10.33693/2223-0092-2026-16-3-181-188",
+   "summary": "This article examines the theological and philosophical debates of the late 19th and early 20th centuries regarding the changing status of women following the adoption of Christianity. On the one hand, most authors emphasized the change in the position of Russian women with the adoption of Christianity, both religiously and socially. However, while religious equality was recognized by virtually everyone, the normative understanding of women’s social status after the adoption of the new religion is unclear. On the other hand, in the late 19th century, explicitly emancipatory ideas began to be expressed. A view emerged that with the adoption of Christianity, the lot of Russian women not only…",
+   "date": "2026-08-05",
+   "source": "Sociopolitical Sciences",
+   "authors": "Natalia M. Markova",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Judaísmo do Segundo Templo",
+    "Interpretação e teologia"
+   ]
+  },
+  {
    "title_pt": "Sobre a possibilidade de que a GA 1506 possa não ter omitido Romanos 16:1-24, afinal",
    "summary_pt": "A colocação da doxologia romana em GA 1506 há muito cria muita confusão. Este manuscrito é uma cópia da coleção editada de trechos das Homilias sobre Romanos de João Crisóstomo. O texto bíblico está escrito em tinta vermelha, muitas vezes muito fraca, especialmente nas imagens de microfilme, enquanto o texto do comentário é escrito em tinta mais escura e muito mais fácil de ler. O aparato NA28 (na unidade de variação da doxologia) nos diz: “adicionar páginas 14,23 e páginas 15,33 (sed om. 16,1-24) 1506.” Esta é também a leitura fornecida na transcrição do IGNTP, em Text und Textwert e na literatura em geral. Algumas fontes (por exemplo, o artigo de Aland de 1979 “Der Schluß und die…",
    "title": "On the Possibility that GA 1506 May Not Have Omitted Romans 16:1–24 after All",
@@ -13271,102 +13298,6 @@
    "peer": false,
    "tags": [
     "Novo Testamento"
-   ]
-  },
-  {
-   "title_pt": "William Tyndale: O inglês mais importante da história?",
-   "summary_pt": "William Tyndale foi a primeira pessoa a traduzir o Novo Testamento (NT) do grego para o inglês, e este foi o primeiro NT impresso em inglês. Teve um impacto imenso no mundo de língua inglesa, que repercute até aos nossos tempos. Jerônimo traduzindo para o povo Tyndale mantém uma longa tradição de traduzir as Escrituras. ...",
-   "title": "William Tyndale: The most important Englishman in history?",
-   "url": "https://tyndalehouse.com/2026/06/11/william-tyndale-the-most-important-englishman-in-history/",
-   "summary": "William Tyndale was the first person to translate the New Testament (NT) into English from Greek, and this was the first NT printed in English. It had an immense impact on the English-speaking world, which reverberates down into our own time. Jerome translating for the people Tyndale stands in a long tradition of translating Scripture. ...",
-   "date": "2026-06-11",
-   "source": "Tyndale House",
-   "category": "manuscritos",
-   "kind": "instituicao",
-   "peer": false,
-   "tags": [
-    "Novo Testamento",
-    "Línguas antigas"
-   ]
-  },
-  {
-   "title_pt": "Espécime de Pauline Clavière, Grasset, 416 p., €24",
-   "title": "Spécimen de Pauline Clavière, Grasset, 416 p., 24 €",
-   "url": "https://doi.org/10.3917/rd2m.2607.0164",
-   "summary": "",
-   "date": "2026-06-11",
-   "source": "Revue des deux Mondes",
-   "authors": "Isabelle Lortholary",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Paulo e as epístolas"
-   ]
-  },
-  {
-   "title_pt": "S10E4 ‘Deus realmente disse?’ Navegando pelas primeiras dúvidas em Gênesis 3 | Aprofundamento em Gênesis 1-9",
-   "summary_pt": "Esta semana entramos no Jardim do Éden enquanto continuamos nossa primeira série de vídeos em Tyndale House, Cambridge, explorando Gênesis (A História da Criação). Embora esta série também esteja disponível em plataformas de podcast, ela foi pensada para ser assistida, com explicações visuais que complementam bem o texto. O episódio 4 examina os dramáticos versos de abertura ...",
-   "title": "S10E4 ‘Did God really say?’ Navigating the First Doubts in Genesis 3 | Genesis 1-9 Deep Dive",
-   "url": "https://tyndalehouse.com/2026/06/11/s10e4-did-god-really-say-navigating-the-first-doubts-in-genesis-3-genesis-1-9-deep-dive/",
-   "summary": "This week we step into the Garden of Eden as we continue our first video series from Tyndale House, Cambridge, exploring Genesis (The Creation Story). Although this series is also available on podcast platforms, it is designed to be watched, with visual explanations that complement the text well. Episode 4 examines the dramatic opening verses ...",
-   "date": "2026-06-11",
-   "source": "Tyndale House",
-   "category": "manuscritos",
-   "kind": "instituicao",
-   "peer": false,
-   "tags": [
-    "Antigo Testamento",
-    "Livros e eventos"
-   ]
-  },
-  {
-   "title_pt": "Como escolhemos qual tradução da Bíblia ler?",
-   "summary_pt": "Como sabemos qual tradução da Bíblia é a melhor para ler? Tony Watkins analisa as duas abordagens principais usadas para traduzir a Bíblia para ajudar a responder a esta pergunta.",
-   "title": "How do we choose which Bible translation to read?",
-   "url": "https://tyndalehouse.com/2026/06/11/bible-translations/",
-   "summary": "How do we know which translation of the Bible is the best one to read? Tony Watkins looks at the two main approaches used to translate the Bible to help answer this question.",
-   "date": "2026-06-11",
-   "source": "Tyndale House",
-   "category": "manuscritos",
-   "kind": "instituicao",
-   "peer": false,
-   "tags": []
-  },
-  {
-   "title_pt": "Edwin A. Juiz e o Estudo do Cristianismo Primitivo no Império Romano",
-   "summary_pt": "O antigo historiador Edwin A. Judge da Universidade Macquarie (Sydney) exerceu uma grande influência no estudo do cristianismo primitivo dentro do Império Romano. Após uma breve biografia acadêmica, este artigo concentra-se em dois elementos de sua erudição. Primeiro, é examinada a relevância frequentemente negligenciada de Judge como historiador romano para os estudos do Novo Testamento. Judge comparou a busca republicana do Ocidente latino pela glória por parte da nobreza romana com a abordagem do apóstolo Paulo, que repudiou a antiga cultura de ostentação através da sua autoparódia retórica, da sua falsificação do prémio corona muralis e da sua renúncia social. Em segundo lugar, o Juiz redefiniu a discussão do Novo Testamento sobre o social…",
-   "title": "Edwin A. Judge and the Study of Early Christianity within the Roman Empire",
-   "url": "https://doi.org/10.1163/15685365-12341760",
-   "summary": "The ancient historian Edwin A. Judge of Macquarie University (Sydney) exerted a major influence on the study of early Christianity within the Roman Empire. After a short academic biography, this article focuses on two elements of his scholarship. First, the often-overlooked relevance of Judge as a Roman historian for New Testament studies is examined. Judge contrasted the Latin West republican quest for glory on the part of the Roman nobility with the approach of the apostle Paul, who disavowed ancient boasting culture through his rhetorical self-parody, his spoofing of the corona muralis award, and his stepping down socially. Second, Judge reset New Testament discussion of the social…",
-   "date": "2026-06-11",
-   "source": "Novum Testamentum",
-   "authors": "James R. Harrison",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Novo Testamento",
-    "Paulo e as epístolas",
-    "Cristianismo primitivo",
-    "Línguas antigas"
-   ]
-  },
-  {
-   "title_pt": "Cidade dos Deuses: A Nova Jerusalém da Revelação de João no Cristianismo Primitivo, escrito por Nathan Betz",
-   "title": "City of Gods: The New Jerusalem of John’s Revelation in Early Christianity, written by Nathan Betz",
-   "url": "https://doi.org/10.1163/15685365-12341764",
-   "summary": "",
-   "date": "2026-06-11",
-   "source": "Novum Testamentum",
-   "authors": "Martin Karrer",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Jerusalém",
-    "Novo Testamento",
-    "Cristianismo primitivo"
    ]
   }
  ]
