@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:18+00:00",
+ "updated": "2026-12-10T03:25+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -136,6 +136,20 @@
  ],
  "articles": [
   {
+   "title": "Why Were Coin Hoards Buried Beneath Synagogues?",
+   "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/daily-life-and-practice/why-were-coin-hoards-buried-beneath-synagogues/",
+   "summary": "Over the past century, archaeologists have uncovered the remains of more than 100 ancient synagogues, offering valuable insights into Jewish communal life during the Hellenistic,",
+   "date": "2026-12-09",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Epigrafia e inscrições",
+    "Liturgia e cânon"
+   ]
+  },
+  {
    "title": "Visual Exemplars",
    "url": "https://www.ancientjewreview.com/read/2026/12/7/visual-exemplars",
    "summary": "It is still too rare to encounter a scholar steeped in Jewish literary traditions, equipped with art-historical methods, and with direct access to so many synagogues in the Middle East and ongoing projects in Israel. It is also more important than ever to grow the field of Jewish art history, which destabilizes stereotypical constructions of the artless, legalistic, hypertextual yet material Jew.",
@@ -146,6 +160,101 @@
    "peer": false,
    "tags": [
     "Liturgia e cânon"
+   ]
+  },
+  {
+   "title": "Uncovering Jerusalem’s First Wall",
+   "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/uncovering-jerusalems-first-wall/",
+   "summary": "The largest section of Jerusalem’s Hasmonean wall ever discovered has been uncovered in the Tower of David Museum complex, near the modern Jaffa Gate. Known",
+   "date": "2026-12-09",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Jerusalém",
+    "Judaísmo do Segundo Templo"
+   ]
+  },
+  {
+   "title": "The Pauline History of Hebrews. By Warren Campbell",
+   "url": "https://doi.org/10.1093/jts/flag084",
+   "summary": "",
+   "date": "2026-12-09",
+   "source": "The Journal of Theological Studies",
+   "authors": "Benjamin P Laird",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Paulo e as epístolas"
+   ]
+  },
+  {
+   "title": "The Judean community under Achaemenid Persian rule",
+   "url": "http://paleojudaica.blogspot.com/2026/12/the-judean-community-under-achaemenid.html",
+   "summary": "HISTORY: New Study Reveals How Ancient Judeans Lived Under Persian Rule (Nisha Zahid, Greek Reporter).A new study reveals how ancient Judeans lived under Persian rule, showing that many held government positions, owned property, and maintained close ties with imperial authorities. The research also highlights the economic pressures and religious tensions that shaped Judean communities more than",
+   "date": "2026-12-09",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia",
+    "Línguas antigas"
+   ]
+  },
+  {
+   "title": "Frost, The Second Life of a Phoenix (Sidestone, open access)",
+   "url": "http://paleojudaica.blogspot.com/2026/12/frost-second-life-of-phoenix-sidestone.html",
+   "summary": "THE AWOL BLOG: The Second Life of a Phoenix: Portrait of a Punic Ship Resurrected in a Sicilian Town. A hitherto unpublished, unfinished manuscript by Honor Frost. Available open access from Sidestone Press. For more on Honor Frost and her work, see here, here, and here. Cross-file under marine (maritime, underwater) archaeology and under Phoenician Watch and Punic Watch. Visit",
+   "date": "2026-12-09",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Crítica textual"
+   ]
+  },
+  {
+   "title": "Early Gentile Christians Who Claimed Jesus Was a “Mere Man” (i.e., not God)",
+   "url": "https://ehrmanblog.org/early-gentile-christians-who-claimed-jesus-was-a-mere-man-i-e-not-god/",
+   "summary": "The following description is drawn from my book The Orthodox Corruption of Scripture (Oxford University Press, 1993) ****************************** It might make sense that the Jewish-Christian Ebionites I discussed in the previous post were not the only ones who thought that Jesus was fully human but not actually “God.” They were Jews, who believed in only",
+   "date": "2026-12-09",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Jesus histórico"
+   ]
+  },
+  {
+   "title": "A Jesus-era oil lamp fragment from Chorazin",
+   "url": "http://paleojudaica.blogspot.com/2026/12/a-jesus-era-oil-lamp-fragment-from.html",
+   "summary": "HANUKKAH RELATED, SORT OF: Tourists From Texas Find First Artifact Clearly From Jesus' Time at Chorazin. The Galilean village that Jesus cursed existed in the Roman era, but no ruins and few remains from that time have been found there, until now (Ruth Schuster, Haaretz).Oil lamps are a dime a dozen in Israeli archaeology. But this one stands out because while Chorazin is mentioned in the New",
+   "date": "2026-12-09",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Jesus histórico"
+   ]
+  },
+  {
+   "title": "A Curious Feature of GA 0243",
+   "url": "https://evangelicaltextualcriticism.blogspot.com/2026/12/a-curious-feature-of-ga-0243.html",
+   "summary": "Yesterday, Peter Malik alerted me to a very curious feature of GA 0243, which I share with his permission. In the VMR, the ms contains 1 Corinthians 13:4–16:24, all of 2 Corinthians, and (in a separate fragment) Hebrews 1:1–4:3 on one folio and 12:20–13:25 on another. In Hebrews, there are marginal numbers and paragraph divisions that do not correspond to the standard system of kephalaia. The numbers (in Greek letter numerals) run from 1–6 on the first folio and 33–34 on the second. As it turns out, these numbers correspond precisely to the text division used in Chrysostom’s Homilies on Hebrews. Chrysostom follows no previous system of division—the text is basically split up based on how…",
+   "date": "2026-12-09",
+   "source": "Evangelical Textual Criticism",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Paulo e as epístolas",
+    "Línguas antigas"
    ]
   },
   {
@@ -245,7 +354,7 @@
   {
    "title": "2026 Annual Meeting Recap",
    "url": "https://www.asor.org/news/2026/12/am-recap-2026",
-   "summary": "ASOR 2026 Annual Meeting Recap Chicago and Hybrid | November 18–21 ASOR held its hybrid Annual Meeting last month, November 18–21, at the Hilton Chicago and online. More than 1,100 people were registered for the meeting, with approximately 900 attending …",
+   "summary": "ASOR 2026 Annual Meeting Recap Chicago and Hybrid | November 18–21 ASOR held its hybrid Annual Meeting last month, November 18–21, at the Hilton Chicago and online. More than 1,000 people were registered for the meeting, with approximately 900 attending …",
    "date": "2026-12-08",
    "source": "ASOR",
    "category": "arqueologia",
@@ -669,7 +778,7 @@
   {
    "title": "390 skulls excavated under Cartagena's Roman amphitheatre",
    "url": "http://paleojudaica.blogspot.com/2026/12/390-skulls-excavated-under-cartagenas.html",
-   "summary": "PUNIC WATCH: 390 skulls found under the Cartagena amphitheater that could be from the time of Scipio. The director of the excavations considers that it is an “exceptional” finding ().BARCELONA Excavations being carried out at the Roman amphitheatre of Cartagena (Murcia) have brought to light 390 human skulls, as well as nearly 300 bone remains and 22 horse skulls, which could correspond to the",
+   "summary": "PUNIC WATCH: 390 skulls found under the Cartagena amphitheater that could be from the time of Scipio. The director of the excavations considers that it is an “exceptional” finding (Ara).BARCELONA Excavations being carried out at the Roman amphitheatre of Cartagena (Murcia) have brought to light 390 human skulls, as well as nearly 300 bone remains and 22 horse skulls, which could correspond to the",
    "date": "2026-12-03",
    "source": "PaleoJudaica",
    "category": "manuscritos",
@@ -4078,18 +4187,6 @@
     "Línguas antigas",
     "Interpretação e teologia"
    ]
-  },
-  {
-   "title": "Back matter",
-   "url": "https://doi.org/10.3366/swc.2026.0576",
-   "summary": "",
-   "date": "2026-11-01",
-   "source": "Studies in World Christianity",
-   "authors": "",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
   },
   {
    "title": "Ancient ape fossil in Egypt could rewrite the story of human origins",
@@ -12639,6 +12736,18 @@
     "Interpretação e teologia",
     "Livros e eventos"
    ]
+  },
+  {
+   "title": "Back matter",
+   "url": "https://doi.org/10.3366/swc.2026.0561",
+   "summary": "",
+   "date": "2026-07-01",
+   "source": "Studies in World Christianity",
+   "authors": "",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
   },
   {
    "title": "Augustine and Rhetoric: Argumentative Strategies in Early Christianity , edited by Adam Ployd and Rafał Toczko",
