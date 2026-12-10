@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:25+00:00",
+ "updated": "2026-12-10T23:06+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -114,6 +114,7 @@
   "Studia Paedagogica Ignatiana",
   "Studia theologica",
   "Studies in World Christianity",
+  "TC: A Journal of Biblical Textual Criticism",
   "TELEIOS: Jurnal Teologi dan Pendidikan Agama Kristen",
   "Tel Aviv",
   "Text & Canon Institute",
@@ -135,6 +136,107 @@
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "Who Were the Amorites?",
+   "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/who-were-the-amorites/",
+   "summary": "“Son of man, make known to Jerusalem her abominations, and say, ‘Thus says the Lord God to Jerusalem: Your origin and your birth are of",
+   "date": "2026-12-10",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Jerusalém"
+   ]
+  },
+  {
+   "title": "The inattentive king and the drunken elephants",
+   "url": "http://paleojudaica.blogspot.com/2026/12/the-inattentive-king-and-drunken.html",
+   "summary": "FOR HANUKKAH, SORT OF: Ptolemy IV’s Decree to Crush the Jews with Drunken Elephants: 3 Maccabees (Dr. Michael J. Chan, Dr. Rabbi Zev Farber, TheTorah.com).Written by a Jew in Alexandria, Egypt, 3 Maccabees tells the story of Ptolemy IV, who tries to enter the Holy of Holies in 217 B.C.E. When God stops him, Ptolemy turns against Egypt's Jews. He has them transported down the Nile in chains and",
+   "date": "2026-12-10",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Antigo Testamento",
+    "Judaísmo do Segundo Templo",
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "The Siloam Pool: Where Jesus Healed the Blind Man",
+   "url": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-sites/the-siloam-pool-where-jesus-healed-the-blind-man/",
+   "summary": "The Siloam Pool has long been considered a sacred Christian site, even if the correct identification of the site itself was uncertain. According to the Gospel of John, it was at the Siloam Pool where Jesus healed the blind man (John 9:1–11).",
+   "date": "2026-12-10",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Jerusalém",
+    "Novo Testamento",
+    "Jesus histórico"
+   ]
+  },
+  {
+   "title": "Rare traces of Charlemagne's ninth-century invasions of Bohemia discovered in Czech Republic",
+   "url": "https://www.livescience.com/archaeology/rare-traces-of-charlemagnes-ninth-century-invasions-of-bohemia-discovered-in-czech-republic",
+   "summary": "Archaeologists have unearthed traces of two military camps that may date to Charlemagne's early-ninth-century invasions to bring the pagan Bohemians under his Christian rule.",
+   "date": "2026-12-10",
+   "source": "Live Science",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Escavações"
+   ]
+  },
+  {
+   "title": "Jesus’ Death, Resurrection, and Return: Intriguing Questions from Readers",
+   "url": "https://ehrmanblog.org/jesus-death-resurrection-and-return-intriguing-questions-from-readers/",
+   "summary": "QUESTION: I’m not Christian, but I read in Kierkegaard’s Concluding Unscientific Postscript that Christianity proclaims eternal life is attainable. So I read the New Testament with special attention to salvation and noticed two distinct voices: Jesus and Paul. Each speaks about salvation, but they seem to describe different paths. When a young man asked",
+   "date": "2026-12-10",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Novo Testamento",
+    "Jesus histórico",
+    "Paulo e as epístolas",
+    "Crítica textual"
+   ]
+  },
+  {
+   "title": "Hanukkah in the Israel in Their Land website",
+   "url": "http://paleojudaica.blogspot.com/2026/12/hanukkah-in-israel-in-their-land-website.html",
+   "summary": "ONLINE EXHIBITION: Ancient coins bring story of Maccabees to life (Steve Linde, The Jewish Star).As Jews around the world celebrate Chanukah, an Israeli website is bringing the ancient story of the Maccabees to life through archaeological discoveries, from coins bearing Hebrew inscriptions to oil lamps used more than 2,000 years ago. For AnaRina Kreisman, who manages Israel in Their Land, an",
+   "date": "2026-12-10",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Judaísmo do Segundo Templo",
+    "Epigrafia e inscrições",
+    "Línguas antigas"
+   ]
+  },
+  {
+   "title": "Contemporary Examinations of Classical Languages (Gorgias, open access)",
+   "url": "http://paleojudaica.blogspot.com/2026/12/contemporary-examinations-of-classical.html",
+   "summary": "THE AWOL BLOG: Contemporary Examinations of Classical Languages (Hebrew, Aramaic, Syriac, and Greek). New open-access book edited by Timothy Martin Lewis, Alison G. Salvesen & Beryl Turner, published in 2026 by Gorgias Press. Visit PaleoJudaica daily for the latest news on ancient Judaism and the biblical world.",
+   "date": "2026-12-10",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Cristianismo primitivo",
+    "Línguas antigas"
+   ]
+  },
   {
    "title": "Why Were Coin Hoards Buried Beneath Synagogues?",
    "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/daily-life-and-practice/why-were-coin-hoards-buried-beneath-synagogues/",
@@ -229,6 +331,17 @@
    "tags": [
     "Jesus histórico"
    ]
+  },
+  {
+   "title": "Annual Appeal from ASOR’s President",
+   "url": "https://www.asor.org/news/2026/12/annual-appeal",
+   "summary": "Annual Appeal from ASOR’s President December 9, 2026 Dear All, As we close in on the end of the year, I wanted to ask you to think about including ASOR in your end-of-year financial gifts. The reason I really enjoy …",
+   "date": "2026-12-09",
+   "source": "ASOR",
+   "category": "arqueologia",
+   "kind": "instituicao",
+   "peer": false,
+   "tags": []
   },
   {
    "title": "A Jesus-era oil lamp fragment from Chorazin",
@@ -4089,6 +4202,86 @@
    ]
   },
   {
+   "title": "Review of The Text of the Synoptic Gospels in the Writings of Origen, by Fiona Thompson",
+   "url": "https://doi.org/10.15699/tc.31.2026.19",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "TC: A Journal of Biblical Textual Criticism",
+   "authors": "Felix Arens",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Novo Testamento",
+    "Cristianismo primitivo",
+    "Livros e eventos"
+   ]
+  },
+  {
+   "title": "Review of The Greek New Testament, ed. by Hugh Houghton, Christos Karakolis, David Parker, Stephen Pisano, Holger Strutwolf, David Trobisch, and Klaus Wachtel",
+   "url": "https://doi.org/10.15699/tc.31.2026.14",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "TC: A Journal of Biblical Textual Criticism",
+   "authors": "Thomas J. Kraus",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Novo Testamento",
+    "Línguas antigas",
+    "Livros e eventos"
+   ]
+  },
+  {
+   "title": "Review of The Egyptian Background of the Septuagint: Lexical Items in Genesis, Exodus and Leviticus, by Camilla Recalcati",
+   "url": "https://doi.org/10.15699/tc.31.2026.17",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "TC: A Journal of Biblical Textual Criticism",
+   "authors": "Thomas J. Kraus",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Antigo Testamento",
+    "Septuaginta",
+    "Egito e Mesopotâmia",
+    "Línguas antigas"
+   ]
+  },
+  {
+   "title": "Review of Science, Technology, and Textual Criticism. Vol. 3D of A Companion to Textual Criticism, ed. by Marilyn Lundberg and Todd R. Hanneken",
+   "url": "https://doi.org/10.15699/tc.31.2026.15",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "TC: A Journal of Biblical Textual Criticism",
+   "authors": "Anthony Ferguson",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Crítica textual",
+    "Livros e eventos"
+   ]
+  },
+  {
+   "title": "Review of Early Christian Scripture and the Samaritan Pentateuch, by Bradley Marsh Jr.",
+   "url": "https://doi.org/10.15699/tc.31.2026.16",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "TC: A Journal of Biblical Textual Criticism",
+   "authors": "Davis M. Sutton",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Antigo Testamento",
+    "Cristianismo primitivo",
+    "Livros e eventos"
+   ]
+  },
+  {
    "title": "Presenting the Issue: Biblical Theology Bulletin November 2026",
    "url": "https://doi.org/10.1177/01461079261501564",
    "summary": "",
@@ -4187,6 +4380,18 @@
     "Línguas antigas",
     "Interpretação e teologia"
    ]
+  },
+  {
+   "title": "Back matter",
+   "url": "https://doi.org/10.3366/swc.2026.0576",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "Studies in World Christianity",
+   "authors": "",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
   },
   {
    "title": "Ancient ape fossil in Egypt could rewrite the story of human origins",
@@ -11974,7 +12179,7 @@
    "date": "2026-07-25",
    "source": "African Journal of Religious and Theological Studies",
    "authors": "Paul-Kolade Tubi, Ibrahim Joel, Zankawon Mercy Dauji-Ekpu",
-   "category": "arqueologia",
+   "category": "manuscritos",
    "kind": "periodico",
    "peer": true,
    "tags": [
@@ -12736,18 +12941,6 @@
     "Interpretação e teologia",
     "Livros e eventos"
    ]
-  },
-  {
-   "title": "Back matter",
-   "url": "https://doi.org/10.3366/swc.2026.0561",
-   "summary": "",
-   "date": "2026-07-01",
-   "source": "Studies in World Christianity",
-   "authors": "",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
   },
   {
    "title": "Augustine and Rhetoric: Argumentative Strategies in Early Christianity , edited by Adam Ployd and Rafał Toczko",
