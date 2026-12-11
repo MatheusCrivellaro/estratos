@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:06+00:00",
+ "updated": "2026-12-11T14:32+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -41,6 +41,7 @@
   "Folia Orientalia",
   "French Studies",
   "GEM: Germanistica Euromediterrae",
+  "Genealogy",
   "Glotta",
   "Gnosis",
   "Historische Zeitschrift",
@@ -130,12 +131,127 @@
   "Trio",
   "Tyndale House",
   "Verbum Vitae",
+  "Verbum et Ecclesia",
   "Word & Image",
   "Zeitschrift für Antikes Christentum / Journal of Ancient Christianity",
   "Învăţământ, Cercetare, Creaţie",
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "The semantic bridge: חֶבֶר, κοινόν and the institutional force of Pauline κοινωνία",
+   "url": "https://doi.org/10.4102/ve.v47i1.4044",
+   "summary": "The Hebrew term חֶבֶר [ḥeber] and the Greek term κοινόν [koinon] have been identified as semantic equivalents in numismatic scholarship: The legend הַיְּהוּדִים חֶבֶר on Hasmonean coins corresponds to ΚΟΙΝΟΝ on Greek polis coinage, both designating a corporate body or commonwealth. A systematic survey of Septuagint (LXX) renderings of the חבר-root documents a translational tendency: Across at least six books and multiple translators, the association senses of the root recurrently attracted the κοινωνία-family (κοινωνός, κοινωνέω, κοινός) and the semantically overlapping μετοχή-family (μέτοχος, μετοχή), alongside other renderings and exceptions to any simple semantic division. The mapping…",
+   "date": "2026-12-11",
+   "source": "Verbum et Ecclesia",
+   "authors": "Craig Fredrickson",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Paulo e as epístolas",
+    "Septuaginta",
+    "Judaísmo do Segundo Templo",
+    "Epigrafia e inscrições"
+   ]
+  },
+  {
+   "title": "The Dig Days of Summer",
+   "url": "https://www.biblicalarchaeology.org/daily/bas-dig-scholarships/dig-days-of-summer/",
+   "summary": "Every year, the Biblical Archaeology Society offers dig scholarships to selected applicants who wish to participate in a dig and demonstrate sufficient need. In this",
+   "date": "2026-12-11",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": []
+  },
+  {
+   "title": "Tamar Speaks: Competing Visions of Justice in 2 Samuel 13",
+   "url": "https://doi.org/10.1163/15685152-bja10092",
+   "summary": "Judith Herman’s Truth and Repair (2023) argues that the final stage of recovery from trauma is the establishment of justice and that survivors of trauma often envision justice differently from punitive legal systems. This article brings Herman’s framework into conversation with 2 Samuel 13 and investigates an oft-neglected question: What is Tamar’s vision of justice? I argue Tamar’s speech articulates a vision of justice at odds with the competing conceptions conceived by Amnon, Absalom, and the narrator. Moreover, I show how contemporary interpretation frequently privileges these competing visions of justice over Tamar’s own. I trace how Tamar’s words are marginalized within the text and…",
+   "date": "2026-12-11",
+   "source": "Biblical Interpretation",
+   "authors": "Eric D. McDonnell",
+   "category": "arqueologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Antigo Testamento"
+   ]
+  },
+  {
+   "title": "Prof. Hindy Najman at Oxford",
+   "url": "http://paleojudaica.blogspot.com/2026/12/prof-hindy-najman-at-oxford.html",
+   "summary": "ACADEMIC PROFILE: Hebrew Bible reading group at Oxford University with some lessons for us all. Professor Hindy Najman, who founded the Centre for the Study of the Bible at Oriel College, tells the JC how Jewish intellectual traditions are shaping the future of biblical scholarship (Jane Prinsley, The Jewish Chronicle).More than a decade on, Najman is at the centre of a biblical renaissance",
+   "date": "2026-12-11",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Antigo Testamento",
+    "Línguas antigas"
+   ]
+  },
+  {
+   "title": "Grammata Bay on the Greek island of Syros",
+   "url": "http://paleojudaica.blogspot.com/2026/12/grammata-bay-on-greek-island-of-syros.html",
+   "summary": "GREEK EPIGRAPHY: Grammata Bay: The Ancient Prayers Carved Into the Rocks of Syros (Bill Giannopoulos, Greek City Times).On the northwestern coast of the Greek island of Syros, a secluded bay holds a remarkable collection of messages left behind by sailors and travellers in antiquity and the Byzantine era. Known as Grammata Bay, the historic location takes its name from the Greek word grammata,",
+   "date": "2026-12-11",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Epigrafia e inscrições",
+    "Línguas antigas",
+    "Liturgia e cânon"
+   ]
+  },
+  {
+   "title": "Gender and Authority in Selected Megachurches in Nigeria: A “Hermeneutic of Life” Rereading of Pauline Texts",
+   "url": "https://doi.org/10.3390/genealogy10050239",
+   "summary": "Within Nigerian megachurches, the exclusion of general overseers’ wives from formal leadership is not accidental; it is the structured outcome of a mutually reinforcing relationship between patriarchal culture, literal biblical interpretation, and socially stratified ecclesial power. This article focuses on a specific and tractable problem: the hermeneutical basis by which the Living Faith Church International (Winners Chapel) and the Redeemed Christian Church of God (RCCG) deploy Pauline texts (particularly Ephesians 5:21–33, 1 Corinthians 11:2–16, and 1 Timothy 2:8–15) to restrict their founders’ wives to subordinate, supportive roles. Methodologically, this article employs a critical…",
+   "date": "2026-12-11",
+   "source": "Genealogy",
+   "authors": "Iliya Ogidis Moses",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Paulo e as epístolas",
+    "Interpretação e teologia"
+   ]
+  },
+  {
+   "title": "Dinah and Helen?",
+   "url": "http://paleojudaica.blogspot.com/2026/12/dinah-and-helen.html",
+   "summary": "JOHANNA MARKIND: Dinah and Helen: An Abduction to Explain a Conquest (TheTorah.com).When did Shechem become Israelite? Joshua gathers the tribes there for his final covenant, yet the book never recounts the city’s conquest. Genesis offers a backstory to this gathering. When the Hivite prince Shechem seizes Dinah, her brothers Simeon and Levi sack the city and bring her home. Greek tradition uses",
+   "date": "2026-12-11",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Antigo Testamento",
+    "Israel antigo",
+    "Línguas antigas"
+   ]
+  },
+  {
+   "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
+   "url": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
+   "summary": "Egyptologists talk about a 4,300-year-old death chapel with a 5-ton false door that visitors can see at the newly remodeled Penn Museum galleries.",
+   "date": "2026-12-11",
+   "source": "Live Science",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia"
+   ]
+  },
   {
    "title": "Who Were the Amorites?",
    "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/who-were-the-amorites/",
@@ -185,6 +301,19 @@
    "summary": "Archaeologists have unearthed traces of two military camps that may date to Charlemagne's early-ninth-century invasions to bring the pagan Bohemians under his Christian rule.",
    "date": "2026-12-10",
    "source": "Live Science",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Escavações"
+   ]
+  },
+  {
+   "title": "More than 50 meters of Phoenician wall and two new defensive towers uncovered at La Fonteta in Spain",
+   "url": "https://phys.org/news/2026-12-meters-phoenician-wall-defensive-towers.html",
+   "summary": "The University of Alicante (UA) and Guardamar del Segura Town Council, in Spain, uncovered a new 52-meter (171-foot) stretch of the Phoenician wall at the La Fonteta archaeological site in October, including two square towers. The excavation, in the southwestern sector of the settlement, has revealed one of the most significant defensive complexes of Iberian protohistory, notable for both its scale and its state of preservation.",
+   "date": "2026-12-10",
+   "source": "Phys.org - Arqueologia",
    "category": "ciencia",
    "kind": "noticia",
    "peer": false,
@@ -12179,7 +12308,7 @@
    "date": "2026-07-25",
    "source": "African Journal of Religious and Theological Studies",
    "authors": "Paul-Kolade Tubi, Ibrahim Joel, Zankawon Mercy Dauji-Ekpu",
-   "category": "manuscritos",
+   "category": "arqueologia",
    "kind": "periodico",
    "peer": true,
    "tags": [
