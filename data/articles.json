@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:32+00:00",
+ "updated": "2026-12-12T10:22+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -101,6 +101,7 @@
   "Phys.org - Arqueologia",
   "Pneuma",
   "Qadum: Journal of Excavation Reports from Israel",
+  "REFLEXUS - Revista Semestral de Teologia e Ciências das Religiões",
   "RELACult - Revista Latino-Americana de Estudos em Cultura e Sociedade",
   "Reading Acts",
   "Religion Compass",
@@ -195,6 +196,28 @@
    ]
   },
   {
+   "title": "Once mistaken for fungi, buried loaves reveal Indigenous breadmaking in the Amazon rainforest",
+   "url": "https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html",
+   "summary": "Bread is a major staple of diets around the world today. The origins of this technology tend to be associated with the emergence of grains like wheat, barley and rye in the Levant and their expansion across Europe. However, a new study by an international team shows that the Indigenous peoples of the Americas also have a long tradition of bread production.",
+   "date": "2026-12-11",
+   "source": "Phys.org - Arqueologia",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": []
+  },
+  {
+   "title": "January 2027 Gold Q&A Announcement",
+   "url": "https://ehrmanblog.org/january-2027-gold-qa-announcement/",
+   "summary": "Dear Gold Members, I can hardly believe we're already scheduling events for 2027! Our first Gold Q&A of the new year is scheduled for Sunday, January 17th at 3pm Eastern, and I hope you'll take advantage of this special perk of your Gold membership and join us. Have a question you've been wanting to ask",
+   "date": "2026-12-11",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": []
+  },
+  {
    "title": "Grammata Bay on the Greek island of Syros",
    "url": "http://paleojudaica.blogspot.com/2026/12/grammata-bay-on-greek-island-of-syros.html",
    "summary": "GREEK EPIGRAPHY: Grammata Bay: The Ancient Prayers Carved Into the Rocks of Syros (Bill Giannopoulos, Greek City Times).On the northwestern coast of the Greek island of Syros, a secluded bay holds a remarkable collection of messages left behind by sailors and travellers in antiquity and the Byzantine era. Known as Grammata Bay, the historic location takes its name from the Greek word grammata,",
@@ -225,6 +248,17 @@
    ]
   },
   {
+   "title": "Divers uncover submerged parts of a Bronze Age settlement off the coast of Israel",
+   "url": "https://phys.org/news/2026-12-divers-uncover-submerged-bronze-age.html",
+   "summary": "For thousands of years, the remains of an ancient Bronze Age settlement have been hidden beneath the waters of the Mediterranean off the coast of Israel. Now, thanks in part to the shifting sands of the seabed, archaeologists are getting a clearer picture of what was once a thriving maritime trading town.",
+   "date": "2026-12-11",
+   "source": "Phys.org - Arqueologia",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": []
+  },
+  {
    "title": "Dinah and Helen?",
    "url": "http://paleojudaica.blogspot.com/2026/12/dinah-and-helen.html",
    "summary": "JOHANNA MARKIND: Dinah and Helen: An Abduction to Explain a Conquest (TheTorah.com).When did Shechem become Israelite? Joshua gathers the tribes there for his final covenant, yet the book never recounts the city’s conquest. Genesis offers a backstory to this gathering. When the Hivite prince Shechem seizes Dinah, her brothers Simeon and Levi sack the city and bring her home. Greek tradition uses",
@@ -237,6 +271,33 @@
     "Antigo Testamento",
     "Israel antigo",
     "Línguas antigas"
+   ]
+  },
+  {
+   "title": "Dig Tales",
+   "url": "https://www.biblicalarchaeology.org/daily/bas-dig-scholarships/dig-tales/",
+   "summary": "Every year, the Biblical Archaeology Society offers dig scholarships to selected applicants who wish to participate in a dig and demonstrate sufficient need. In this Bible History",
+   "date": "2026-12-11",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": []
+  },
+  {
+   "title": "Como o justo viverá? A recepção de Habacuque 2,4 em Qumran e Paulo",
+   "url": "https://doi.org/10.20890/sh2hzc07",
+   "summary": "A oposição entre fé e obras tornou-se uma das principais categorias da recepção ocidental de Paulo, frequentemente associada ao contraste entre graça cristã e observância da Torá. Este artigo propõe reconsiderar essa construção a partir do horizonte judaico no qual se desenvolve a argumentação paulina. Por meio de análise histórico-crítica, filológico-semântica e comparativa, examinam-se as relações entre אֱמוּנָה (ʾĕmûnāh), πίστις (pistis), צדיק (ṣaddîq), δίκαιος (díkaios), מעשי התורה (maʿaśê ha-Torah) e ἔργα νόμου (érga nómou), com especial atenção à recepção de Habacuque 2,4 em 1QpHab, na Septuaginta, em Paulo, Hebreus e b. Makkot 24a. A documentação de Qumran demonstra que rigorosa…",
+   "date": "2026-12-11",
+   "source": "REFLEXUS - Revista Semestral de Teologia e Ciências das Religiões",
+   "authors": "Silvio Cezar José Pereira Gomes",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Manuscritos do Mar Morto",
+    "Antigo Testamento",
+    "Septuaginta"
    ]
   },
   {
