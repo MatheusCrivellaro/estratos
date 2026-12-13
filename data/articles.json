@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:22+00:00",
+ "updated": "2026-12-13T05:02+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -139,6 +139,49 @@
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "Why Not Change the Canon of the New Testament?",
+   "url": "https://ehrmanblog.org/why-not-change-the-canon-of-the-new-testament/",
+   "summary": "Here is an interesting question I received and my attempt to answer it! QUESTION: Given the criteria used to determine what would go on to constitute the New Testament canon, how is it that Hebrews and the book of Revelation remain part of the canon? I understand that Christians came to believe that they were",
+   "date": "2026-12-12",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Novo Testamento",
+    "Liturgia e cânon"
+   ]
+  },
+  {
+   "title": "What happened to Nefertiti?",
+   "url": "https://www.livescience.com/archaeology/ancient-egyptians/what-happened-to-nefertiti",
+   "summary": "The famous ancient Egyptian queen's life after her husband’s death is largely unknown",
+   "date": "2026-12-12",
+   "source": "Live Science",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "Sweeney, The Eternal Covenant in the Hebrew Bible and Beyond (OUP)",
+   "url": "http://paleojudaica.blogspot.com/2026/12/sweeney-eternal-covenant-in-hebrew.html",
+   "summary": "NEW BOOK FROM OXFORD UNIVERSITY PRESS:The Eternal Covenant in the Hebrew Bible and Beyond Marvin A. Sweeney £68.00 Hardback Published: 29 October 2026 260 Pages 235x156mm ISBN: 9780197745397 Also Available As: Paperback E-book Examines the overlooked concept of the Berit Olam, the Eternal Covenant, as an expression of Jewish Biblical Theology and Jewish Thought Explores Judaism's",
+   "date": "2026-12-12",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Antigo Testamento",
+    "Línguas antigas",
+    "Interpretação e teologia",
+    "Livros e eventos"
+   ]
+  },
   {
    "title": "The semantic bridge: חֶבֶר, κοινόν and the institutional force of Pauline κοινωνία",
    "url": "https://doi.org/10.4102/ve.v47i1.4044",
@@ -4570,18 +4613,6 @@
     "Línguas antigas",
     "Interpretação e teologia"
    ]
-  },
-  {
-   "title": "Back matter",
-   "url": "https://doi.org/10.3366/swc.2026.0576",
-   "summary": "",
-   "date": "2026-11-01",
-   "source": "Studies in World Christianity",
-   "authors": "",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
   },
   {
    "title": "Ancient ape fossil in Egypt could rewrite the story of human origins",
@@ -13133,6 +13164,18 @@
    ]
   },
   {
+   "title": "Back matter",
+   "url": "https://doi.org/10.3366/swc.2026.0561",
+   "summary": "",
+   "date": "2026-07-01",
+   "source": "Studies in World Christianity",
+   "authors": "",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
+  },
+  {
    "title": "Augustine and Rhetoric: Argumentative Strategies in Early Christianity , edited by Adam Ployd and Rafał Toczko",
    "url": "https://doi.org/10.5325/jhistrhetoric.29.2.0213",
    "summary": "",
@@ -13759,37 +13802,6 @@
    "tags": [
     "Antigo Testamento",
     "Egito e Mesopotâmia"
-   ]
-  },
-  {
-   "title_pt": "Atualização do verão de 2026",
-   "summary_pt": "Dr. Meade explica características da Poliglota Complutense para Tony Evans em locação na Espanha. Os últimos doze meses foram repletos de mudanças para nós, como fundadores do Text & Canon Institute. Em junho passado, mudamos nossas famílias de Phoenix para Kansas City, onde assumimos novos cargos de ensino no Seminário Teológico Batista do Meio-Oeste. É difícil acreditar que estamos aqui há pouco mais de um ano! O",
-   "title": "Summer 2026 Update",
-   "url": "https://textandcanon.org/summer-2026-update/",
-   "summary": "Dr. Meade explains features of the Complutensian Polyglot to Tony Evans on location in Spain. The last twelve months have been full of changes for us as founders of the Text & Canon Institute. Last June, we moved our families from Phoenix to Kansas City where we took up new teaching positions at Midwestern Baptist Theological Seminary. It’s hard to believe we’ve now been here just over a year! The",
-   "date": "2026-06-15",
-   "source": "Text & Canon Institute",
-   "category": "manuscritos",
-   "kind": "instituicao",
-   "peer": false,
-   "tags": [
-    "Liturgia e cânon",
-    "Interpretação e teologia"
-   ]
-  },
-  {
-   "title_pt": "Lições aprendidas com os magos",
-   "summary_pt": "Os doze versículos sobre os Magos em Mateus não convidam a respostas finais; eles convidam atenção, paciência e persistência para continuar cavando.",
-   "title": "Lessons Learned from the Magi",
-   "url": "https://www.ancientjewreview.com/read/2025/12/12/lessons-learned-from-the-magi",
-   "summary": "The twelve verses about the Magi in Matthew do not invite final answers; they invite attention, patience, and the persistence to keep digging.",
-   "date": "2026-06-15",
-   "source": "Ancient Jew Review",
-   "category": "historia",
-   "kind": "revista",
-   "peer": false,
-   "tags": [
-    "Novo Testamento"
    ]
   }
  ]
