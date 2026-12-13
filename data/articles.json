@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:02+00:00",
+ "updated": "2026-12-13T22:06+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -140,6 +140,46 @@
  ],
  "articles": [
   {
+   "title": "Smith, An Exotic Apocalypse (Eisenbrauns/Penn State)",
+   "url": "http://paleojudaica.blogspot.com/2026/12/smith-exotic-apocalypse-eisenbraunspenn.html",
+   "summary": "NEW BOOK FROM EISENBRAUNS/PENN STATE UNIVERSITY PRESS:An Exotic Apocalypse Revelation and the Appropriation of Judaism in the Roman Empire Daniel C. Smith ... $119.99 | Hardcover Edition ISBN: 978-1-64602-388-2 DOI: 10.5325/b.20269848 Available as an e-book 266 pages 6\" × 9\" 10 b&w illustrations 2026 Religions in the Ancient Mediterranean Description The book of Revelation has long",
+   "date": "2026-12-13",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Antigo Testamento",
+    "Novo Testamento",
+    "Livros e eventos"
+   ]
+  },
+  {
+   "title": "Sex and Gender: They Ain’t What They Used To Be!",
+   "url": "https://ehrmanblog.org/sex-and-gender-they-aint-what-they-used-to-be/",
+   "summary": "Here is an issue that regularly comes up when people what to talk to me about the Bible: how do we explain its views on sex and sexuality, in particular with respect to same-sex relations? I've talked about it on the blog before, but maybe it's important to talk about it here again! It comes",
+   "date": "2026-12-13",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": []
+  },
+  {
+   "title": "How Bad Was the Babylonian Exile?",
+   "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/how-bad-was-the-babylonian-exile/",
+   "summary": "Was there really weeping from the Judahite exiles by the rivers of Babylon? New evidence suggests that life was actually pretty good for some Judahite deportees and their successors.",
+   "date": "2026-12-13",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Israel antigo",
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
    "title": "Why Not Change the Canon of the New Testament?",
    "url": "https://ehrmanblog.org/why-not-change-the-canon-of-the-new-testament/",
    "summary": "Here is an interesting question I received and my attempt to answer it! QUESTION: Given the criteria used to determine what would go on to constitute the New Testament canon, how is it that Hebrews and the book of Revelation remain part of the canon? I understand that Christians came to believe that they were",
@@ -151,6 +191,20 @@
    "tags": [
     "Novo Testamento",
     "Liturgia e cânon"
+   ]
+  },
+  {
+   "title": "Where Is Biblical Bethsaida?",
+   "url": "https://www.biblicalarchaeology.org/daily/news/where-is-biblical-bethsaida/",
+   "summary": "The ancient village of Bethsaida frequently mentioned in the Gospels is believed to be located on the northern shore of the Sea of Galilee, but where precisely the abandoned city lies remains a fiercely-debated question among scholars.",
+   "date": "2026-12-12",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Novo Testamento",
+    "Jesus histórico"
    ]
   },
   {
@@ -7543,6 +7597,19 @@
    ]
   },
   {
+   "title_pt": "Introdução",
+   "title": "Introduction",
+   "url": "https://doi.org/10.1163/15685179-bja10087",
+   "summary": "",
+   "date": "2026-10-01",
+   "source": "Dead Sea Discoveries",
+   "authors": "Matthew Goff, Elisa Uusimäki",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
+  },
+  {
    "title": "Editorial Foreword",
    "url": "https://doi.org/10.1177/1476993x261496165",
    "summary": "",
@@ -10907,19 +10974,6 @@
    ]
   },
   {
-   "title_pt": "Introdução",
-   "title": "Introduction",
-   "url": "https://doi.org/10.3167/ej.2026.590202",
-   "summary": "From 20–22 May 2025, the research project ‘Trials and Transmissions: Mapping the Legacy of the German Refugee Rabbinate’ of LMU München and the Jüdisches Museum Franken in Fürth invited a group of experts to a workshop to gain a larger global and comparative perspective on the cultural transfers, the discussions, constructions, deconstructions and uses of their ‘Jewish heritage’ by refugee rabbis who had left Germany during the Nazi period and beyond. The event was generously supported by the Hanns-Seidel-Stiftung in Munich, the Münchner Universitätsgesellschaft , the Bavarian-American Academy and the Wissenschaftliche Arbeitsgemeinschaft der Leo-Baeck-Institute in Deutschland and was…",
-   "date": "2026-09-01",
-   "source": "European Judaism",
-   "authors": "Cornelia Wilhelm",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
-  },
-  {
    "title_pt": "Como o Dr. Rabino Bradley Shavit Artson mudou de ideia?",
    "summary_pt": "SIMPÓSIO: MUDEI DE IDEIA: Quando parei de ver a Bíblia apenas como boa, ela melhorou (Dr. Rabino Bradley Shavit Artson, TheTorah.com). Por volta do meio da escola rabínica, à medida que me aprofundava no Tanakh e na lei rabínica, e tinha acesso tanto à academia moderna quanto ao parshanut tradicional, continuei encontrando passagens impossíveis de domesticar. Neste ponto, minha estratégia original começou a",
    "title": "How did Dr. Rabbi Bradley Shavit Artson change his mind?",
@@ -12218,7 +12272,7 @@
    "date": "2026-07-31",
    "source": "Journal of Bible & classical languages and literature",
    "authors": "Minsu Oh",
-   "category": "historia",
+   "category": "manuscritos",
    "kind": "periodico",
    "peer": true,
    "tags": [
