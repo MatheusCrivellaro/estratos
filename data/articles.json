@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:06+00:00",
+ "updated": "2026-12-14T13:18+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -140,6 +140,19 @@
  ],
  "articles": [
   {
+   "title": "Veiled Woman Statue Found on Paul’s Route",
+   "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-rome/veiled-woman-statue-found-on-pauls-route/",
+   "summary": "Turkey’s Ministry of Culture and Tourism announced the discovery of an intact life-sized Roman marble statue from the ancient city of Perga (near modern Antalya).",
+   "date": "2026-12-14",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Paulo e as epístolas"
+   ]
+  },
+  {
    "title": "Smith, An Exotic Apocalypse (Eisenbrauns/Penn State)",
    "url": "http://paleojudaica.blogspot.com/2026/12/smith-exotic-apocalypse-eisenbraunspenn.html",
    "summary": "NEW BOOK FROM EISENBRAUNS/PENN STATE UNIVERSITY PRESS:An Exotic Apocalypse Revelation and the Appropriation of Judaism in the Roman Empire Daniel C. Smith ... $119.99 | Hardcover Edition ISBN: 978-1-64602-388-2 DOI: 10.5325/b.20269848 Available as an e-book 266 pages 6\" × 9\" 10 b&w illustrations 2026 Religions in the Ancient Mediterranean Description The book of Revelation has long",
@@ -210,7 +223,7 @@
   {
    "title": "What happened to Nefertiti?",
    "url": "https://www.livescience.com/archaeology/ancient-egyptians/what-happened-to-nefertiti",
-   "summary": "The famous ancient Egyptian queen's life after her husband’s death is largely unknown",
+   "summary": "The famous ancient Egyptian queen's life after her husband’s death is largely unknown.",
    "date": "2026-12-12",
    "source": "Live Science",
    "category": "ciencia",
@@ -1484,6 +1497,22 @@
    "kind": "blog",
    "peer": false,
    "tags": []
+  },
+  {
+   "title": "Book Review: Revisiting Second Temple Judaism GurtnerDaniel M.StuckenbruckLoren T. (eds), Second Temple Judaism in Scholarly Perspective: Advancing Recent Developments (London: Bloomsbury T&T Clark, 2025. £63.00. pp. xiii + 242, ISBN:…",
+   "url": "https://doi.org/10.1177/00145246261504521",
+   "summary": "",
+   "date": "2026-12-01",
+   "source": "The Expository Times",
+   "authors": "Grant Macaskill",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Antigo Testamento",
+    "Judaísmo do Segundo Templo",
+    "Livros e eventos"
+   ]
   },
   {
    "title": "Alexander the Great's tomb complex has been found in Alexandria, archaeologist claims",
@@ -4669,6 +4698,18 @@
    ]
   },
   {
+   "title": "Back matter",
+   "url": "https://doi.org/10.3366/swc.2026.0576",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "Studies in World Christianity",
+   "authors": "",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
+  },
+  {
    "title": "Ancient ape fossil in Egypt could rewrite the story of human origins",
    "url": "https://www.sciencedaily.com/releases/2026/10/261031011638.htm",
    "summary": "A 17- to 18-million-year-old ape fossil discovered in Egypt is challenging long-held beliefs about where the ancestors of humans and other modern apes first evolved. Scientists now suspect that North Africa and the Middle East, rather than East Africa, may have been the cradle of modern ape evolution.",
@@ -7595,19 +7636,6 @@
     "Jesus histórico",
     "Paulo e as epístolas"
    ]
-  },
-  {
-   "title_pt": "Introdução",
-   "title": "Introduction",
-   "url": "https://doi.org/10.1163/15685179-bja10087",
-   "summary": "",
-   "date": "2026-10-01",
-   "source": "Dead Sea Discoveries",
-   "authors": "Matthew Goff, Elisa Uusimäki",
-   "category": "manuscritos",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
   },
   {
    "title": "Editorial Foreword",
@@ -10974,6 +11002,19 @@
    ]
   },
   {
+   "title_pt": "Introdução",
+   "title": "Introduction",
+   "url": "https://doi.org/10.3167/ej.2026.590202",
+   "summary": "From 20–22 May 2025, the research project ‘Trials and Transmissions: Mapping the Legacy of the German Refugee Rabbinate’ of LMU München and the Jüdisches Museum Franken in Fürth invited a group of experts to a workshop to gain a larger global and comparative perspective on the cultural transfers, the discussions, constructions, deconstructions and uses of their ‘Jewish heritage’ by refugee rabbis who had left Germany during the Nazi period and beyond. The event was generously supported by the Hanns-Seidel-Stiftung in Munich, the Münchner Universitätsgesellschaft , the Bavarian-American Academy and the Wissenschaftliche Arbeitsgemeinschaft der Leo-Baeck-Institute in Deutschland and was…",
+   "date": "2026-09-01",
+   "source": "European Judaism",
+   "authors": "Cornelia Wilhelm",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
+  },
+  {
    "title_pt": "Como o Dr. Rabino Bradley Shavit Artson mudou de ideia?",
    "summary_pt": "SIMPÓSIO: MUDEI DE IDEIA: Quando parei de ver a Bíblia apenas como boa, ela melhorou (Dr. Rabino Bradley Shavit Artson, TheTorah.com). Por volta do meio da escola rabínica, à medida que me aprofundava no Tanakh e na lei rabínica, e tinha acesso tanto à academia moderna quanto ao parshanut tradicional, continuei encontrando passagens impossíveis de domesticar. Neste ponto, minha estratégia original começou a",
    "title": "How did Dr. Rabbi Bradley Shavit Artson change his mind?",
@@ -12272,7 +12313,7 @@
    "date": "2026-07-31",
    "source": "Journal of Bible & classical languages and literature",
    "authors": "Minsu Oh",
-   "category": "manuscritos",
+   "category": "historia",
    "kind": "periodico",
    "peer": true,
    "tags": [
@@ -13218,18 +13259,6 @@
    ]
   },
   {
-   "title": "Back matter",
-   "url": "https://doi.org/10.3366/swc.2026.0561",
-   "summary": "",
-   "date": "2026-07-01",
-   "source": "Studies in World Christianity",
-   "authors": "",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
-  },
-  {
    "title": "Augustine and Rhetoric: Argumentative Strategies in Early Christianity , edited by Adam Ployd and Rafał Toczko",
    "url": "https://doi.org/10.5325/jhistrhetoric.29.2.0213",
    "summary": "",
@@ -13840,22 +13869,6 @@
    "tags": [
     "Novo Testamento",
     "Livros e eventos"
-   ]
-  },
-  {
-   "title_pt": "Lendo o Conflito no Talmud Babilônico: Por Trás da Fragilidade da Mente",
-   "summary_pt": "Em vez de retratar o sábio como um mero canal para a verdade divina, estas histórias apresentam a Torá como emergindo da identidade individual do sábio e profundamente ligada à sua personalidade. Consequentemente, uma lesão à honra de um sábio não é apenas uma lesão à própria pessoa, mas também ao mundo do aprendizado da Torá e à criatividade associada a ele.",
-   "title": "Reading Conflict in the Babylonian Talmud: Behind The Fragility of the Mind",
-   "url": "https://www.ancientjewreview.com/read/2026/6/16/reading-conflict-in-the-babylonian-talmud-behind-the-fragility-of-the-mind",
-   "summary": "Rather than portraying the sage as a mere conduit for divine truth, these stories present Torah as emerging from the sage’s individual identity and as deeply bound up with his personality. Consequently, an injury to a sage’s honor is not merely an injury to the person himself, but also to the world of Torah learning and creativity associated with him.",
-   "date": "2026-06-16",
-   "source": "Ancient Jew Review",
-   "category": "historia",
-   "kind": "revista",
-   "peer": false,
-   "tags": [
-    "Antigo Testamento",
-    "Egito e Mesopotâmia"
    ]
   }
  ]
