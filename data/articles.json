@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:59+00:00",
+ "updated": "2026-12-16T06:53+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -13,7 +13,6 @@
   "Archiving Conference",
   "Asian Theatre Journal",
   "Athens Journal of History",
-  "Australian Energy Producers Journal",
   "Babcock University Journal of History and International Studies (BUJOHIS)",
   "Berliner Anwaltsblatt",
   "Bible & Interpretation",
@@ -82,6 +81,7 @@
   "Karanos. Bulletin of Ancient Macedonian Studies",
   "Karto-Teka Gdańska",
   "Khoa Học Công Giáo và Đời Sống",
+  "La Géographie",
   "Live Science",
   "M/C Journal",
   "MELUS: Multi-Ethnic Literature of the United States",
@@ -114,7 +114,6 @@
   "Stephanos Peer reviewed multilanguage scientific journal",
   "Studi Slavistici",
   "Studia Paedagogica Ignatiana",
-  "Studia theologica",
   "Studies in World Christianity",
   "TC: A Journal of Biblical Textual Criticism",
   "TELEIOS: Jurnal Teologi dan Pendidikan Agama Kristen",
@@ -138,6 +137,137 @@
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "Were Jesus and Christ Two Different Beings?",
+   "url": "https://ehrmanblog.org/were-jesus-and-christ-two-different-beings-2/",
+   "summary": "It took a long time for early Christians to work out who Christ was (to the satisfaction of most thinkers at the time). I've just devoted several posts to early Christians who understood that Jesus was fully human and was not, therefore, inherently, innately, actually, divine. (Christians were often simply labeled \"adoptionists\" because they believed",
+   "date": "2026-12-15",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Jesus histórico",
+    "Cristianismo primitivo"
+   ]
+  },
+  {
+   "title": "Pottery study shows how experience shapes what craftspeople notice",
+   "url": "https://phys.org/news/2026-12-pottery-craftspeople.html",
+   "summary": "Whether archaeologists are investigating the earliest cities in human history in Mesopotamia, excavating parts of ancient Rome or examining Neolithic graves in northern Germany, a large proportion of the finds that come to light are ceramic vessels or shards of them. Given the great significance of pottery for understanding the human past, scientists are also interested in how people learn the craft of pottery and what role their perception plays in this process.",
+   "date": "2026-12-15",
+   "source": "Phys.org - Arqueologia",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Escavações",
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "On ancient synagogue coin hoards",
+   "url": "http://paleojudaica.blogspot.com/2026/12/on-ancient-synagogue-coin-hoards.html",
+   "summary": "BIBLE HISTORY DAILY: Why Were Coin Hoards Buried Beneath Synagogues? Uncovering an ancient Jewish mystery (Lauren K. McCormick).Coin hoards have been discovered beneath the floors of approximately two dozen ancient synagogues in Israel and the Diaspora. The consistent placement of the coins suggests they were deliberately placed there. Why would anyone bury coins they did not intend to retrieve?",
+   "date": "2026-12-15",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Epigrafia e inscrições",
+    "Liturgia e cânon"
+   ]
+  },
+  {
+   "title": "More on the Cartagena amphitheatre mass grave",
+   "url": "http://paleojudaica.blogspot.com/2026/12/more-on-cartagena-amphitheatre-mass.html",
+   "summary": "PUNIC WATCH: Archaeologists Found Hundreds of Skulls Buried Beneath a Roman Amphitheater in Spain. The Bones May Belong to Victims of a 209 B.C.E. Massacre. Excavations in Cartagena unearthed at least 390 human skulls and 22 horse skulls. Researchers suspect that the mass grave is connected to Scipio Africanus’ conquest of Qart Hadasht during the Second Punic War (Meilan Solly, The Smithsonian).",
+   "date": "2026-12-15",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Escavações"
+   ]
+  },
+  {
+   "title": "Michael C. Legaspi, Job (CCF)",
+   "url": "https://readingacts.com/2026/12/15/michael-c-legaspi-job-ccf/",
+   "summary": "How do I find Scripture interpreted rabbinic literature?",
+   "date": "2026-12-15",
+   "source": "Reading Acts",
+   "category": "teologia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Antigo Testamento"
+   ]
+  },
+  {
+   "title": "Does the Merneptah Stele Contain the First Mention of Israel?",
+   "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/does-the-merneptah-stele-contain-the-first-mention-of-israel/",
+   "summary": "Does this fragmentary hieroglyphic inscription contain the first mention of Israel? According to a recently published article by Manfred Görg, Peter van der Veen and Christoffer Theis, the name-ring on the right may indeed read “Israel,” and they date it almost 200 years earlier than the reference to Israel on the Merneptah Stele.",
+   "date": "2026-12-15",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Epigrafia e inscrições",
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "December's Christmas Eve 'Cold Moon' will be the biggest and brightest supermoon since 2018",
+   "url": "https://www.livescience.com/space/the-moon/decembers-full-cold-moon-arrives-just-in-time-for-christmas-how-to-see-the-biggest-and-brightest-supermoon-since-2018",
+   "summary": "The final full moon of 2026 will be the biggest and brightest since January 2018, rising just before Christmas and appearing high in the winter night sky.",
+   "date": "2026-12-15",
+   "source": "Live Science",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": []
+  },
+  {
+   "title": "December 25th and Christmas",
+   "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/new-testament/december-25th-and-christmas/",
+   "summary": "﻿ This article was updated on December 19, 2025. When did December 25 become the date for Christmas? In the Winter 2022 issue of Biblical",
+   "date": "2026-12-15",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": []
+  },
+  {
+   "title": "A papyrus from ancient Egypt holds a clue to how black ink evolved",
+   "url": "https://phys.org/news/2026-12-papyrus-ancient-egypt-clue-black.html",
+   "summary": "Much of what we know about life in ancient Egypt comes from writings that have survived for thousands of years. However, the history of the materials used to produce these documents is less well understood. Now, two researchers at the University of Hamburg in Germany have made a discovery that could help fill a gap in our understanding of how black writing ink evolved.",
+   "date": "2026-12-15",
+   "source": "Phys.org - Arqueologia",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Crítica textual",
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "A Carthaginian coin hoard found in Spain",
+   "url": "http://paleojudaica.blogspot.com/2026/12/a-carthaginian-coin-hoard-found-in-spain.html",
+   "summary": "PUNIC WATCH: Malaga University studies 2,300 Carthaginian coins found by chance in Melilla, which may have been on their way to Malaga. Analysis of the cargo believed to have come from a sunken ship will shed light on how the money used to support the army during the Second Punic War was produced (Susana Zamora, Sur in English).[University of Málaga archaeologist Bartolomé] Mora began his initial",
+   "date": "2026-12-15",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Epigrafia e inscrições"
+   ]
+  },
   {
    "title": "Veiled Woman Statue Found on Paul’s Route",
    "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-rome/veiled-woman-statue-found-on-pauls-route/",
@@ -1550,6 +1680,20 @@
    "peer": false,
    "tags": [
     "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "Pauline Vilain-Carlotti. L’épreuve du feu. Flammarion, 272 pages, 21 €",
+   "url": "https://doi.org/10.3917/geo.1603.0052a",
+   "summary": "",
+   "date": "2026-12-01",
+   "source": "La Géographie",
+   "authors": "Pascal Mayer",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Paulo e as epístolas"
    ]
   },
   {
@@ -4799,6 +4943,18 @@
     "Línguas antigas",
     "Interpretação e teologia"
    ]
+  },
+  {
+   "title": "Back matter",
+   "url": "https://doi.org/10.3366/swc.2026.0576",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "Studies in World Christianity",
+   "authors": "",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
   },
   {
    "title": "Ancient ape fossil in Egypt could rewrite the story of human origins",
@@ -13350,18 +13506,6 @@
    ]
   },
   {
-   "title": "Back matter",
-   "url": "https://doi.org/10.3366/swc.2026.0561",
-   "summary": "",
-   "date": "2026-07-01",
-   "source": "Studies in World Christianity",
-   "authors": "",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
-  },
-  {
    "title": "Augustine and Rhetoric: Argumentative Strategies in Early Christianity , edited by Adam Ployd and Rafał Toczko",
    "url": "https://doi.org/10.5325/jhistrhetoric.29.2.0213",
    "summary": "",
@@ -13892,54 +14036,6 @@
     "Judaísmo do Segundo Templo",
     "Escavações",
     "Israel antigo"
-   ]
-  },
-  {
-   "title_pt": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
-   "title": "Sophia and Christ: The Connection in Pauline Theology?",
-   "url": "https://doi.org/10.5507/sth.2026.009",
-   "summary": "",
-   "date": "2026-06-18",
-   "source": "Studia theologica",
-   "authors": "Branislav Ďurica",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Paulo e as epístolas",
-    "Interpretação e teologia"
-   ]
-  },
-  {
-   "title_pt": "Discurso Plenário: Senadora Pauline Hanson",
-   "summary_pt": "A senadora líder de uma nação, Pauline Hanson, faz um discurso de abertura descrevendo as prioridades políticas de uma nação para a indústria de petróleo e gás da Austrália. Senadora Pauline Hanson – Líder, Uma Nação",
-   "title": "Plenary Address: Senator Pauline Hanson",
-   "url": "https://doi.org/10.1071/ep26587",
-   "summary": "One Nation Leader Senator Pauline Hanson delivers a keynote address outlining One Nation’s policy priorities for Australia's oil and gas industry. Senator Pauline Hanson – Leader, One Nation",
-   "date": "2026-06-18",
-   "source": "Australian Energy Producers Journal",
-   "authors": "Pauline Hanson",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Paulo e as epístolas"
-   ]
-  },
-  {
-   "title_pt": "Em conversa com a senadora Pauline Hanson",
-   "summary_pt": "A senadora Pauline Hanson, líder de uma nação, junta-se a Chris Uhlmann para esta discussão 'In Conversation'. Senadora Pauline Hanson – Líder, Uma Nação Facilitada por Chris Uhlmann – Sky News",
-   "title": "In Conversation with Senator Pauline Hanson",
-   "url": "https://doi.org/10.1071/ep26588",
-   "summary": "One Nation Leader Senator Pauline Hanson joins Chris Uhlmann for this 'In Conversation' discussion. Senator Pauline Hanson – Leader, One Nation Facilitated by Chris Uhlmann – Sky News",
-   "date": "2026-06-18",
-   "source": "Australian Energy Producers Journal",
-   "authors": "Pauline Hanson, Chris Uhlmann",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Paulo e as epístolas"
    ]
   }
  ]
