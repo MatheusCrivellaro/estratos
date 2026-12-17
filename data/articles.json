@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:59+00:00",
+ "updated": "2026-12-17T01:07+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -152,6 +152,19 @@
    ]
   },
   {
+   "title": "Submerged Bronze Age Harbor Town Mapped",
+   "url": "https://archaeology.org/news/2026/12/16/submerged-bronze-age-harbor-town-mapped/",
+   "summary": "HAIFA, ISRAEL—Researchers led by Marko Runjajić of the University of Haifa have surveyed Tel Nami,",
+   "date": "2026-12-16",
+   "source": "Archaeology Magazine",
+   "category": "ciencia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Escavações"
+   ]
+  },
+  {
    "title": "New biblical etc. Oxyrhynchus manuscripts",
    "url": "http://paleojudaica.blogspot.com/2026/12/new-biblical-etc-oxyrhynchus-manuscripts.html",
    "summary": "ANNOUNCEMENT: 'Christian Books from Oxyrhynchus' (Oxford University Faculty of Classics). HT Todd Bolen at the Bible Places Blog.We are pleased to announce the launch of a new AHRC-funded project, Christian Books from Oxyrhynchus, which will run from November 2026 until October 2030. The project is a collaboration between UCL (Nikolaos Gonis, Project Lead), Oxford (Amin Benaissa, Alison Salvesen",
@@ -219,6 +232,19 @@
    "peer": false,
    "tags": [
     "Manuscritos do Mar Morto"
+   ]
+  },
+  {
+   "title": "Babylonian Erra Epic: 120 previously unknown lines discovered",
+   "url": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html",
+   "summary": "Enrique Jiménez, an Assyriologist at Ludwig-Maximilians-Universität in Munich (LMU), has worked alongside Anmar A. Fadhil from the University of Baghdad to discover previously unknown parts of one of the most important literary works of ancient Mesopotamia—the Erra Epic, whose significance is surpassed only by the Epic of Gilgamesh.",
+   "date": "2026-12-16",
+   "source": "Phys.org - Arqueologia",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia"
    ]
   },
   {
@@ -5077,6 +5103,18 @@
     "Línguas antigas",
     "Interpretação e teologia"
    ]
+  },
+  {
+   "title": "Back matter",
+   "url": "https://doi.org/10.3366/swc.2026.0576",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "Studies in World Christianity",
+   "authors": "",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
   },
   {
    "title": "Ancient ape fossil in Egypt could rewrite the story of human origins",
@@ -13626,18 +13664,6 @@
     "Interpretação e teologia",
     "Livros e eventos"
    ]
-  },
-  {
-   "title": "Back matter",
-   "url": "https://doi.org/10.3366/swc.2026.0561",
-   "summary": "",
-   "date": "2026-07-01",
-   "source": "Studies in World Christianity",
-   "authors": "",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
   },
   {
    "title": "Augustine and Rhetoric: Argumentative Strategies in Early Christianity , edited by Adam Ployd and Rafał Toczko",
