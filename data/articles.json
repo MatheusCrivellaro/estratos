@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:07+00:00",
+ "updated": "2026-12-17T05:41+00:00",
  "sources": [
   "ASOR",
   "African Journal of Religious and Theological Studies",
@@ -12816,22 +12816,6 @@
    ]
   },
   {
-   "title_pt": "Betume do Mar Morto na mumificação egípcia e o topônimo 'Djahy' no papiro Boulaq III",
-   "title": "Dead Sea Bitumen in Egyptian Mummification and the Toponym ‘Djahy’ in Papyrus Boulaq III",
-   "url": "https://doi.org/10.1080/03344355.2026.2609319",
-   "summary": "",
-   "date": "2026-07-29",
-   "source": "Tel Aviv",
-   "authors": "Ella Karev",
-   "category": "manuscritos",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Crítica textual",
-    "Egito e Mesopotâmia"
-   ]
-  },
-  {
    "title_pt": "Por que Paulo escreveu aos gálatas? Gálatas 4.20 e a estratégia epistolar de Paulo",
    "summary_pt": "A declaração de Paulo em Gálatas 4.20 (“Gostaria de poder estar presente convosco agora e mudar o meu tom”) é comumente lida como evidência de que, embora Paulo preferisse abordar pessoalmente a crise da Gálata, ele foi impedido pelas circunstâncias de fazê-lo e, portanto, recorreu à escrita. Este artigo desafia essa suposição. Argumenta que a leitura dominante de Gálatas como uma “carta de emergência” repousa menos no texto em si do que em estruturas biográficas herdadas moldadas pela cronologia baseada em Atos e por uma hierarquia implícita que privilegia a comunicação face a face em detrimento da mediação epistolar. Reexaminando Gálatas 4.12-20 em seu contexto retórico, o artigo mostra que o desejo de Paulo de…",
    "title": "Why Did Paul Write to the Galatians? Galatians 4.20 and Paul’s Epistolary Strategy",
@@ -13496,6 +13480,22 @@
     "Antigo Testamento",
     "Judaísmo do Segundo Templo",
     "Línguas antigas"
+   ]
+  },
+  {
+   "title_pt": "Betume do Mar Morto na mumificação egípcia e o topônimo 'Djahy' no papiro Boulaq III",
+   "title": "Dead Sea Bitumen in Egyptian Mummification and the Toponym ‘Djahy’ in Papyrus Boulaq III",
+   "url": "https://doi.org/10.1080/03344355.2026.2609319",
+   "summary": "",
+   "date": "2026-07-03",
+   "source": "Tel Aviv",
+   "authors": "Ella Karev",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Crítica textual",
+    "Egito e Mesopotâmia"
    ]
   },
   {
