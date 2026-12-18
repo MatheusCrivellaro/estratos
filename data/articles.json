@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-17T23:06+00:00",
+ "updated": "2026-12-18T05:03+00:00",
  "sources": [
+  "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
   "African Journal of Religious and Theological Studies",
   "Al-Adyan: Journal of Religious Studies",
@@ -191,6 +192,20 @@
    ]
   },
   {
+   "title": "Jassen, Alex P. &amp; Schiffman, Lawrence, H. (eds.) (2024). The Dead Sea Scrolls: New Insights on Ancient Texts. Cham: Palgrave Macmillan",
+   "url": "https://doi.org/10.20318/arys.2026.9810",
+   "summary": "",
+   "date": "2026-12-17",
+   "source": "ARYS. Antigüedad: Religiones y Sociedades",
+   "authors": "Carl E. Savage",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Manuscritos do Mar Morto"
+   ]
+  },
+  {
    "title": "How Christ Left Jesus Before He Died",
    "url": "https://ehrmanblog.org/a-surprising-account-of-christ-leaving-jesus-before-he-died/",
    "summary": "There are some truly bizarre writings from early Christianity. Now that I've tried to explain the Gnostic \"separationist\" Christology that maintained Jesus and Christ were two different beings, a human (Jesus) temporarily inhabited by a divine essence (Christ), I thought it would be useful to show how this view appears in at least one Gnostic",
@@ -251,6 +266,20 @@
    "category": "manuscritos",
    "kind": "blog",
    "peer": false,
+   "tags": [
+    "Livros e eventos"
+   ]
+  },
+  {
+   "title": "Altmann, Peter &amp; Angelini, Anna (2024). To Eat or Not to Eat. Studies on the Biblical Dietary Prohibitions. Archaeology and Bible, 9. Tübingen: Mohr Siebeck",
+   "url": "https://doi.org/10.20318/arys.2026.9953",
+   "summary": "",
+   "date": "2026-12-17",
+   "source": "ARYS. Antigüedad: Religiones y Sociedades",
+   "authors": "Stefania Ermidoro",
+   "category": "arqueologia",
+   "kind": "periodico",
+   "peer": true,
    "tags": [
     "Livros e eventos"
    ]
