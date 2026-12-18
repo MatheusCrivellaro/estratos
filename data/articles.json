@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:03+00:00",
+ "updated": "2026-12-18T13:19+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -110,6 +110,7 @@
   "Revue Sens",
   "Scandinavian Journal of the Old Testament",
   "ScienceDaily - Arqueologia",
+  "Scrinium",
   "Sociopolitical Sciences",
   "Speculum",
   "Stephanos Peer reviewed multilanguage scientific journal",
@@ -138,6 +139,64 @@
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "Review of Dudziński, Carthaginians and Sicily",
+   "url": "http://paleojudaica.blogspot.com/2026/12/review-of-dudzinski-carthaginians-and.html",
+   "summary": "BRYN MAYR CLASSICAL REVIEW: Carthaginians and Sicily: empire by inertia.Andrzej Dudziński, Carthaginians and Sicily: empire by inertia. Routledge studies in ancient history. London: Routledge, 2025. Pp. 170. ISBN 9781032256764. Review by Chris de Lisle, Durham University. christopher.de-lisle@durham.ac.uk ... This slim but significant volume is an updated version of the author’s",
+   "date": "2026-12-18",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Livros e eventos"
+   ]
+  },
+  {
+   "title": "More on the Ramla incantation bowls",
+   "url": "http://paleojudaica.blogspot.com/2026/12/more-on-ramla-incantation-bowls.html",
+   "summary": "APOTROPAIC ARTIFACTS: First-ever ‘demon traps’ unearthed in Israel could be missing link in spread of ancient magic. 1,000-year-old clay bowls found in Ramle, inscribed with protective spells, may link a ritual practiced by Babylonian Jews centuries earlier to metal versions used later across Egypt and the Levant (Zev Stub, Times of Israel).The bowls, discovered nearly intact last summer during a",
+   "date": "2026-12-18",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Crítica textual",
+    "Escavações",
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "More Monumental Jerusalem Waterworks Discovered",
+   "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/more-monumental-jerusalem-waterworks-discovered/",
+   "summary": "Archaeologists working in the Givati Parking Lot in the City of David excavations have uncovered a large underground channel that carried rainwater along Jerusalem’s Central",
+   "date": "2026-12-18",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Jerusalém",
+    "Escavações"
+   ]
+  },
+  {
+   "title": "A 'Christmas-ish' Scholion on Rev 17:10",
+   "url": "https://evangelicaltextualcriticism.blogspot.com/2026/12/a-christmas-ish-scholion-on-rev-1710.html",
+   "summary": "For some days now the internet has been abuzz with Tom Schmid's recent work on the origins of Christmas , especially in regard to the earliest literary references to the birth of Jesus on 25 Dec. As I was reading through the body of this material, I was reminded of a scholion I had recently worked on in preparing one of my editions for the forthcoming book on the paratexts and codicology of the manuscripts of Revelation. The scholion occurs in the majuscule 051 ( in margine ) and two Athos minuscules 2073 2254 (both in textu ), expounding on Rev 17:10 , and is based on the famous passage from Hippolytus, Commentarium in Danielem IV (Bonwetsch-Richard 244.6-246.14 + 248.10-11). The scholion…",
+   "date": "2026-12-18",
+   "source": "Evangelical Textual Criticism",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Antigo Testamento",
+    "Novo Testamento",
+    "Jesus histórico",
+    "Crítica textual"
+   ]
+  },
   {
    "title": "Where Was Jesus Born?",
    "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/where-was-jesus-born/",
@@ -325,6 +384,22 @@
     "Novo Testamento",
     "Judaísmo do Segundo Templo",
     "Epigrafia e inscrições"
+   ]
+  },
+  {
+   "title": "The Raising of the Hands and Open-Armed Prayer",
+   "url": "https://doi.org/10.1163/18177565-bja10174",
+   "summary": "This paper examines ritual gestures – specifically the raising of the hands and open-armed prayer – as described in the Classical Armenian (Grabar) translation of the Bible. By comparing Armenian expressions with their corresponding ancient Hebrew and Greek source texts, and by analyzing their literary context, the study explores the semantic range of the idioms denoting these gestures. It identifies their connection to concepts such as blessing, thanksgiving, confession, supplication, humility, and intercessory prayer for divine protection. The article examines how these expressions specify the direction and positioning of the hands, distinguishing between explicit textual details and…",
+   "date": "2026-12-16",
+   "source": "Scrinium",
+   "authors": "Haykazun (Vahan) Sahakyan, Arpine Avetisyan, Hakob Qyoseyan",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Crítica textual",
+    "Línguas antigas",
+    "Liturgia e cânon"
    ]
   },
   {
@@ -909,6 +984,23 @@
    "kind": "blog",
    "peer": false,
    "tags": []
+  },
+  {
+   "title": "Historical Transformation From Biblical Monotheism to Pauline Christianity. Part I",
+   "url": "https://doi.org/10.17265/2159-550x/2026.12.001",
+   "summary": "The relationship between Biblical monotheism, the teachings attributed to Jesus of Nazareth, and the theology developed in the Pauline Epistles has remained one of the central questions in the history of Christianity. While Judaism, Christianity, and Islam all trace their spiritual origins to Abraham, they differ fundamentally in their understanding of God, divine revelation, the identity of Jesus, and the concept of salvation. These differences have stimulated centuries of theological debate concerning the continuity and transformation of biblical monotheism. The biblical monotheism reflected in the Gospels, including Jesus’ declaration that he came not to abolish the Law but to fulfil…",
+   "date": "2026-12-11",
+   "source": "Journal of History Research",
+   "authors": "Larysa Karaliova",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Novo Testamento",
+    "Jesus histórico",
+    "Paulo e as epístolas",
+    "Interpretação e teologia"
+   ]
   },
   {
    "title": "Grammata Bay on the Greek island of Syros",
@@ -5293,18 +5385,6 @@
     "Línguas antigas",
     "Interpretação e teologia"
    ]
-  },
-  {
-   "title": "Back matter",
-   "url": "https://doi.org/10.3366/swc.2026.0576",
-   "summary": "",
-   "date": "2026-11-01",
-   "source": "Studies in World Christianity",
-   "authors": "",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
   },
   {
    "title": "Ancient ape fossil in Egypt could rewrite the story of human origins",
@@ -13854,6 +13934,18 @@
     "Interpretação e teologia",
     "Livros e eventos"
    ]
+  },
+  {
+   "title": "Back matter",
+   "url": "https://doi.org/10.3366/swc.2026.0561",
+   "summary": "",
+   "date": "2026-07-01",
+   "source": "Studies in World Christianity",
+   "authors": "",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
   },
   {
    "title": "Augustine and Rhetoric: Argumentative Strategies in Early Christianity , edited by Adam Ployd and Rafał Toczko",
