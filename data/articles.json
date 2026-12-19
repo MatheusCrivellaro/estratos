@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:57+00:00",
+ "updated": "2026-12-19T12:49+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -139,6 +139,35 @@
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "Was Jesus Fully God and Therefore … Not Human?",
+   "url": "https://ehrmanblog.org/was-jesus-fully-god-and-therefore-not-human/",
+   "summary": "As we have seen, there were some early Christians who thought Jesus Christ was fully human, and so, as a consequence, was not by nature or essence “God” (the “adoptionists”). Others thought he was two different beings, a fully human Jesus, and a divine being Christ, who came into him at his baptism and left",
+   "date": "2026-12-19",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Jesus histórico",
+    "Cristianismo primitivo"
+   ]
+  },
+  {
+   "title": "Buster & Walton, The Book of Daniel, Chapters 7–12 (Eerdmans)",
+   "url": "http://paleojudaica.blogspot.com/2026/12/buster-walton-book-of-daniel-chapters.html",
+   "summary": "NEW BOOK FROM EERDMANS:The Book of Daniel, Chapters 7–12 by Aubrey E. Buster and John H. Walton Series: New International Commentary on the Old Testament (NICOT) Imprint: Eerdmans 630 Pages, 6.12 × 9.25 in HARDCOVER 9780802884558 Publication Date: November 12, 2026 $54.99 £40.99 EBOOK 9781467471145 Publication Date: November 12, 2026 DESCRIPTION An indispensable resource for preaching",
+   "date": "2026-12-19",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Antigo Testamento",
+    "Novo Testamento",
+    "Livros e eventos"
+   ]
+  },
   {
    "title": "Tyndale House Carol Service 2026",
    "url": "https://tyndalehouse.com/2026/12/18/tyndale-house-carol-service/",
@@ -13264,7 +13293,7 @@
    "date": "2026-07-25",
    "source": "African Journal of Religious and Theological Studies",
    "authors": "Paul-Kolade Tubi, Ibrahim Joel, Zankawon Mercy Dauji-Ekpu",
-   "category": "arqueologia",
+   "category": "manuscritos",
    "kind": "periodico",
    "peer": true,
    "tags": [
@@ -14562,7 +14591,7 @@
    "date": "2026-06-22",
    "source": "Biblical Interpretation",
    "authors": "Ekaterina E. Kozlova",
-   "category": "arqueologia",
+   "category": "teologia",
    "kind": "periodico",
    "peer": true,
    "tags": [
