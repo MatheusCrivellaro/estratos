@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:57+00:00",
+ "updated": "2026-12-19T04:57+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -140,15 +140,17 @@
  ],
  "articles": [
   {
-   "title": "Tyndale House Carol Service",
+   "title": "Tyndale House Carol Service 2026",
    "url": "https://tyndalehouse.com/2026/12/18/tyndale-house-carol-service/",
-   "summary": "Carol service celebrates Christmas in future home of Tyndale House library collection. Tyndale House welcomed supporters, neighbours, scholars, and members of the local community to a special carol service held within the future home of its internationally important library collection in Cambridge. The service brought together trustees, project partners and, friends of Tyndale House to ...",
+   "summary": "Tyndale House welcomed supporters, neighbours, scholars, and members of the local community to a special carol service held within the future home of its internationally important library collection in Cambridge. The service brought together trustees, project partners and, friends of Tyndale House to celebrate the birth of Jesus Christ through traditional carols, Bible readings, and ...",
    "date": "2026-12-18",
    "source": "Tyndale House",
    "category": "manuscritos",
    "kind": "instituicao",
    "peer": false,
-   "tags": []
+   "tags": [
+    "Jesus histórico"
+   ]
   },
   {
    "title": "Second Edition of Tyndale House Greek New Testament Sent to Publisher!",
@@ -162,6 +164,20 @@
    "tags": [
     "Novo Testamento",
     "Línguas antigas"
+   ]
+  },
+  {
+   "title": "S11E5 Who were the Magi who visited Jesus?",
+   "url": "https://tyndalehouse.com/2026/12/18/s11e5-who-were-the-magi-who-visited-jesus/",
+   "summary": "In this final episode of our Advent series, we turn our attention to some of the most intriguing visitors in the Christmas story: the Magi. Who were they, where did they come from, and what does the Bible actually tell us about their journey to see Jesus? In this special role-reversal episode, Tyndale House Principal, ...",
+   "date": "2026-12-18",
+   "source": "Tyndale House",
+   "category": "manuscritos",
+   "kind": "instituicao",
+   "peer": false,
+   "tags": [
+    "Jesus histórico",
+    "Escavações"
    ]
   },
   {
@@ -230,6 +246,20 @@
     "Jerusalém",
     "Judaísmo do Segundo Templo",
     "Escavações"
+   ]
+  },
+  {
+   "title": "Forget 'The Odyssey'—follow the true story of 10,000 Greek mercenaries fighting for their lives across ancient Persia",
+   "url": "https://phys.org/news/2026-12-odyssey-true-story-greek-mercenaries.html",
+   "summary": "\"The Odyssey\" is one of the oldest surviving poems about an adventurous journey between fantasy and real-world geography. But Odysseus was not the only ancient Greek to face the dangers of the unknown.",
+   "date": "2026-12-18",
+   "source": "Phys.org - Arqueologia",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia",
+    "Línguas antigas"
    ]
   },
   {
@@ -14532,7 +14562,7 @@
    "date": "2026-06-22",
    "source": "Biblical Interpretation",
    "authors": "Ekaterina E. Kozlova",
-   "category": "teologia",
+   "category": "arqueologia",
    "kind": "periodico",
    "peer": true,
    "tags": [
