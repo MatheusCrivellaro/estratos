@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:16+00:00",
+ "updated": "2026-12-20T04:40+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -13,7 +13,6 @@
   "Archimag",
   "Archiving Conference",
   "Asian Theatre Journal",
-  "Athens Journal of History",
   "Babcock University Journal of History and International Studies (BUJOHIS)",
   "Berliner Anwaltsblatt",
   "Bible & Interpretation",
@@ -44,6 +43,7 @@
   "Genealogy",
   "Glotta",
   "Gnosis",
+  "HIPHIL Novum",
   "Historische Zeitschrift",
   "Horizons in Biblical Theology",
   "INTERNATIONAL JOURNAL OF RELIGIOUS AND CULTURAL PRACTICE",
@@ -55,7 +55,6 @@
   "International Journal of Humanities, Educational and Literary Research and Innovations",
   "International Journal of Science and Research (IJSR)",
   "International Journal of Science and Research Archive",
-  "International Journal of Systematic Theology",
   "Interpretation: A Journal of Bible and Theology",
   "Iranian Studies",
   "Irish Theological Quarterly",
@@ -165,6 +164,23 @@
    "tags": [
     "Antigo Testamento",
     "Novo Testamento",
+    "Livros e eventos"
+   ]
+  },
+  {
+   "title": "A Text-Fabric Dataset of the Dead Sea Scrolls",
+   "url": "https://doi.org/10.7146/hn.171089",
+   "summary": "This paper presents the Text-Fabric dataset of the Dead Sea Scrolls, published by the project Creating Annotated Corpora of Classical Hebrew Texts (CACCHT). The dataset makes the transcriptions and word-level annotations of Martin Abegg and his colleagues available as open, citable research data, versioned on GitHub and archived with a DOI on Zenodo. We describe how the corpus is modelled as a graph. Its smallest unit is the sign, which lets the dataset record what is physically preserved on a manuscript and what modern editors have supplied: the features rec and unc show reconstructed letters and uncertain readings, so that the fragmentary state of the scrolls is represented in the data…",
+   "date": "2026-12-19",
+   "source": "HIPHIL Novum",
+   "authors": "Martijn Naaijer, Thijs Amersfoort",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Manuscritos do Mar Morto",
+    "Crítica textual",
+    "Línguas antigas",
     "Livros e eventos"
    ]
   },
@@ -5522,6 +5538,18 @@
     "Línguas antigas",
     "Interpretação e teologia"
    ]
+  },
+  {
+   "title": "Back matter",
+   "url": "https://doi.org/10.3366/swc.2026.0576",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "Studies in World Christianity",
+   "authors": "",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
   },
   {
    "title": "Ancient ape fossil in Egypt could rewrite the story of human origins",
@@ -14073,18 +14101,6 @@
    ]
   },
   {
-   "title": "Back matter",
-   "url": "https://doi.org/10.3366/swc.2026.0561",
-   "summary": "",
-   "date": "2026-07-01",
-   "source": "Studies in World Christianity",
-   "authors": "",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
-  },
-  {
    "title": "Augustine and Rhetoric: Argumentative Strategies in Early Christianity , edited by Adam Ployd and Rafał Toczko",
    "url": "https://doi.org/10.5325/jhistrhetoric.29.2.0213",
    "summary": "",
@@ -14548,73 +14564,6 @@
    "peer": false,
    "tags": [
     "Egito e Mesopotâmia"
-   ]
-  },
-  {
-   "title_pt": "O Instituto Hexapla foi relançado",
-   "summary_pt": "O Instituto Hexapla foi fundado em 2001 para publicar um “Campo para o Século XXI”. Nos últimos 25 anos, o Instituto fez progressos certos, mas limitados, publicando apenas um dos seus volumes (Jó 22-42) durante este período, embora várias dissertações tenham sido concluídas sobre Gênesis, Números, Eclesiastes, Cântico dos Cânticos e Jó. O progresso tem sido lento devido à falta de financiamento do projeto e aos editores que já estão fortemente comprometidos com outros projetos acadêmicos (todos desafios e dificuldades rotineiras para projetos acadêmicos deste tipo). Abaixo está uma breve atualização sobre o que está acontecendo e quais novos desenvolvimentos interessantes estão no horizonte. O Propósito Original Um novo capítulo em…",
-   "title": "The Hexapla Institute Relaunched",
-   "url": "https://evangelicaltextualcriticism.blogspot.com/2026/06/the-hexapla-institute-relaunched.html",
-   "summary": "The Hexapla Institute was founded in 2001 to publish a “ Field for the Twenty-First Century.” Over the past 25 years, the Institute has made certain but limited progress, publishing only one of its volumes ( Job 22–42 ) during this time, even though several dissertations were completed on Genesis, Numbers, Ecclesiastes, Song of Songs, and Job. The progress has been slow due to the project’s lack of funding and editors who are already heavily committed to other academic projects (all routine challenges and difficulties for academic projects of this sort). Below is a brief update on what’s the same and what exciting new developments are on the horizon. The Original Purpose A new chapter in…",
-   "date": "2026-06-22",
-   "source": "Evangelical Textual Criticism",
-   "category": "manuscritos",
-   "kind": "blog",
-   "peer": false,
-   "tags": [
-    "Antigo Testamento"
-   ]
-  },
-  {
-   "title_pt": "Brian E.Daley, Interpretação Bíblica e Doutrina no Cristianismo Primitivo. Editado por AndrewHofer. Grand Rapids, MI: William B. Eerdmans, 2025, x + 503 pp. £ 65,99 |Brian E.Daley, Cristologia no Cristianismo Primitivo. Ensaios coletados. Editado…",
-   "title": "Brian E.Daley, Biblical Interpretation and Doctrine in Early Christianity . Edited by AndrewHofer. Grand Rapids, MI: William B. Eerdmans, 2025, x + 503pp. £65.99 |Brian E.Daley, Christology in Early Christianity . Collected Essays. Edited…",
-   "url": "https://doi.org/10.1111/ijst.70030",
-   "summary": "",
-   "date": "2026-06-22",
-   "source": "International Journal of Systematic Theology",
-   "authors": "Andrew Louth",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Cristianismo primitivo",
-    "Interpretação e teologia",
-    "Livros e eventos"
-   ]
-  },
-  {
-   "title_pt": "Antes de Brutus e Judas: Beijo, Traição e Ekphrasis na Bíblia Hebraica",
-   "summary_pt": "Com base em estudos anteriores sobre beijos, este artigo explora beijos de traição em Gilgamesh e Huwawa A, a Narrativa da Sucessão (2 Sam. 14-15, 20) e Provérbios 7. Esses casos ilustram como o beijo, geralmente associado a disposições pró-sociais e envolvendo proximidade física com o outro, pode funcionar como um ato traiçoeiro com consequências letais. Aparecendo em textos ligados à realeza, o beijo surge como uma arma democrática de engano e destruição, exercida em todas as classes sociais e tendo como alvo indivíduos de todos os estatutos e géneros. Utilizando estudos sobre a écfrase na literatura antiga, a psicologia da traição e o dano moral, esta análise mostra como, através da écfrase, estes…",
-   "title": "Before Brutus and Judas: Kissing, Betrayal, and Ekphrasis in the Hebrew Bible",
-   "url": "https://doi.org/10.1163/15685152-bja10080",
-   "summary": "Building on previous studies of kissing, this article explores kisses of betrayal in Gilgamesh and Huwawa A, the Succession Narrative (2 Sam. 14–15, 20), and Proverbs 7. These cases illustrate how kissing, generally associated with pro-social dispositions and involving physical proximity to the other, can function as a treacherous act with lethal consequences. Appearing in texts linked to kingship, kissing emerges as a democratic weapon of deception and destruction, wielded across all social ranks and targeting individuals of all statuses and genders. Using studies on ekphrasis in ancient literature, psychology of betrayal, and moral injury, this analysis shows how through ekphrasis, these…",
-   "date": "2026-06-22",
-   "source": "Biblical Interpretation",
-   "authors": "Ekaterina E. Kozlova",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Línguas antigas"
-   ]
-  },
-  {
-   "title_pt": "Uma vila e um complexo subterrâneo escondido do final do período do Segundo Templo nas Terras Baixas da Judéia",
-   "summary_pt": "Horvat Duwayma (árabe: Khirbet ed-Duwayma) está situado em uma encosta perto do topo de uma colina (elevação 390 m acima do nível do mar) no sul da Judéia Shephelah, aproximadamente 7 km a sudeste de Tel Lachish e adjacente ao moderno assentamento de Amatziya. O topo da colina eleva-se cerca de 60 m acima de um afluente próximo do Nahal Lachish. As escavações foram realizadas no local em 2010–2011 e novamente em 2014, em preparação para o estabelecimento de um novo assentamento para os evacuados de Gush Katif. Essas escavações revelaram vestígios que datam do início da Idade do Bronze até o período do final do mandato otomano e do mandato britânico. Restos de uma villa datada do período romano foram descobertos no topo da colina. A villa incluía…",
-   "title": "A Villa and a Hiding Underground Compound from the Late Second Temple Period in the Judean Lowlands",
-   "url": "https://doi.org/10.30958/ajhis.12-3-4",
-   "summary": "Horvat Duwayma (Arabic:Khirbet ed-Duwayma) is situated on a slope near a hilltop (elevation 390 m above sea level) in the southern Judean Shephelah, approximately 7 km southeast of Tel Lachish and adjacent to the modern settlement of Amatziya. The hilltop rises about 60 m above a nearby tributary of Nahal Lachish. Excavations were conducted at the site in 2010–2011 and again in 2014 in preparation for the establishment of a new settlement for evacuees from Gush Katif. These excavations revealed remains dating from the Early Bronze Age through the Late Ottoman and British Mandate periods. Remains of a villa dating to the Early Roman period were discovered on the hilltop. The villa included…",
-   "date": "2026-06-22",
-   "source": "Athens Journal of History",
-   "authors": "Daniel Varga",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Judaísmo do Segundo Templo",
-    "Escavações",
-    "Israel antigo"
    ]
   }
  ]
