@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:27+00:00",
+ "updated": "2026-12-21T05:03+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -148,6 +148,22 @@
    "kind": "noticia",
    "peer": false,
    "tags": []
+  },
+  {
+   "title": "Translating Kittel’s Wörterbuch : A Bourdieusian Analysis",
+   "url": "https://doi.org/10.1177/0142064x261505051",
+   "summary": "The Theologisches Wörterbuch zum Neuen Testament stands as one of the most significant publications within the field of New Testament studies during the twentieth century. However, some questioned the value of translating the Wörterbuch into English without significant revision due to the National Socialist affiliations of its editor, Gerhard Kittel, and many of its contributors. In the early 1960s, Markus Barth corresponded with William Eerdmans Jr. and Geoffrey Bromiley and expressed his concerns that the reference work’s negative depiction of Judaism would be harmful to English readers. This paper examines the correspondence through the lens of Bourdieusian translation studies,…",
+   "date": "2026-12-20",
+   "source": "Journal for the Study of the New Testament",
+   "authors": "Brandon Massey",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Novo Testamento",
+    "Interpretação e teologia",
+    "Livros e eventos"
+   ]
   },
   {
    "title": "Shepherd & Tiemeyer (eds.), The Oxford Handbook of King David",
@@ -5576,6 +5592,18 @@
     "Línguas antigas",
     "Interpretação e teologia"
    ]
+  },
+  {
+   "title": "Back matter",
+   "url": "https://doi.org/10.3366/swc.2026.0576",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "Studies in World Christianity",
+   "authors": "",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
   },
   {
    "title": "Ancient ape fossil in Egypt could rewrite the story of human origins",
@@ -14127,18 +14155,6 @@
    ]
   },
   {
-   "title": "Back matter",
-   "url": "https://doi.org/10.3366/swc.2026.0561",
-   "summary": "",
-   "date": "2026-07-01",
-   "source": "Studies in World Christianity",
-   "authors": "",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
-  },
-  {
    "title": "Augustine and Rhetoric: Argumentative Strategies in Early Christianity , edited by Adam Ployd and Rafał Toczko",
    "url": "https://doi.org/10.5325/jhistrhetoric.29.2.0213",
    "summary": "",
@@ -14529,79 +14545,6 @@
    "tags": [
     "Jesus histórico",
     "Cristianismo primitivo"
-   ]
-  },
-  {
-   "title_pt": "Ensinamentos de um mundo perdido",
-   "summary_pt": "Uma característica fundamental do trabalho de Luckritz Marquis no livro é a sua escolha de discutir os atos violentos, as imagens e o discurso na cultura monástica cristã primitiva sem verniz.",
-   "title": "Teachings from a Lost World",
-   "url": "https://www.ancientjewreview.com/read/2026/3/30/teachings-from-a-lost-world",
-   "summary": "A key feature of Luckritz Marquis’s work in the book is her choice to discuss the violent acts, imagery, and discourse in early Christian monastic culture without varnish.",
-   "date": "2026-06-23",
-   "source": "Ancient Jew Review",
-   "category": "historia",
-   "kind": "revista",
-   "peer": false,
-   "tags": [
-    "Cristianismo primitivo"
-   ]
-  },
-  {
-   "title_pt": "Lembrando promessas quebradas e vozes quebradas",
-   "summary_pt": "Na sequência do trauma colectivo, as práticas de memória podem ser estratégias de protecção que canalizam o sofrimento, ao mesmo tempo que protegem a comunidade de danos contínuos.",
-   "title": "Remembering Broken Promises and Shattered Voices",
-   "url": "https://www.ancientjewreview.com/read/2026/3/30/remembering-broken-promises-and-shattered-voices",
-   "summary": "In the wake of collective trauma, memory practices can be protective strategies that channel grief while also shielding the community from continuing harm.",
-   "date": "2026-06-23",
-   "source": "Ancient Jew Review",
-   "category": "historia",
-   "kind": "revista",
-   "peer": false,
-   "tags": []
-  },
-  {
-   "title_pt": "Memória Monástica e a Perda da Idade de Ouro do Egito",
-   "summary_pt": "Luckritz Marquis tece narrativas em várias camadas com maestria, ao mesmo tempo que se envolve com as lentes da memória, nostalgia e raça.",
-   "title": "Monastic Memory and the Loss of Egypt’s Golden Age",
-   "url": "https://www.ancientjewreview.com/read/2026/3/30/monastic-memory-and-the-loss-of-egypts-golden-age",
-   "summary": "Luckritz Marquis masterfully weaves together multi-layered narratives while simultaneously engaging with the lenses of memory, nostalgia, and race.",
-   "date": "2026-06-23",
-   "source": "Ancient Jew Review",
-   "category": "historia",
-   "kind": "revista",
-   "peer": false,
-   "tags": [
-    "Egito e Mesopotâmia"
-   ]
-  },
-  {
-   "title_pt": "Fórum de Revisão da Morte do Deserto",
-   "summary_pt": "Este Fórum AJR, organizado e editado por Candace Buckner, apresenta respostas de Ellen Muehlberger, Rebecca Stephens Falcasantos e Ciara Mulcahy ao livro de Christine Luckritz Marquis, Death of the Desert: Monastic Memory and the Loss of Egypt's Golden Age (University of Pennsylvania Press, 2022). O fórum termina com uma reflexão do autor. Memória Monástica e a Perda da Idade de Ouro do Egito por Ciara Mulcahy Usando o ataque de Teófilo à comunidade monástica e o ataque contra os Irmãos Altos em Nitria como evento focal, a maravilhosa nova monografia de Christine Luckritz Marquis, Morte do Deserto, argumenta que “a violência era inerente ao projeto monástico egípcio de…",
-   "title": "Death of the Desert Review Forum",
-   "url": "https://www.ancientjewreview.com/read/2026/3/24/death-of-the-desert-review-forum",
-   "summary": "This AJR Forum, organized and guest edited by Candace Buckner, features responses from Ellen Muehlberger, Rebecca Stephens Falcasantos, and Ciara Mulcahy to Christine Luckritz Marquis’s book, Death of the Desert: Monastic Memory and the Loss of Egypt's Golden Age (University of Pennsylvania Press, 2022). The forum concludes with a reflection penned by the author. Monastic Memory and the Loss of Egypt’s Golden Age by Ciara Mulcahy Using Theophilus’ raid of the monastic community and attack against the Tall Brothers at Nitria as its focal event, Christine Luckritz Marquis’ wonderful new monograph, Death of the Desert , argues that “violence was inherent in the Egyptian monastic project from…",
-   "date": "2026-06-23",
-   "source": "Ancient Jew Review",
-   "category": "historia",
-   "kind": "revista",
-   "peer": false,
-   "tags": [
-    "Egito e Mesopotâmia"
-   ]
-  },
-  {
-   "title_pt": "Fórum Morte do Deserto | A resposta do autor",
-   "summary_pt": "AJR tem a honra de sediar este painel de revisão de Death of the Desert: Monastic Memory and the Loss of Egypt’s Golden Age, de Christine Luckritz Marquis (Filadélfia: University of Pennsylvania Press, 2022). Você pode encontrar todas as respostas e a resposta do autor aqui. Como qualquer pessoa que escreveu um livro sabe, é realmente um presente quando outras pessoas se envolvem com seu trabalho. Obrigado à Ancient Jew Review pelo convite e por acolher este diálogo. É uma experiência especialmente gratificante responder às respostas profundas, atenciosas e generosas destes três colegas. Ciara, Ellen, Rebecca, obrigada por investirem tempo lendo meu livro e pensando junto com seus argumentos e lugares onde…",
-   "title": "Death of the Desert Forum | The Author's Response",
-   "url": "https://www.ancientjewreview.com/read/2026/6/23/death-of-the-desert-forum-the-authors-response",
-   "summary": "AJR is honored to host this review panel for Christine Luckritz Marquis’s Death of the Desert: Monastic Memory and the Loss of Egypt’s Golden Age (Philadelphia: University of Pennsylvania Press, 2022). You may find all the responses and the author’s response here . As anyone who has written a book knows, it is truly a gift when others engage with your work. Thank you to Ancient Jew Review for the invitation and for hosting this dialogue. It is an especially gratifying experience to respond to the deep, thoughtful, and generous responses of these three colleagues. Ciara, Ellen, Rebecca, thank you for investing time in reading my book and in thinking alongside its arguments and places we…",
-   "date": "2026-06-23",
-   "source": "Ancient Jew Review",
-   "category": "historia",
-   "kind": "revista",
-   "peer": false,
-   "tags": [
-    "Egito e Mesopotâmia"
    ]
   }
  ]
