@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:03+00:00",
+ "updated": "2026-12-21T15:27+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -138,6 +138,45 @@
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "Marriage ring with scenes from the life of Christ: A 1,300-year-old wedding ring featuring a 'prayer in pictures'",
+   "url": "https://www.livescience.com/archaeology/marriage-ring-with-scenes-from-the-life-of-christ-a-1-300-year-old-wedding-ring-featuring-a-prayer-in-pictures",
+   "summary": "This rare octagonal ring depicts scenes from the life of Christ and may have been worn as a wedding band in Byzantine times.",
+   "date": "2026-12-21",
+   "source": "Live Science",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Liturgia e cânon"
+   ]
+  },
+  {
+   "title": "How did early Christians celebrate Christmas?",
+   "url": "https://www.livescience.com/archaeology/how-did-early-christians-celebrate-christmas",
+   "summary": "Today, Christmas is an important Christian holiday celebrated in many ways. But how did the party start?",
+   "date": "2026-12-21",
+   "source": "Live Science",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Cristianismo primitivo"
+   ]
+  },
+  {
+   "title": "Babylonian House of the Priests Discovered",
+   "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/babylonian-house-of-the-priests-discovered/",
+   "summary": "The ancient Sumerian city of Girsu (modern Tello) in southern Iraq is one of the earliest known cities in the world. Occupied from around 5000",
+   "date": "2026-12-21",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia"
+   ]
+  },
   {
    "title": "Ursids 2026: How to see Christmas 'shooting stars' on the longest night of the year",
    "url": "https://www.livescience.com/space/meteoroids/ursid-meteor-shower-2026-when-to-see-christmas-shooting-stars-as-the-moon-meets-the-seven-sisters",
