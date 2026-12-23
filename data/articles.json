@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:12+00:00",
+ "updated": "2026-12-23T05:57+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -28,6 +28,7 @@
   "Church Archaeology",
   "Claroscuro. Revista del Centro de Estudios sobre Diversidad Cultural",
   "Coram Mundo: Jurnal Teologi dan Pendidikan Agama Kristen",
+  "Critical Research on Religion",
   "Currents in Biblical Research",
   "Dead Sea Discoveries",
   "Digital Humanities in the Nordic and Baltic Countries Publications",
@@ -39,7 +40,6 @@
   "Filozoficzne Aspekty Genezy",
   "Folia Orientalia",
   "French Studies",
-  "GEM: Germanistica Euromediterrae",
   "Genealogy",
   "Glotta",
   "Gnosis",
@@ -91,6 +91,7 @@
   "Modern Theology",
   "Music & Letters",
   "NTT Journal for Theology and the Study of Religion",
+  "Narrative",
   "Nova Religio",
   "Open Journal of Science, Philosophy & Theology (ISSN: 3105-3041)",
   "Oxford Journal of Archaeology",
@@ -131,7 +132,6 @@
   "Theological Studies",
   "Theology and the World",
   "Tyndale House",
-  "Verbum Vitae",
   "Verbum et Ecclesia",
   "Word & Image",
   "Zeitschrift für Antikes Christentum / Journal of Ancient Christianity",
@@ -6589,6 +6589,20 @@
    ]
   },
   {
+   "title": "Jerusalem Always Virtual",
+   "url": "https://doi.org/10.1177/20503032261493484",
+   "summary": "This article argues that Jerusalem has always been virtual. In contrast to studies that associate virtual religion with modern technology, I construct a model of virtual Jerusalem that begins with biblical sources and takes new directions in the modern period, beginning with Moses Hess’s Rome and Jerusalem (1862). The article presents a model of virtual Jerusalem in dialogue with scholarship on the city and grounded in the work of Walter Benjamin. This account of virtual Jerusalem emerges through discussions of biblical texts, Hess, and the modern geographic and photographic histories of the city.",
+   "date": "2026-10-24",
+   "source": "Critical Research on Religion",
+   "authors": "Brian Britt",
+   "category": "arqueologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Jerusalém"
+   ]
+  },
+  {
    "title": "Why aren't Torah scrolls vocalized?",
    "url": "http://paleojudaica.blogspot.com/2026/10/why-arent-torah-scrolls-vocalized.html",
    "summary": "DR. ELIAV GROSSMAN: Why Don’t Torah Scrolls Have Vowels? And why do the letters have crowns? (TheTorah.com).At that precarious moment in the history of rabbinic authority and Jewish textuality, certain rabbis sought to maintain a distinction between the Torah scroll and a codex, protecting the Torah scroll as the privileged ritual object of liturgical reading.A deep dive into the background of",
@@ -8688,6 +8702,21 @@
    "peer": false,
    "tags": [
     "Jesus histórico"
+   ]
+  },
+  {
+   "title": "Topological Jerusalem",
+   "url": "https://doi.org/10.1353/nar.2026.a1004639",
+   "summary": "ABSTRACT: The recent emergence of a geographical narratology has enriched the study of narrative by revealing and modeling new analytical paths. This geographical emphasis has been grounded primarily in a topographical approach to space that follows Euclidean understandings of contiguity. Our essay seeks to supplement this approach by introducing a topological conception of space that emphasizes its affective, political, and multitemporal dimensions independent of material positioning. Drawing on research in the field of human geography, we show the benefits of topology for understanding Jerusalem as a city of historical layers, charged politics, and complex social dynamics inscribed in…",
+   "date": "2026-10-01",
+   "source": "Narrative",
+   "authors": "Susan S. Lanser, Shlomith Rimmon-Kenan",
+   "category": "arqueologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Jerusalém",
+    "Crítica textual"
    ]
   },
   {
@@ -14691,118 +14720,6 @@
    "tags": [
     "Antigo Testamento",
     "Livros e eventos"
-   ]
-  },
-  {
-   "title_pt": "O uso da Septuaginta na edição BHQ de Samuel",
-   "summary_pt": "O artigo discute os desafios colocados pela LXX à edição de 1–2 Samuel no projeto Biblia Hebraica Quinta. São apresentados os princípios para o uso da LXX no QG, com foco especial em sua aplicação na preparação dos volumes de 1–2 Samuel. Estes princípios são desafiados pela história textual altamente complexa do livro de Samuel. Algumas das dificuldades estão relacionadas com a dependência da versão grega de uma Vorlage hebraica distinta e inexistente. Além disso, a tarefa torna-se mais árdua devido à relevância do texto luciânico e das versões filhas da LXX para este livro e, entre outras coisas, à presença de edições literárias distintas de…",
-   "title": "The Use of the Septuagint in the BHQ Edition of Samuel",
-   "url": "https://doi.org/10.1163/2589255x-bja10053",
-   "summary": "The article discusses the challenges posed by the LXX to the edition of 1–2 Samuel in the Biblia Hebraica Quinta project. The principles for the use of the LXX in the BHQ are presented, with a special focus on their application in the preparation of the volumes on 1–2 Samuel. These principles are challenged by the highly complex textual history of the book of Samuel. Some of the difficulties relate to the Greek version’s dependence on a distinct and nonextant Hebrew Vorlage . Furthermore, the task is rendered more arduous because of the relevance of the Lucianic text and the daughter versions of the LXX for this book and, among other things, the presence of distinct literary editions of…",
-   "date": "2026-06-25",
-   "source": "Textus",
-   "authors": "Leonardo Pessoa da Silva Pinto",
-   "category": "manuscritos",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Septuaginta",
-    "Línguas antigas"
-   ]
-  },
-  {
-   "title_pt": "O mundo bíblico em tradução",
-   "summary_pt": "Este artigo explora como o processo de tradução molda e reformula as percepções geográficas, especialmente quando os textos atravessam fronteiras linguísticas e culturais, como é o caso da Septuaginta. Na tradução bíblica antiga, a representação do mundo bíblico muitas vezes se transforma para refletir o contexto do tradutor. Esta transformação é particularmente evidente no tratamento de topônimos e imagens geográficas em Gênesis e Êxodo. A versão desses textos feita pela Septuaginta não apenas esclarece como a narração bíblica foi percebida, mas também revela insights sobre o próprio cenário geográfico do tradutor, que influenciou suas escolhas traducionais. Este estudo busca desvendar…",
-   "title": "The Biblical World in Translation",
-   "url": "https://doi.org/10.1163/2589255x-bja10056",
-   "summary": "This paper explores how the translation process shapes and reframes geographical perceptions, especially when texts traverse linguistic and cultural borders, as is the case with the Septuagint. In the ancient biblical translation, the depiction of the biblical world often transforms to reflect the translator’s context. This transformation is particularly evident in the handling of toponyms and geographical imagery within Genesis and Exodus. The Septuagint’s rendition of these texts not only sheds light on how the biblical narration was perceived but also reveals insights into the translator’s own geographical setting, which influenced his translational choices. This study seeks to unravel…",
-   "date": "2026-06-25",
-   "source": "Textus",
-   "authors": "Camilla Recalcati",
-   "category": "manuscritos",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Septuaginta",
-    "Línguas antigas"
-   ]
-  },
-  {
-   "title_pt": "Susannah M. Larry, A Resistência da Filha: Lamentações e Teodicéia (Monografias da Bíblia Hebraica 119. Sheffield: Sheffield Phoenix Press 2025)",
-   "summary_pt": "Recenzja książki: Susannah M. Larry, A Resistência da Filha: Lamentações e Teodicéia (Monografias da Bíblia Hebraica 119; Sheffield: Sheffield Phoenix Press 2025). Ss. 220. ISBN 978-1-914490-62-0.",
-   "title": "Susannah M. Larry, The Daughter’s Resistance : Lamentations and Theodicy (Hebrew Bible Monographs 119. Sheffield: Sheffield Phoenix Press 2025)",
-   "url": "https://doi.org/10.31743/vv.20103",
-   "summary": "Recenzja książki: Susannah M. Larry, The Daughter’s Resistance: Lamentations and Theodicy (Hebrew Bible Monographs 119; Sheffield: Sheffield Phoenix Press 2025). Ss. 220. ISBN 978-1-914490-62-0.",
-   "date": "2026-06-25",
-   "source": "Verbum Vitae",
-   "authors": "Cezary Korzec",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Línguas antigas"
-   ]
-  },
-  {
-   "title": "Jerusalem, nun weine – zu Walthers Kreuzlied L 76,22 Jerusalem, now weep – remarks on Walther’s crusade song L 76,22",
-   "url": "https://doi.org/10.15291/gem.5145",
-   "summary": "Eine rhetorische Analyse von L 76,22 zeigt, dass die im Oeuvre Walthers einmalige Apostrophe des personifizierten Jerusalem das entscheidende Alleinstellungsmerkmal des Textes ist. Die Stadt wird zum Weinen angesichts ihrer trostlosen Lage aufgefordert – Personifikation, Apostrophe und Allegorese machen sie zur Scharnierstelle zwischen Ich und Publikum und damit zu einem Katalysator der Kreuzzugsaufforderung, deren Ziel und Zweck in besonders kunstvoller, auf rhetorische Präsenzeffekte setzender Weise vor Augen geführt wird.",
-   "date": "2026-06-25",
-   "source": "GEM: Germanistica Euromediterrae",
-   "authors": "Stefan Seeber",
-   "category": "arqueologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Jerusalém"
-   ]
-  },
-  {
-   "title": "Jerusalem sehen … und sterben. Zum Umgang mit dem Tod in der Heiligen Stadt In Jerusalem. On death in the Holy City",
-   "url": "https://doi.org/10.15291/gem.5147",
-   "summary": "Tod und Sterben begleiten mittelalterliche Jerusalem-Pilger auf zahlreichen Ebenen. Nicht nur die gefährliche Reise über das Mittelmeer wird im folgenden Beitrag behandelt, auch architektonisch begegnen den Pilgern auf ihrer Reise zahlreiche Gräber und Grabstätten. Am Beispiel Bernhards von Breidenbach sowie Felix’ Fabri werden solche Passagen untersucht und nach den narrativen Legitimationsstrategien sowie den heilsgeschichtlichen Einordnungen, etwa bei Gräbern biblischer Personen, befragt. Solche Konfrontationen ermöglichen dem Erzähler auch Reflexionen und tragen zu Möglichkeiten geistigen Nachvollzugs für die Rezipienten in der Heimat bei. Insofern beleuchtet der Beitrag die dominante…",
-   "date": "2026-06-25",
-   "source": "GEM: Germanistica Euromediterrae",
-   "authors": "Linus Ubl",
-   "category": "arqueologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Jerusalém"
-   ]
-  },
-  {
-   "title": "Fegefeuer auf Erden Purgatory on Earth",
-   "url": "https://doi.org/10.15291/gem.5146",
-   "summary": "Der vorliegende Beitrag untersucht die Darstellung Jerusalems als irdisches Fegefeuer in den Werken Das Herzmäre und Der Welt Lohn von Konrad von Würzburg. Während die bisherige Forschung vor allem die mittelalterliche Visionsliteratur und die eschatologische Gegenüberstellung des irdischen und des Himmlischen Jerusalems in den Blick nimmt, finden die Darstellungen Jerusalems in der mittelhochdeutschen Versepik und Kleinepik weniger Beachtung. Besonders in der Dichtung Konrads von Würzburg wird die Stadt mit einer Bußfahrt ins Heilige Land in Verbindung gebracht. Im Unterschied zur bisherigen Forschung wird in diesem Beitrag argumentiert, dass Jerusalem die Funktion eines irdischen…",
-   "date": "2026-06-25",
-   "source": "GEM: Germanistica Euromediterrae",
-   "authors": "Luka Planinić",
-   "category": "arqueologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Jerusalém",
-    "Interpretação e teologia"
-   ]
-  },
-  {
-   "title": "Die Wahrnehmung der Zeit in Jerusalem Sensing Time in Jerusalem",
-   "url": "https://doi.org/10.15291/gem.5148",
-   "summary": "Der vorliegende Aufsatz widmet sich der Untersuchung des sprachlich verkörperten Zeit- und Zeitlichkeitsbewusstseins des Mandeville-Autors in der Jerusalemer Episode der Travels of Sir John Mandeville, einem der am weitesten verbreiteten Meisterwerke der spätmittelalterlichen europäischen Literatur. Ziel der Analyse ist es, die Darstellungen ontologischer und epistemischer Zeit sowie deren sprachliche Repräsentation innerhalb des theologischen Habitus des spätmittelalterlichen Jerusalem zu erschließen. Die reisende Figur John Mandeville, deren historische Existenz weiterhin umstritten bleibt, durchwandert in der Textwelt peripatetisch die Heilige Stadt und veranschaulicht dabei ein…",
-   "date": "2026-06-25",
-   "source": "GEM: Germanistica Euromediterrae",
-   "authors": "Chen Cui",
-   "category": "arqueologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Jerusalém",
-    "Novo Testamento",
-    "Interpretação e teologia"
    ]
   }
  ]
