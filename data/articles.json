@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:49+00:00",
+ "updated": "2026-12-23T00:12+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -71,6 +71,7 @@
   "Journal of Childhood and Religion",
   "Journal of Early Christian Studies",
   "Journal of Early Modern History",
+  "Journal of Eastern Mediterranean Archaeology and Heritage Studies",
   "Journal of Field Archaeology",
   "Journal of History Research",
   "Journal of Indian Medical Heritage",
@@ -139,6 +140,20 @@
  ],
  "articles": [
   {
+   "title": "When Was Jesus Born—B.C. or A.D.?",
+   "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/when-was-jesus-born-bc-or-ad/",
+   "summary": "In which year was Jesus born? While this is sometimes debated, the majority of New Testament scholars place Jesus’ birth in 4 B.C. or before.",
+   "date": "2026-12-22",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Novo Testamento",
+    "Jesus histórico"
+   ]
+  },
+  {
    "title": "Was Sheol a Hurrian underworld goddess?",
    "url": "http://paleojudaica.blogspot.com/2026/12/was-sheol-hurrian-underworld-goddess.html",
    "summary": "IS THAT IN THE BIBLE?: Sheol’s Origins as a Hurrian Goddess of the Netherworld (Paul D).If this theory is correct, the biblical Sheol isn’t just a place; she also seems to be a goddess of death whose roots can be located in the religious beliefs and practices of the Hurrian cultural sphere during the Late Bronze Age. In this video, I’ll examine additional evidence for the veneration of Shuwala,",
@@ -149,6 +164,19 @@
    "peer": false,
    "tags": [
     "Paulo e as epístolas"
+   ]
+  },
+  {
+   "title": "Wanna See Me Get Trounced? For a Charitable Cause?",
+   "url": "https://ehrmanblog.org/wanna-see-me-get-trounced-for-a-charitable-cause/",
+   "summary": "Did Q exist? This is one of the hottest discussions in New Testament studies today, and you can hear a live back and forth between Mark Goodacre, the world’s leading opponent to Q (or at least to the existence of Q), and, well, me, an advocate of Q. This will be held as a major",
+   "date": "2026-12-22",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Novo Testamento"
    ]
   },
   {
@@ -198,6 +226,43 @@
    ]
   },
   {
+   "title": "Sarcophagi Naming Son of Ramesses II Found in Saqqara",
+   "url": "https://archaeology.org/news/2026/12/22/sarcophagi-naming-son-of-ramesses-ii-found-in-saqqara/",
+   "summary": "GIZA, EGYPT—Reuters reports that a tomb associated with the family of the pharaoh Ramesses II",
+   "date": "2026-12-22",
+   "source": "Archaeology Magazine",
+   "category": "ciencia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "Job Opening: ANE Today Editor",
+   "url": "https://www.asor.org/news/2026/12/anetoday-editor-job-ad",
+   "summary": "ASOR seeks a new editor(s) for The Ancient Near East Today (ANE Today), an open access digital magazine for public outreach and a resource for teaching.",
+   "date": "2026-12-22",
+   "source": "ASOR",
+   "category": "arqueologia",
+   "kind": "instituicao",
+   "peer": false,
+   "tags": [
+    "Antigo Testamento"
+   ]
+  },
+  {
+   "title": "How Bad Was Jezebel?",
+   "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/how-bad-was-jezebel/",
+   "summary": "For more than two thousand years, Jezebel has been saddled with a reputation as the bad girl of the Bible, the wickedest of women. But just how depraved was she?",
+   "date": "2026-12-22",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": []
+  },
+  {
    "title": "Docetic Views Among Other Unnamed Heretics and Gnostics",
    "url": "https://ehrmanblog.org/docetic-views-among-other-unnamed-heretics-and-gnostics/",
    "summary": "In my previous post, I suggested that there may have been “docetists” (believing Jesus was God but not a human) already in the community mentioned by the anonymous author of 1 John. It is equally interesting that the opposition to these “false believers” (who deny Jesus' humanity) can be found a couple of decades later",
@@ -211,6 +276,43 @@
     "Jesus histórico",
     "Cristianismo primitivo"
    ]
+  },
+  {
+   "title": "David deSilva, Archaeology and the Revelation of John: A Visual Guide",
+   "url": "https://readingacts.com/2026/12/22/david-desilva-archaeology-and-the-revelation-of-john-a-visual-guide/",
+   "summary": "What is a good book for studying Paul's missionary journeys? A review of Journeys of the Apostle Paul (Lexham 2019).",
+   "date": "2026-12-22",
+   "source": "Reading Acts",
+   "category": "teologia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Novo Testamento",
+    "Paulo e as epístolas",
+    "Livros e eventos"
+   ]
+  },
+  {
+   "title": "2026 Annual Meeting: Teacher Workshop Recap",
+   "url": "https://www.asor.org/news/2026/12/am26-teacher-workshop",
+   "summary": "ASOR 2026 Teacher Workshop Recap ASOR’s Membership & Outreach Committee partnered with the Institute for the Study of Ancient Cultures (ISAC) to host a K-12 teacher workshop at the 2026 ASOR Annual Meeting in Chicago last month. Teachers from the …",
+   "date": "2026-12-22",
+   "source": "ASOR",
+   "category": "arqueologia",
+   "kind": "instituicao",
+   "peer": false,
+   "tags": []
+  },
+  {
+   "title": "$20,000 Challenge Gift for 20 Years at ASOR",
+   "url": "https://www.asor.org/news/2026/12/20-years-challenge-gift",
+   "summary": "To honor Andy’s 20th anniversary with ASOR, a group of anonymous donors have come together to offer a $20,000 matching campaign, matching the first $20,000 in contributions in Andy’s honor.",
+   "date": "2026-12-22",
+   "source": "ASOR",
+   "category": "arqueologia",
+   "kind": "instituicao",
+   "peer": false,
+   "tags": []
   },
   {
    "title": "Review of Joshowitz, Visual Exemplars: Biblical Figures in the Art and Literature of Jewish Late Antiquity",
@@ -5729,6 +5831,20 @@
    "tags": []
   },
   {
+   "title": "From Nomadism to Monarchy? A Fresh Look at the Early Iron Age Southern Levant",
+   "url": "https://doi.org/10.5325/jeasmedarcherstu.14.4.0483",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "Journal of Eastern Mediterranean Archaeology and Heritage Studies",
+   "authors": "Benjamin W. Porter",
+   "category": "arqueologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Israel antigo"
+   ]
+  },
+  {
    "title": "Editorial: Yale-Edinburgh Conference in São Paulo: Christianity, Democracy and Nationalism",
    "url": "https://doi.org/10.3366/swc.2026.0563",
    "summary": "",
@@ -9491,20 +9607,6 @@
    "kind": "blog",
    "peer": false,
    "tags": []
-  },
-  {
-   "title": "When Was Jesus Born—B.C. or A.D.?",
-   "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/when-was-jesus-born-bc-or-ad/",
-   "summary": "In which year was Jesus born? While this is sometimes debated, the majority of New Testament scholars place Jesus’ birth in 4 B.C. or before.",
-   "date": "2026-09-24",
-   "source": "Biblical Archaeology Society",
-   "category": "arqueologia",
-   "kind": "revista",
-   "peer": false,
-   "tags": [
-    "Novo Testamento",
-    "Jesus histórico"
-   ]
   },
   {
    "title": "Understanding the Jewish Calendar",
