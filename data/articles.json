@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:57+00:00",
+ "updated": "2026-12-23T14:29+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -56,6 +56,7 @@
   "International Journal of Science and Research (IJSR)",
   "International Journal of Science and Research Archive",
   "Interpretation: A Journal of Bible and Theology",
+  "Intersections: Early Jewish and Christian Trajectories",
   "Iranian Studies",
   "Irish Theological Quarterly",
   "Israel Hayom - Arqueologia",
@@ -139,6 +140,43 @@
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "Zivkovic, Ritual Production of Space in Haggai–Zechariah 1–8 (Brill)",
+   "url": "http://paleojudaica.blogspot.com/2026/12/zivkovic-ritual-production-of-space-in.html",
+   "summary": "NEW BOOK FROM BRILL:Ritual Production of Space in Haggai–Zechariah 1–8 A Critical Examination Series: Biblical Interpretation Series, Volume: 241 Author: Goran Zivkovic While scholars address questions of ritual and space in the Haggai–Zechariah 1–8 corpus, they often treat these themes as separate issues, frequently granting primacy to space. Such an emphasis is understandable in studies",
+   "date": "2026-12-23",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Livros e eventos"
+   ]
+  },
+  {
+   "title": "Do Ancient Amulets Preserve the Earliest Christian Texts?",
+   "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-versions-and-translations/do-ancient-amulets-preserve-the-earliest-christian-texts/",
+   "summary": "Sometime in the fifth century CE, in the Egyptian town of Oxyrhynchus, a woman named Joannia, daughter of Anastasia, was suffering from recurring fevers and",
+   "date": "2026-12-23",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "A Rant on Scholarly Honesty (Focused on the Birth Narratives)",
+   "url": "https://ehrmanblog.org/a-rant-on-scholarly-honesty-focused-on-the-birth-narratives/",
+   "summary": "One of the things I find frustrating (OK, annoying) about some of the scholars I debate is when they make a stalwart insistence that they have examined the issues closely, looked at all the evidence, considered all the data, and concluded that – they were right all along. I’m in London just now and had",
+   "date": "2026-12-23",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": []
+  },
   {
    "title": "When Was Jesus Born—B.C. or A.D.?",
    "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/when-was-jesus-born-bc-or-ad/",
@@ -289,6 +327,22 @@
    "tags": [
     "Novo Testamento",
     "Paulo e as epístolas",
+    "Livros e eventos"
+   ]
+  },
+  {
+   "title": "Book Review: Trauma and Survival in the Hebrew Bible. A Womanist Reading of Esther Hall SharpK. (2026). Trauma and Survival in the Hebrew Bible. A Womanist Reading of Esther. T&T Clark. 184 pp. Price £63.00. ISBN 9781666971453.",
+   "url": "https://doi.org/10.1177/00211400261513310",
+   "summary": "",
+   "date": "2026-12-22",
+   "source": "Irish Theological Quarterly",
+   "authors": "Amelia Fleming",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Antigo Testamento",
+    "Línguas antigas",
     "Livros e eventos"
    ]
   },
@@ -2695,6 +2749,22 @@
    "tags": []
   },
   {
+   "title": "Jesus under Jannaeus?",
+   "url": "https://doi.org/10.5617/intersections.14101",
+   "summary": "This article examines the hypothesis that Epiphanius of Salamis informs us about the Nazoraeans placing Jesus in the time of Hasmonean ruler Alexander Jannaeus. The Babylonian Talmud and Toledot Yeshu depict Jesus as a student of Joshua ben Perachiah, also active under Jannaeus. It has been argued that these two data points constitute independent attestation to there being a belief in Jesus’s floruit a century prior to the “conventional” chronology of his life. We argue that the Epiphanian passage in question appears in a section where Epiphanius is not describing beliefs of the Nazoraeans but his own apologetic material. If he did make the claim, it would therefore be his own position,…",
+   "date": "2026-12-01",
+   "source": "Intersections: Early Jewish and Christian Trajectories",
+   "authors": "Kamil Gregor, Chrissy M. E. Hansen",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Jesus histórico",
+    "Judaísmo do Segundo Templo",
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
    "title": "Have they found the Cumaean Sibyl's cave?",
    "url": "http://paleojudaica.blogspot.com/2026/12/have-they-found-cumaean-sibyls-cave.html",
    "summary": "THE VEILED ANTIQUITY BLOG: The Cave They Found Under Virgil's Directions (HT Rogue Classicism).An archaeologist read Book 6 of the Aeneid, walked into a tunnel on the Cumae acropolis, and announced he had found the Sibyl's cave. The tunnel turned out to be three centuries older than Virgil and probably military. Nobody has managed to prove him wrong.Whatever the merits of the cave identification,",
@@ -2720,6 +2790,18 @@
     "Judaísmo do Segundo Templo",
     "Livros e eventos"
    ]
+  },
+  {
+   "title": "Are Proselytes Jews?",
+   "url": "https://doi.org/10.5617/intersections.14097",
+   "summary": "Most scholars of the modern era have understood conversion to Judaism in antiquity as a change in religion. More recent scholars have objected to this framework by defining conversion as a change in ethnicity. In both cases, it is common to speak of conver sion to Judaism as “becoming a Jew” —where the term “Jew” is understood as a religious or an ethnic designation respectively. The problem is that early Jewish texts are reticent to refer to converts as “Jews,” and they persist in distinguishing between conv erts and Jews well into the rabbinic era. Moreover, ancient sources suggest that pre-rabbinic conversion was an ad hoc and contested process. To account for these features, this…",
+   "date": "2026-12-01",
+   "source": "Intersections: Early Jewish and Christian Trajectories",
+   "authors": "Benjamin G. Frostad",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
   },
   {
    "title": "Alexander the Great's tomb complex has been found in Alexandria, archaeologist claims",
@@ -11491,6 +11573,22 @@
    "peer": false,
    "tags": [
     "Livros e eventos"
+   ]
+  },
+  {
+   "title": "Does Mark's Jesus Abrogate Torah",
+   "url": "https://doi.org/10.5617/intersections.13678",
+   "summary": "–",
+   "date": "2026-09-08",
+   "source": "Intersections: Early Jewish and Christian Trajectories",
+   "authors": "John van Maaren",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Antigo Testamento",
+    "Novo Testamento",
+    "Jesus histórico"
    ]
   },
   {
