@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:29+00:00",
+ "updated": "2026-12-23T23:59+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -154,6 +154,47 @@
    ]
   },
   {
+   "title": "Tyrants and Tyranny in Ancient Israel and the Hebrew Bible",
+   "url": "https://doi.org/10.1177/00209643261486833",
+   "summary": "This essay argues that tyranny in the Hebrew Bible emerges with the rise of the monarchy and its exploitive political economy. In contrast to Israel’s earlier tribal society, which was largely kinship-based and free of external taxation and tribute, the monarchy institutionalized class inequality and exploitation of agrarian producers. Reading 1 Samuel 8, Exodus, and 1 Kings together, the essay identifies the Egyptian pharaoh as the paradigmatic tyrant and argues that Solomon’s reign increasingly mirrors Egyptian imperial rule through forced labor, heavy taxation, military expansion, monumental building, and vast wealth. Although the Deuteronomistic history emphasizes Solomon’s foreign…",
+   "date": "2026-12-23",
+   "source": "Interpretation: A Journal of Bible and Theology",
+   "authors": "Gale A. Yee",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Antigo Testamento",
+    "Israel antigo",
+    "Egito e Mesopotâmia",
+    "Línguas antigas"
+   ]
+  },
+  {
+   "title": "Top Ten Biblical Archaeology Stories of 2025",
+   "url": "https://www.biblicalarchaeology.org/daily/archaeology-today/top-ten-biblical-archaeology-stories-of-2025/",
+   "summary": "What were the top ten biblical archaeology stories of 2025? As the year winds down, we look back at some of the most popular news stories published",
+   "date": "2026-12-23",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": []
+  },
+  {
+   "title": "How ancient Mesopotamians built the world's first trade networks",
+   "url": "https://phys.org/news/2026-12-ancient-mesopotamians-built-world-networks.html",
+   "summary": "How and why do states, markets and other large-scale institutions emerge? This is a question that historians, anthropologists and social scientists have long debated.",
+   "date": "2026-12-23",
+   "source": "Phys.org - Arqueologia",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
    "title": "Do Ancient Amulets Preserve the Earliest Christian Texts?",
    "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-versions-and-translations/do-ancient-amulets-preserve-the-earliest-christian-texts/",
    "summary": "Sometime in the fifth century CE, in the Egyptian town of Oxyrhynchus, a woman named Joannia, daughter of Anastasia, was suffering from recurring fevers and",
@@ -176,6 +217,32 @@
    "kind": "blog",
    "peer": false,
    "tags": []
+  },
+  {
+   "title": "750-Year-Old Persian Lime Identified in Israel",
+   "url": "https://archaeology.org/news/2026/12/23/750-year-old-persian-lime-identified-in-israel/",
+   "summary": "RAMAT GAN, ISRAEL—According to a statement released by Bar-Ilan University, Zohar Amar and Yoel Melamed",
+   "date": "2026-12-23",
+   "source": "Archaeology Magazine",
+   "category": "ciencia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
+   "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
+   "summary": "The 3,200-year-old tomb of an Egyptian prince has been discovered in Egypt. He is regarded by some as the world's \"first archaeologist\" for his interest in restoring historical remains.",
+   "date": "2026-12-23",
+   "source": "Live Science",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Egito e Mesopotâmia"
+   ]
   },
   {
    "title": "When Was Jesus Born—B.C. or A.D.?",
