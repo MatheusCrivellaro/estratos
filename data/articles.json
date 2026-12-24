@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:59+00:00",
+ "updated": "2026-12-24T06:05+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -180,6 +180,21 @@
    "kind": "revista",
    "peer": false,
    "tags": []
+  },
+  {
+   "title": "The Martyrdom of Brothers Sahak and Yovsepʿ of Karin: Textual Criticism and Historico-Ideological Context",
+   "url": "https://doi.org/10.1163/18177565-bja10175",
+   "summary": "The present study explores the 9th-century Armenian hagiographical text known as The Martyrdom of Sahak and Yovsepʿ of Karin, focusing on its historiographical and dogmatic significance during the period of Arab administrative consolidation in the Caucasus. This research employs the comparative structural method to provide a critical examination of the narrative evolution between three key manuscript traditions: W (Venice, Mekhitarist Congregation, MS No. 201; formerly No. 1014) and J ( MS Jerusalem No. 1B) and P (Bibliothèque nationale de France, MS No. 116). The abridged version of the Martyrdom (M) was compiled based on the Pre-Tserentsʿian and Tserentsʿian recensions of the Synaxarion,…",
+   "date": "2026-12-23",
+   "source": "Scrinium",
+   "authors": "Azatyan Shavarsh, Yesayan Andranik, Gor Yeranyan",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Jerusalém",
+    "Crítica textual"
+   ]
   },
   {
    "title": "How ancient Mesopotamians built the world's first trade networks",
@@ -14852,39 +14867,6 @@
     "Jesus histórico",
     "Línguas antigas",
     "Interpretação e teologia"
-   ]
-  },
-  {
-   "title_pt": "Manuscritos da Vulgata faltando nos dois últimos capítulos de Romanos?",
-   "summary_pt": "Estou tentando trabalhar em um artigo sobre a doxologia em Romanos, encontrada em 16:25-27 no THGNT e (entre colchetes) no NA28. Como parte da minha revisão da literatura, passei algum tempo examinando o tratamento dessa questão em vários comentários. Ao ler o clássico ICC de Cranfield, fiquei muito surpreso ao me deparar com a seguinte declaração, para a qual nenhuma fonte explícita foi citada: (v) Nos MSS da Vulgata. 1648, 1792 e 2089, o texto de Romanos compreende apenas 1:1–14:23, seguido imediatamente por 16:24–27. [pág. 1:6] Meu entendimento anterior era que, apesar de uma série de teorias que postulavam uma versão mais curta da carta mais famosa de Paulo, não havia manuscritos existentes que...",
-   "title": "Vulgate Manuscripts Missing the Last Two Chapters of Romans?",
-   "url": "https://evangelicaltextualcriticism.blogspot.com/2026/06/vulgate-manuscripts-missing-last-two.html",
-   "summary": "I’m attempting to work on a paper on the doxology in Romans, found as 16:25–27 in the THGNT and (in brackets) in the NA28. As part of my literature review, I spent some time surveying the treatment of this question in a number of commentaries. While reading Cranfield’s classic ICC, I was very surprised to come across the following statement, for which no explicit source was cited: (v) In the Vulgate MSS. 1648, 1792 and 2089 the text of Romans comprises only 1:1–14:23 followed immediately by 16:24–27. [p. 1:6] My previous understanding had been that, despite a number of theories that have postulated a shorter version of Paul’s most famous letter, there were no extant manuscripts that…",
-   "date": "2026-06-26",
-   "source": "Evangelical Textual Criticism",
-   "category": "manuscritos",
-   "kind": "blog",
-   "peer": false,
-   "tags": [
-    "Paulo e as epístolas",
-    "Crítica textual",
-    "Escavações"
-   ]
-  },
-  {
-   "title_pt": "S10E5 ‘Sou o guardião do meu irmão?’ Gênesis 4 | Mergulhe profundamente em Gênesis 1-9",
-   "summary_pt": "Esta semana saímos do Jardim do Éden e entramos na primeira narrativa ambientada em um mundo pós-queda, continuando nossa série de vídeos de Tyndale House, Cambridge, explorando Gênesis (A História da Criação). Embora esta série também esteja disponível em plataformas de podcast, ela foi pensada para ser assistida, com explicações visuais que iluminam o texto e ...",
-   "title": "S10E5 ‘Am I My Brother’s Keeper?’ Genesis 4 | Deep Dive into Genesis 1-9",
-   "url": "https://tyndalehouse.com/2026/06/26/s10e5-am-i-my-brothers-keeper-genesis-4-deep-dive-into-genesis-1-9/",
-   "summary": "This week we step outside the Garden of Eden and into the first narrative set in a post‑fall world, continuing our video series from Tyndale House, Cambridge, exploring Genesis (The Creation Story). Although this series is also available on podcast platforms, it is designed to be watched, with visual explanations that illuminate the text and ...",
-   "date": "2026-06-26",
-   "source": "Tyndale House",
-   "category": "manuscritos",
-   "kind": "instituicao",
-   "peer": false,
-   "tags": [
-    "Antigo Testamento",
-    "Livros e eventos"
    ]
   }
  ]
