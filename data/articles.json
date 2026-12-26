@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:43+00:00",
+ "updated": "2026-12-26T13:49+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -139,6 +139,34 @@
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "Baltes, The Anchoring of New Testament Discourses within Ancient Judaism (Brill)",
+   "url": "http://paleojudaica.blogspot.com/2026/12/baltes-anchoring-of-new-testament.html",
+   "summary": "NEW BOOK FROM BRILL:The Anchoring of New Testament Discourses within Ancient Judaism Studies on Intertextuality, Halakha and the History of Research Series: Ancient Judaism and Early Christianity, Volume: 126 Author: Guido Baltes The studies collected in this volume focus on the interrelationship of New Testament and Ancient Judaism from three perspectives: How did New Testament authors",
+   "date": "2026-12-26",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Novo Testamento",
+    "Cristianismo primitivo",
+    "Livros e eventos"
+   ]
+  },
+  {
+   "title": "An Interview with Diane Rehm",
+   "url": "https://ehrmanblog.org/an-interview-with-diane-rehm/",
+   "summary": "I was very sorry to learn this past week that Diane Rehm, for decades a remarkable journalist and brilliant radio talk show host, is not doing well, dying of cancer and publicly deciding how to deal with it. Here is the PBS report: Diane Rehm on choosing how and when to die: 'Dying is part",
+   "date": "2026-12-26",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Livros e eventos"
+   ]
+  },
   {
    "title": "The Sifting Project urgently needs funding to publish their first volume",
    "url": "http://paleojudaica.blogspot.com/2026/12/the-sifting-project-urgently-needs.html",
@@ -6211,6 +6239,18 @@
     "Línguas antigas",
     "Interpretação e teologia"
    ]
+  },
+  {
+   "title": "Back matter",
+   "url": "https://doi.org/10.3366/swc.2026.0576",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "Studies in World Christianity",
+   "authors": "",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
   },
   {
    "title": "Ancient ape fossil in Egypt could rewrite the story of human origins",
@@ -14772,18 +14812,6 @@
     "Interpretação e teologia",
     "Livros e eventos"
    ]
-  },
-  {
-   "title": "Back matter",
-   "url": "https://doi.org/10.3366/swc.2026.0561",
-   "summary": "",
-   "date": "2026-07-01",
-   "source": "Studies in World Christianity",
-   "authors": "",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
   },
   {
    "title": "Augustine and Rhetoric: Argumentative Strategies in Early Christianity , edited by Adam Ployd and Rafał Toczko",
