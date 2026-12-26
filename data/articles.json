@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:55+00:00",
+ "updated": "2026-12-26T05:43+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -120,7 +120,6 @@
   "Studia Paedagogica Ignatiana",
   "Studies in World Christianity",
   "TC: A Journal of Biblical Textual Criticism",
-  "TELEIOS: Jurnal Teologi dan Pendidikan Agama Kristen",
   "Tel Aviv",
   "Text & Canon Institute",
   "Textus",
@@ -6212,18 +6211,6 @@
     "Línguas antigas",
     "Interpretação e teologia"
    ]
-  },
-  {
-   "title": "Back matter",
-   "url": "https://doi.org/10.3366/swc.2026.0576",
-   "summary": "",
-   "date": "2026-11-01",
-   "source": "Studies in World Christianity",
-   "authors": "",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
   },
   {
    "title": "Ancient ape fossil in Egypt could rewrite the story of human origins",
@@ -14787,6 +14774,18 @@
    ]
   },
   {
+   "title": "Back matter",
+   "url": "https://doi.org/10.3366/swc.2026.0561",
+   "summary": "",
+   "date": "2026-07-01",
+   "source": "Studies in World Christianity",
+   "authors": "",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
+  },
+  {
    "title": "Augustine and Rhetoric: Argumentative Strategies in Early Christianity , edited by Adam Ployd and Rafał Toczko",
    "url": "https://doi.org/10.5325/jhistrhetoric.29.2.0213",
    "summary": "",
@@ -14961,24 +14960,6 @@
     "Antigo Testamento",
     "Novo Testamento",
     "Livros e eventos"
-   ]
-  },
-  {
-   "title_pt": "A ressurreição de Jesus como afirmação histórica: uma análise teológico-jurídica das evidências e um exame crítico da fé cristã",
-   "summary_pt": "A ressurreição de Jesus continua a ser um dos eventos mais debatidos na teologia cristã, com várias objeções questionando a sua credibilidade histórica e base probatória. Este estudo examina as evidências históricas da ressurreição de Jesus através de uma abordagem teológico-jurídica interdisciplinar, empregando os princípios da lei da evidência como estrutura analítica. Utilizando um desenho de pesquisa qualitativa baseado em análise histórica, teológica e documental, o estudo avalia o depoimento de testemunhas oculares bíblicas, o testemunho dos Padres Apostólicos e fontes históricas não-cristãs relevantes dentro das categorias de evidência direta, circunstancial, testemunhal e documental.…",
-   "title": "The Resurrection of Jesus as a Historical Claim: A Theological-Legal Analysis of the Evidence and a Critical Examination of the Christian Faith",
-   "url": "https://doi.org/10.53674/teleios.v6i1.387",
-   "summary": "The resurrection of Jesus remains one of the most debated events in Christian theology, with various objections questioning its historical credibility and evidential basis. This study examines the historical evidence for Jesus' resurrection through an interdisciplinary theological-juridical approach by employing the principles of the law of evidence as an analytical framework. Using a qualitative research design based on historical, theological, and documentary analysis, the study evaluates biblical eyewitness testimony, the witness of the Apostolic Fathers, and relevant non-Christian historical sources within the categories of direct, circumstantial, testimonial, and documentary evidence.…",
-   "date": "2026-06-28",
-   "source": "TELEIOS: Jurnal Teologi dan Pendidikan Agama Kristen",
-   "authors": "John Abraham Christiaan",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Jesus histórico",
-    "Cristianismo primitivo",
-    "Interpretação e teologia"
    ]
   }
  ]
