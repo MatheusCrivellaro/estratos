@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:50+00:00",
+ "updated": "2026-12-28T16:56+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -95,6 +95,7 @@
   "PARKS",
   "PLOS One",
   "PaleoJudaica",
+  "Peitho. Examina Antiqua",
   "Perspectiva",
   "Pharos Journal of Theology",
   "Phys.org - Arqueologia",
@@ -135,6 +136,102 @@
  ],
  "articles": [
   {
+   "title": "Who Is a 'World-Class' Textual Critic?",
+   "url": "https://evangelicaltextualcriticism.blogspot.com/2026/12/who-are-world-class-textual-critics.html",
+   "summary": "Exhibit A: Specimen of a world-class text critic Happy Christmas, everyone! Just a quick post from me, and I'm very much hoping that all of you have now been able to get a little breather after a hectic autumn of teaching, grading, or just working away on whatever project you might have been engaged on. This Christmas season in particular has truly provided me with a unique opportunity (once the shopping was over!) to pause and reflect on what's most important. ( This hymn has been pretty much on repeat in our household since the beginning of Advent. I hope you'll find it meaningful.) Anyway, as I was browsing my Twitter—admittedly, not the most seasonal thing to do!—I got involved in a…",
+   "date": "2026-12-28",
+   "source": "Evangelical Textual Criticism",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Liturgia e cânon"
+   ]
+  },
+  {
+   "title": "Top 10 Biblical Archaeology Stories of 2026",
+   "url": "https://www.biblicalarchaeology.org/daily/archaeology-today/top-10-biblical-archaeology-stories-of-2026/",
+   "summary": "From remarkable archaeological discoveries to new insights into familiar biblical figures and events, 2026 produced much to be excited about. Excavations, newly deciphered inscriptions, and",
+   "date": "2026-12-28",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Epigrafia e inscrições",
+    "Escavações"
+   ]
+  },
+  {
+   "title": "The NYT Eisenman obituary",
+   "url": "http://paleojudaica.blogspot.com/2026/12/the-nyt-eisenman-obituary.html",
+   "summary": "REPRINT: Robert Eisenman, who helped unlock the Dead Sea Scrolls, dies at 89. He also brought political interpretations to the scrolls that had been overlooked by most religious scholars (Jeré Longman, New York Times).Robert H. Eisenman, an iconoclastic biblical scholar, was a central figure in researchers gaining access to the unpublished portions of the Dead Sea Scrolls in the early 1990s. He",
+   "date": "2026-12-28",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Manuscritos do Mar Morto"
+   ]
+  },
+  {
+   "title": "The Judaea Capta coins as political propaganda",
+   "url": "http://paleojudaica.blogspot.com/2026/12/the-judaea-capta-coins-as-political.html",
+   "summary": "NUMISMATICS: Vespasian’s “Judaea Capta” Coins Turned the Fall of Jerusalem Into Propaganda (Abdul Moeed, Greek Reporter).Coins issued by Emperor Vespasian after Rome’s capture of Jerusalem did more than mark a military victory. The Judaea Capta coins turned Jerusalem’s defeat and the destruction of its Second Temple into a portable political message, presenting Roman rule as the force that had",
+   "date": "2026-12-28",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Jerusalém",
+    "Novo Testamento",
+    "Judaísmo do Segundo Templo",
+    "Epigrafia e inscrições"
+   ]
+  },
+  {
+   "title": "The End of the Blog? The End of the Year…",
+   "url": "https://ehrmanblog.org/the-end-of-the-blog-the-end-of-the-year/",
+   "summary": "The word TELOS in Greek has two main meanings. It can mean the “end” of something (the point at which it ceases to exist or matter) or its “goal” (the point to which it was supposed to be moving all along). We are nearly at the TELOS of the year. At midnight on December 31,",
+   "date": "2026-12-28",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Línguas antigas"
+   ]
+  },
+  {
+   "title": "Digging Through Time at Chorazin",
+   "url": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-sites/digging-through-time-at-chorazin/",
+   "summary": "If you find yourself navigating the winding roads north of the Sea of Galilee, past the familiar markers of Capernaum and the Mount of Beatitudes,",
+   "date": "2026-12-28",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Jesus histórico"
+   ]
+  },
+  {
+   "title": "Bits of straw reveal when China's Library Cave was sealed",
+   "url": "https://phys.org/news/2026-12-bits-straw-reveal-china-library.html",
+   "summary": "Whoever hid more than 60,000 manuscripts and artworks in a Buddhist cave in northwestern China took considerable trouble to make the doorway disappear. They walled it up, plastered over it and repainted the corridor outside.",
+   "date": "2026-12-28",
+   "source": "Phys.org - Arqueologia",
+   "category": "ciencia",
+   "kind": "noticia",
+   "peer": false,
+   "tags": [
+    "Crítica textual",
+    "Epigrafia e inscrições"
+   ]
+  },
+  {
    "title": "Some Hard Questions About the Identity of Christ",
    "url": "https://ehrmanblog.org/some-hard-questions-about-the-identity-of-christ/",
    "summary": "QUESTION: In your book Misquoting Jesus you say Irenaeus lists a group of Christians who only used the Gospel of Mark and didn’t see Jesus as the Christ. Who were these? RESPONSE They are identified by Irenaeus in his book Against Heresies, 3.2.7 as those who \"separate Jesus from the Christ.\" That is a reference",
@@ -147,6 +244,19 @@
     "Novo Testamento",
     "Jesus histórico",
     "Cristianismo primitivo"
+   ]
+  },
+  {
+   "title": "How the Serpent in the Garden Became Satan",
+   "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-interpretation/how-the-serpent-in-the-garden-became-satan/",
+   "summary": "The serpent in the Garden of Eden is portrayed as just that: a serpent. The story in Genesis 2–3 contains no hint that he embodies the devil, Satan or any other evil power. So where does the devil come into the details of Eden? Biblical scholar Shawna Dolansky examines how the serpent became Satan.",
+   "date": "2026-12-27",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Antigo Testamento"
    ]
   },
   {
@@ -176,6 +286,21 @@
    "peer": false,
    "tags": [
     "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "Gospel of John Commentary: Who Wrote the Gospel of John and How Historical Is It?",
+   "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/new-testament/gospel-of-john-commentary-who-wrote-the-gospel-of-john/",
+   "summary": "The Gospels, the first four books of the New Testament, tell the story of the life of Jesus. Yet only one—the Gospel of John—claims to be an eyewitness account, the testimony of the unnamed “disciple whom Jesus loved.”",
+   "date": "2026-12-26",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Novo Testamento",
+    "Jesus histórico",
+    "Escavações"
    ]
   },
   {
@@ -1335,6 +1460,20 @@
     "Epigrafia e inscrições",
     "Israel antigo",
     "Egito e Mesopotâmia"
+   ]
+  },
+  {
+   "title": "Cynicism and Early Christianity",
+   "url": "https://doi.org/10.14746/pea.2026.1.13",
+   "summary": "",
+   "date": "2026-12-16",
+   "source": "Peitho. Examina Antiqua",
+   "authors": "Maria Protopapas-Marneli",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Cristianismo primitivo"
    ]
   },
   {
@@ -6192,18 +6331,6 @@
    "tags": [
     "Interpretação e teologia"
    ]
-  },
-  {
-   "title": "Front matter",
-   "url": "https://doi.org/10.3366/swc.2026.0562",
-   "summary": "",
-   "date": "2026-11-01",
-   "source": "Studies in World Christianity",
-   "authors": "",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
   },
   {
    "title": "From Nomadism to Monarchy? A Fresh Look at the Early Iron Age Southern Levant",
@@ -14801,6 +14928,18 @@
    "tags": [
     "Novo Testamento"
    ]
+  },
+  {
+   "title": "Front matter",
+   "url": "https://doi.org/10.3366/swc.2026.0549",
+   "summary": "",
+   "date": "2026-07-01",
+   "source": "Studies in World Christianity",
+   "authors": "",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
   },
   {
    "title_pt": "Da Ordem Cósmica ao Amor Salvador: A Transformação da Providência Divina na Antiguidade",
