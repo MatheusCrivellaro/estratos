@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:19+00:00",
+ "updated": "2026-12-28T05:50+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -16,7 +16,6 @@
   "Babcock University Journal of History and International Studies (BUJOHIS)",
   "Berliner Anwaltsblatt",
   "Bible & Interpretation",
-  "Biblica et Patristica Thoruniensia",
   "Biblical Archaeology Society",
   "Biblical Interpretation",
   "Biblical Theology Bulletin: Journal of Bible and Culture",
@@ -36,7 +35,6 @@
   "European Judaism",
   "Evangelical Quarterly",
   "Evangelical Textual Criticism",
-  "FRONTIERS OF LAW JOURNAL",
   "Filozoficzne Aspekty Genezy",
   "Folia Orientalia",
   "French Studies",
@@ -76,7 +74,6 @@
   "Journal of Field Archaeology",
   "Journal of History Research",
   "Journal of Indian Medical Heritage",
-  "Journal of Language, Culture, and Religion",
   "Journal of Mediterranean Archaeology",
   "Journal of Translation",
   "Judaica. Neue digitale Folge",
@@ -87,7 +84,6 @@
   "Live Science",
   "M/C Journal",
   "MELUS: Multi-Ethnic Literature of the United States",
-  "Madang: Journal of Contextual Theology",
   "Mediterranea, International Journal on the Transfer of Knowledge",
   "Modern Theology",
   "Music & Letters",
@@ -109,6 +105,7 @@
   "Reading Acts",
   "Religion Compass",
   "Religions",
+  "Revista Hydra: Revista Discente de História da UNIFESP",
   "Revue Sens",
   "Scandinavian Journal of the Old Testament",
   "ScienceDaily - Arqueologia",
@@ -129,8 +126,6 @@
   "The Expository Times",
   "The Journal of Theological Studies",
   "The Southern Journal of Philosophy",
-  "Theological Studies",
-  "Theology and the World",
   "Tyndale House",
   "Verbum et Ecclesia",
   "Word & Image",
@@ -340,6 +335,20 @@
    "tags": [
     "Manuscritos do Mar Morto",
     "Jerusalém"
+   ]
+  },
+  {
+   "title": "“TU ME INSPIRASTE AMOR E POESIA” THE THRESHOLD OF PASSION IN THE LITERATURE OF CAROLINA MARIA DE JESUS",
+   "url": "https://doi.org/10.34024/hydra.2025.v9.21998",
+   "summary": "Este artigo investiga a presença do amor, do desejo e da paixão na literatura de Carolina Maria de Jesus, tomando como corpus principal os poemas reunidos em Antologia Pessoal (1996) e as narrativas diarísticas de Casa de Alvenaria (2021). A análise propõe observar como a escritora elabora literariamente experiências afetivas marcadas por tensões entre idealização, erotismo, desencanto e frustração. Ao articular poesia e diário, argumenta-se que Carolina constrói uma poética do amor que se manifesta tanto na imaginação romântica quanto na materialidade das relações vividas, evidenciando as condições sociais e históricas que atravessam a experiência amorosa de uma mulher negra escritora no…",
+   "date": "2026-12-23",
+   "source": "Revista Hydra: Revista Discente de História da UNIFESP",
+   "authors": "Bruna Cassiano",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Jesus histórico"
    ]
   },
   {
@@ -6183,6 +6192,18 @@
    "tags": [
     "Interpretação e teologia"
    ]
+  },
+  {
+   "title": "Front matter",
+   "url": "https://doi.org/10.3366/swc.2026.0562",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "Studies in World Christianity",
+   "authors": "",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
   },
   {
    "title": "From Nomadism to Monarchy? A Fresh Look at the Early Iron Age Southern Levant",
@@ -14782,18 +14803,6 @@
    ]
   },
   {
-   "title": "Front matter",
-   "url": "https://doi.org/10.3366/swc.2026.0549",
-   "summary": "",
-   "date": "2026-07-01",
-   "source": "Studies in World Christianity",
-   "authors": "",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
-  },
-  {
    "title_pt": "Da Ordem Cósmica ao Amor Salvador: A Transformação da Providência Divina na Antiguidade",
    "summary_pt": "Da Ordem Cósmica ao Amor Salvador: A Transformação da Providência Divina na Antiguidade melliott1 Qua, 01/07/2026 - 10:09 A antiga providência divina surgiu da busca pela ordem cósmica. Os pensadores gregos, de Homero aos estóicos, ligaram o propósito humano e a justiça a um universo governado racionalmente, mas viam o cuidado divino como a expressão natural da perfeição, em vez do amor livre. O Cristianismo adoptou e transformou a providência, fundamentando-a na vontade amorosa de Deus para a salvação do mundo e abrindo uma nova forma de enfrentar o problema do mal. Veja também A Ideia da Providência Divina no Pensamento Antigo (Peter Lang, 2026). Por Tomasz Stępień Cardeal Stefan Wyszyński Universidade do Departamento de Varsóvia…",
    "title": "From Cosmic Order to Saving Love: The Transformation of Divine Providence in Antiquity",
@@ -14899,139 +14908,6 @@
    "peer": true,
    "tags": [
     "Novo Testamento"
-   ]
-  },
-  {
-   "title": "What Is the Criterion for Large-Scale Divine Judgment against the Nations?: A Study on Large-Scale Judgment Based on the Covenant Concept in the Hebrew Bible",
-   "url": "https://doi.org/10.21130/tw.2026.6.110.7",
-   "summary": "",
-   "date": "2026-06-30",
-   "source": "Theology and the World",
-   "authors": "Kyoungsik Kim",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Línguas antigas"
-   ]
-  },
-  {
-   "title_pt": "A Face Coreana de Jesus: Um Estudo sobre a ‘Teologia da Indigenização Precursiva’ em A Vida de Jesus, de Kim Ki-chang",
-   "summary_pt": "Este estudo investiga a série A Vida de Jesus (1952–1953), de Kim Ki-chang, como uma manifestação pioneira da indigenização do cristianismo coreano, analisada através de camadas socioculturais, histórico-existenciais e teológicas. Criada em meio à devastação da Guerra da Coréia, a série reimagina a narrativa bíblica dentro do cenário da Dinastia Joseon, transformando o Salvador em uma figura que compartilha o sofrimento coletivo da nação. Mais significativamente, este artigo afirma que o trabalho de Kim representa uma “teologia com pincel” que antecipou os discursos teológicos formais de indigenização em uma década inteira. Ao sintetizar o rigor ético do confucionismo, a vitalidade espiritual de…",
-   "title": "The Korean Face of Jesus: A Study on the ‘Precursive Indigenization Theology’ in Kim Ki-chang’s The Life of Jesus",
-   "url": "https://doi.org/10.58302/madang.2026.45.8",
-   "summary": "This study investigates Kim Ki-chang’s The Life of Jesus series (1952–1953) as a pioneering manifestation of the indigenization of Korean Christianity, analyzed through socio-cultural, historical-existential, and theological layers. Created amidst the devastation of the Korean War, the series reimagines the biblical narrative within a Joseon Dynasty setting, transforming the Savior into a figure who shares the nation’s collective suffering. Most significantly, this paper contends that Kim’s work represents a “theology with a brush” that anticipated formal indigenization theological discourses by a full decade. By synthesizing the ethical rigor of Confucianism, the spiritual vitality of…",
-   "date": "2026-06-30",
-   "source": "Madang: Journal of Contextual Theology",
-   "authors": "Sunyoung Cho",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Jesus histórico",
-    "Interpretação e teologia"
-   ]
-  },
-  {
-   "title_pt": "A História de Israel na Perspectiva dos Textos da Comunidade de Qumran",
-   "summary_pt": "A História de Israel na Perspectiva dos Textos da Comunidade de Qumran O artigo fornece uma visão geral dos elementos historiográficos nos manuscritos da Comunidade de Qumran, a fim de capturar a perspectiva da comunidade sobre a história de Israel. Como nos textos da comunidade a história está subordinada a parênteses, o artigo adota uma chave cronológica, discutindo a história de Israel desde a criação do mundo até o estabelecimento da comunidade. A partir dos textos sobreviventes da comunidade, a história de Israel aparece como uma história de constante desgraça, tanto no período pré-exílico como no pós-exílico. Delinear a história de Israel em cores escuras pretendia justificar a necessidade de estabelecer uma comunidade de um novo Israel baseado em um novo...",
-   "title": "The History of Israel in the Perspective of the Qumran Community’s Texts",
-   "url": "https://doi.org/10.12775/bpth.2026.010",
-   "summary": "Historia Izraela w perspektywie tekstów wspólnoty z Qumran Artykuł zawiera przegląd elementów historiograficznych w manuskryptach wspólnoty z Qumran w celu uchwycenia perspektywy wspólnoty na historię Izraela. Ponieważ w tekstach wspólnoty historia jest podporządkowana parenezie, w artykule przyjęto klucz chronologiczny, omawiając historię Izraela od stworzenia świata do czasu powstania wspólnoty. Z zachowanych tekstów wspólnoty historia Izraela jawi się jako historia nieustannej kompromitacji, zarówno w okresie przedwygnaniowym, jak i powygnaniowym. Zarysowanie historii Izraela w ciemnych barwach miało na celu uzasadnić konieczność powołania wspólnoty nowego Izraela opartego na nowym…",
-   "date": "2026-06-30",
-   "source": "Biblica et Patristica Thoruniensia",
-   "authors": "Michał Klukowski",
-   "category": "manuscritos",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Manuscritos do Mar Morto"
-   ]
-  },
-  {
-   "title_pt": "Resistência, ancestralidade e espaço público Em quarto de despejo, de Carolina Maria De Jesus Resistance, ancestrality, and public space in quarto de despejo, by Carolina Maria De Jesus Resistencia, ancestralidad y espacio público en…",
-   "summary_pt": "O presente artigo analisa a obra Quarto de Despejo, de Carolina Maria de Jesus, a partir das categorias de resistência, ancestralidade e espaço público, considerando a escrita da autora como prática de enfrentamento às estruturas históricas de exclusão social, racial e simbólica presentes na sociedade brasileira. A pesquisa investiga de que modo a narrativa diarística de uma mulher negra, pobre e periférica rompe com os discursos hegemônicos sobre cultura, religiosidade e identidade nacional, transformando a experiência cotidiana da favela em espaço legítimo de produção de conhecimento e memória coletiva. O estudo articula a obra literária aos referenciais teóricos das Ciências da…",
-   "title": "Resistência, ancestralidade e espaço público Em quarto de despejo, de Carolina Maria De Jesus Resistance, ancestrality, and public space in quarto de despejo, by Carolina Maria De Jesus Resistencia, ancestralidad y espacio público en…",
-   "url": "https://doi.org/10.70579/rfd.v2i3.227",
-   "summary": "O presente artigo analisa a obra Quarto de Despejo, de Carolina Maria de Jesus, a partir das categorias de resistência, ancestralidade e espaço público, considerando a escrita da autora como prática de enfrentamento às estruturas históricas de exclusão social, racial e simbólica presentes na sociedade brasileira. A pesquisa investiga de que modo a narrativa diarística de uma mulher negra, pobre e periférica rompe com os discursos hegemônicos sobre cultura, religiosidade e identidade nacional, transformando a experiência cotidiana da favela em espaço legítimo de produção de conhecimento e memória coletiva. O estudo articula a obra literária aos referenciais teóricos das Ciências da…",
-   "date": "2026-06-30",
-   "source": "FRONTIERS OF LAW JOURNAL",
-   "authors": "Ana Paula Rody Pereira",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Jesus histórico"
-   ]
-  },
-  {
-   "title_pt": "Recepção do Cântico dos Cânticos na Literatura do Segundo Templo",
-   "title": "Reception of the Song of Songs in the Second Temple Literature",
-   "url": "https://doi.org/10.46334/ts.2026.06.88.7",
-   "summary": "",
-   "date": "2026-06-30",
-   "source": "Theological Studies",
-   "authors": "Sue-youn Lee",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Judaísmo do Segundo Templo",
-    "Interpretação e teologia"
-   ]
-  },
-  {
-   "title_pt": "Jeú ou Hazael? As misteriosas mortes dos reis Jorão e Acazias à luz da Bíblia Hebraica e da Estela de Tel Dan",
-   "summary_pt": "Jeú ou Hazael? A misteriosa morte dos reis Jorão e Acazias à luz da Bíblia Hebraica e da Estela de Tel-Dan A questão da morte dos reis Jorão e Acazias foi descrita de forma diferente na Bíblia Hebraica e na Estela de Tel-Dan, que atualmente é fonte de uma disputa entre os historiadores bíblicos. O objetivo deste artigo é apresentar e explicar as causas da disputa, bem como reinterpretar os textos-fonte do título com base em minhas próprias observações.",
-   "title": "Jehu or Hazael? The Mysterious Deaths of Kings Joram and Ahaziah in Light of the Hebrew Bible and the Tel Dan Stele",
-   "url": "https://doi.org/10.12775/bpth.2026.013",
-   "summary": "Jehu czy Chazael? Zagadkowa śmierć królów Jorama i Ochozjasza w świetle Biblii Hebrajskiej i Steli z Tel-Dan Kwestia śmierci królów Jorama i Ochozjasza opisana została odmiennie w Biblii hebrajskiej i Steli z Tel-Dan, co jest obecnie zarzewiem sporu wśród historyków-biblistów. Celem niniejszego artykułu jest przedstawienie i wyjaśnienie przyczyn rzeczonego sporu, a także dokonanie reinterpretacji tytułowych tekstów źródłowych na bazie własnych spostrzeżeń.",
-   "date": "2026-06-30",
-   "source": "Biblica et Patristica Thoruniensia",
-   "authors": "Mateusz Wesołowski",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Epigrafia e inscrições",
-    "Escavações",
-    "Línguas antigas"
-   ]
-  },
-  {
-   "title_pt": "Uma revisão de poesia incomparável: uma abordagem cognitiva ao versículo de ritmo livre da Bíblia Hebraica",
-   "title": "A Review of Unparalleled Poetry: A Cognitive Approach to the Free-Rhythm Verse of the Hebrew Bible",
-   "url": "https://doi.org/10.64830/001c.161785",
-   "summary": "",
-   "date": "2026-06-30",
-   "source": "Journal of Language, Culture, and Religion",
-   "authors": "Terrance R. Wardlaw",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Línguas antigas",
-    "Livros e eventos"
-   ]
-  },
-  {
-   "title_pt": "Uma revisão do complemento fotográfico da Bíblia: Gênesis, Eclesiastes, Cântico dos Cânticos, Esdras, Daniel, Hebreus e Epístolas Gerais",
-   "title": "A Review of Photo Companion to the Bible: Genesis, Ecclesiastes, Song of Songs, Ezra, Daniel, Hebrews and General Epistles",
-   "url": "https://doi.org/10.64830/001c.161783",
-   "summary": "",
-   "date": "2026-06-30",
-   "source": "Journal of Language, Culture, and Religion",
-   "authors": "Volodymyr Lavrushko",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Novo Testamento",
-    "Livros e eventos"
    ]
   }
  ]
