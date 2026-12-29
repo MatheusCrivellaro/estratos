@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:56+00:00",
+ "updated": "2026-12-29T03:00+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -19,7 +19,6 @@
   "Biblical Archaeology Society",
   "Biblical Interpretation",
   "Biblical Theology Bulletin: Journal of Bible and Culture",
-  "Bio-grafía",
   "Buildings",
   "Bulletin for Biblical Research",
   "CARAKA: Jurnal Teologi Biblika dan Praktika",
@@ -59,7 +58,6 @@
   "Irish Theological Quarterly",
   "Israel Hayom - Arqueologia",
   "Jewish Quarterly Review",
-  "Journal for the History of Rhetoric",
   "Journal for the Study of Judaism",
   "Journal for the Study of the Historical Jesus",
   "Journal for the Study of the New Testament",
@@ -79,7 +77,6 @@
   "Judaica. Neue digitale Folge",
   "Karanos. Bulletin of Ancient Macedonian Studies",
   "Karto-Teka Gdańska",
-  "Khoa Học Công Giáo và Đời Sống",
   "La Géographie",
   "Live Science",
   "M/C Journal",
@@ -104,7 +101,6 @@
   "REFLEXUS - Revista Semestral de Teologia e Ciências das Religiões",
   "RELACult - Revista Latino-Americana de Estudos em Cultura e Sociedade",
   "Reading Acts",
-  "Religion Compass",
   "Religions",
   "Revista Hydra: Revista Discente de História da UNIFESP",
   "Revue Sens",
@@ -6333,6 +6329,18 @@
    ]
   },
   {
+   "title": "Front matter",
+   "url": "https://doi.org/10.3366/swc.2026.0562",
+   "summary": "",
+   "date": "2026-11-01",
+   "source": "Studies in World Christianity",
+   "authors": "",
+   "category": "historia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": []
+  },
+  {
    "title": "From Nomadism to Monarchy? A Fresh Look at the Early Iron Age Southern Levant",
    "url": "https://doi.org/10.5325/jeasmedarcherstu.14.4.0483",
    "summary": "",
@@ -6619,6 +6627,20 @@
    "tags": [
     "Novo Testamento",
     "Jesus histórico",
+    "Livros e eventos"
+   ]
+  },
+  {
+   "title": "Book Review: Central and Eastern European Bible Commentary , Corneliu Constantineanu and Peter Penner, eds. ConstantineanuCorneliuPennerPeter, eds. Central and Eastern European Bible Commentary. Carlisle, UK: Langham Partnership, 2022. xx…",
+   "url": "https://doi.org/10.1177/20516770261496198",
+   "summary": "",
+   "date": "2026-10-30",
+   "source": "The Bible Translator",
+   "authors": "Jutta Henner",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
     "Livros e eventos"
    ]
   },
@@ -14543,6 +14565,20 @@
    ]
   },
   {
+   "title": "Book Review: Bible Translating as a Loyal Activity: A Model for Bible Translation in the Majority World , Tobias J. Houston HoustonTobias J.Bible Translating as a Loyal Activity: A Model for Bible Translation in the Majority World.…",
+   "url": "https://doi.org/10.1177/20516770261460774",
+   "summary": "",
+   "date": "2026-07-14",
+   "source": "The Bible Translator",
+   "authors": "Marlon Winedt",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Livros e eventos"
+   ]
+  },
+  {
    "title_pt": "Uma perspectiva de longa duração da sustentabilidade doméstica no início da Idade do Bronze no sul do Levante: reciclagem de pedra fundamental em Tell eṣ-Ṣâfi/Gath, Israel",
    "title": "A Longue Durée Perspective of Household Sustainability in the Early Bronze Age Southern Levant: Groundstone Recycling at Tell eṣ-Ṣâfi/Gath, Israel",
    "url": "https://doi.org/10.1080/00934690.2026.2696687",
@@ -14851,202 +14887,6 @@
    "tags": [
     "Crítica textual",
     "Línguas antigas"
-   ]
-  },
-  {
-   "title_pt": "Jesus, o Cumpridor da Lei (Mt 5:17-48): Uma Análise e Comparação entre a Lei do Antigo Testamento e a Lei de Jesus",
-   "summary_pt": "Ao falar sobre Sua relação com a Lei do Antigo Testamento, Jesus afirmou: “Não penseis que vim abolir a Lei de Moisés ou dos profetas. Não vim para abolir, mas para cumpri-la” (Mateus 5:17). Aqui, não é porque a Lei do Antigo Testamento tenha defeitos e limitações, então Jesus veio completá-la abolindo isso, acrescentando aquilo, para torná-la completa. Mas antes, Ele dá uma interpretação autêntica das Leis do Antigo Testamento e as torna mais fiéis a si mesmas. O artigo abaixo tenta esclarecer as questões acima, em primeiro lugar descrevendo Jesus como Aquele que cumpre a Lei (Mateus 5:17-20). A seguir, o artigo entra em análise, por…",
-   "title": "Đức Giê-Su, Đấng Kiện Toàn Lề Luật (Mt 5,17-48): Phân Tích và Đối Chiếu Giữa Luật Cựu Ước và Luật Đức Giê-Su Jesus, the Fulfiller of the Law (Mt 5:17–48): An Analysis and Comparison Between the Law of the Old Testament and the Law of Jesus",
-   "url": "https://doi.org/10.54855/csl.26623",
-   "summary": "Khi nói về mối tương quan giữa Ngài với Luật Cựu Ước, Đức Giê-su khẳng định: “Anh em đừng tưởng Thầy đến để bãi bỏ Luật Mô-sê hoặc lời các ngôn sứ. Thầy đến không phải để bãi bỏ nhưng là để kiện toàn” (Mt 5,17). Ở đây, không phải vì Luật Cựu Ước có những khiếm khuyết và giới hạn, nên Đức Giê-su đến để kiện toàn bằng cách bãi bỏ điều này, thêm thắt điều kia, để cho nó trở nên hoàn chỉnh. Nhưng đúng hơn, Ngài đưa đến một sự giải thích đích thực đối với Luật Cựu Ước và làm cho những Lề Luật này được trở nên là chính nó hơn. Bài viết dưới đây nỗ lực làm rõ những vấn đề trên, trước hết bằng việc mô tả Đức Giê-su là Đấng kiện toàn Lề Luật (Mt 5,17-20). Kế đến, bài viết đi vào phân tích, đối…",
-   "date": "2026-07-01",
-   "source": "Khoa Học Công Giáo và Đời Sống",
-   "authors": "Văn Biển Nguyễn",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Jesus histórico"
-   ]
-  },
-  {
-   "title": "The James Ossuary Yet Again",
-   "url": "https://bibleinterp.arizona.edu/articles/ossuary_again",
-   "summary": "The James Ossuary Yet Again markos101 Wed, 1 Jul 2026 - 15:27 Meyers, Eric M. The James Ossuary Yet Again . The Bible and Interpretation ( https://bibleinterp.arizona.edu ). July 2003 When a supposedly important artifact comes to light in an unusual way and its provenance is unknown or its owner refuses to share information about it, scholars, journalists, religious leaders, and publishers should be wary. By Eric M. Meyers Professor of Judaic Studies Duke University, Department of Religion July 2003 The arrest of Oded Golan on July 23rd by the Israeli police on suspicion of forging antiquities, among them the Jehoash Temple inscription and the so-called “James” ossuary (see Ha’aretz ,…",
-   "date": "2026-07-01",
-   "source": "Bible & Interpretation",
-   "category": "historia",
-   "kind": "revista",
-   "peer": false,
-   "tags": [
-    "Epigrafia e inscrições"
-   ]
-  },
-  {
-   "title_pt": "A influência da Bíblia na fundação americana",
-   "summary_pt": "Uma representação da oração no primeiro Congresso Continental. A Bíblia teve um papel proeminente no pensamento e nas práticas políticas dos patriotas americanos que, no último terço do século XVIII, lutaram e garantiram a independência da Grã-Bretanha e estabeleceram novas repúblicas constitucionais nos seus respectivos estados e nação. Afinal, era o livro mais acessível, confiável e venerado do mundo.",
-   "title": "The Bible’s Influence on the American Founding",
-   "url": "https://textandcanon.org/the-bibles-influence-on-the-american-founding/",
-   "summary": "A depiction of the prayer at the first Continental Congress. The Bible figured prominently in the political thought and practices of the patriotic Americans who, in the last third of the eighteenth century, fought for and secured independence from Great Britain and established new constitutional republics in their respective states and nation. It was, after all, the most accessible, authoritative, and venerated book in the",
-   "date": "2026-07-01",
-   "source": "Text & Canon Institute",
-   "category": "manuscritos",
-   "kind": "instituicao",
-   "peer": false,
-   "tags": [
-    "Liturgia e cânon"
-   ]
-  },
-  {
-   "title_pt": "Templo, Corpo e Espaço: Aproximando-se das Culturas Templo-Carro no Sul da Ásia",
-   "summary_pt": "RESUMO Em festivais religiosos celebrados em muitos locais do Sul da Ásia, colossais veículos de madeira conhecidos como “carros-templo” transmitem imagens de divindades e santos numa procissão arrebatadora. Os carros-templo acumularam um conjunto de estudos disciplinarmente fragmentados que os trataram principalmente como templos móveis, privilegiando as suas superestruturas em detrimento das suas bases de madeira com rodas. Este ensaio sintetiza tematicamente os estudos existentes através de uma abordagem “de base” centrada na mobilidade do veículo. Reformulando o carro-templo primeiro como um transporte ritual (vāhana), o ensaio examina criticamente três dimensões das culturas do carro-templo no Sul da Ásia: a lógica arquitetônica do veículo; isso é…",
-   "title": "Temple, Body, and Space: Approaching Temple‐Car Cultures in South Asia",
-   "url": "https://doi.org/10.1111/rec3.70066",
-   "summary": "ABSTRACT In religious festivals celebrated at many sites across South Asia, colossal wooden vehicles known as “temple‐cars” convey images of deities and saints in a rapturous procession. Temple‐cars have garnered a disciplinarily fragmented body of scholarship that has treated them primarily as mobile temples by privileging their superstructures over their wheeled wooden bases. This essay thematically synthesizes existing scholarship through a “ground‐up” approach centered on the vehicle's mobility. Reframing the temple‐car first as a ritual transport ( vāhana ), the essay critically surveys three dimensions of temple‐car cultures in South Asia: the vehicle's architectural logic; its…",
-   "date": "2026-07-01",
-   "source": "Religion Compass",
-   "authors": "Srishti Sankaranarayanan",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Escavações"
-   ]
-  },
-  {
-   "title_pt": "Osvaldo Padilha. As Epístolas Pastorais: Uma Introdução e Comentário",
-   "title": "Osvaldo Padilla. The Pastoral Epistles: An Introduction and Commentary",
-   "url": "https://doi.org/10.5325/bullbiblrese.35.4.0533",
-   "summary": "",
-   "date": "2026-07-01",
-   "source": "Bulletin for Biblical Research",
-   "authors": "Chris Gibson",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Novo Testamento"
-   ]
-  },
-  {
-   "title": "Front matter",
-   "url": "https://doi.org/10.3366/swc.2026.0549",
-   "summary": "",
-   "date": "2026-07-01",
-   "source": "Studies in World Christianity",
-   "authors": "",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": []
-  },
-  {
-   "title_pt": "Da Ordem Cósmica ao Amor Salvador: A Transformação da Providência Divina na Antiguidade",
-   "summary_pt": "Da Ordem Cósmica ao Amor Salvador: A Transformação da Providência Divina na Antiguidade melliott1 Qua, 01/07/2026 - 10:09 A antiga providência divina surgiu da busca pela ordem cósmica. Os pensadores gregos, de Homero aos estóicos, ligaram o propósito humano e a justiça a um universo governado racionalmente, mas viam o cuidado divino como a expressão natural da perfeição, em vez do amor livre. O Cristianismo adoptou e transformou a providência, fundamentando-a na vontade amorosa de Deus para a salvação do mundo e abrindo uma nova forma de enfrentar o problema do mal. Veja também A Ideia da Providência Divina no Pensamento Antigo (Peter Lang, 2026). Por Tomasz Stępień Cardeal Stefan Wyszyński Universidade do Departamento de Varsóvia…",
-   "title": "From Cosmic Order to Saving Love: The Transformation of Divine Providence in Antiquity",
-   "url": "https://bibleinterp.arizona.edu/articles/cosmic-order-saving-love-transformation-divine-providence-antiquity",
-   "summary": "From Cosmic Order to Saving Love: The Transformation of Divine Providence in Antiquity melliott1 Wed, 07/01/2026 - 10:09 Ancient divine providence arose from the search for cosmic order. Greek thinkers from Homer to the Stoics linked human purpose and justice to a rationally governed universe, yet saw divine care as the natural expression of perfection rather than free love. Christianity adopted and transformed providence, grounding it in God’s loving will for the world’s salvation and opening a new way of confronting the problem of evil. See also The Idea of Divine Providence in Ancient Thought (Peter Lang, 2026). By Tomasz Stępień Cardinal Stefan Wyszyński University in Warsaw Department…",
-   "date": "2026-07-01",
-   "source": "Bible & Interpretation",
-   "category": "historia",
-   "kind": "revista",
-   "peer": false,
-   "tags": [
-    "Línguas antigas"
-   ]
-  },
-  {
-   "title_pt": "Ensino investigativo de biologia: conhecimento e desafios docentes em Bom Jesus, Piauí Inquiry-Based Biology Teaching: Teacher Knowledge and Challenges in Bom Jesus, Piauí Enseñanza Investigativa de la Biología: conocimiento y retos…",
-   "summary_pt": "Os avanços científicos e tecnológicos evidenciam a necessidade de preparar os indivíduos para atuarem na sociedade de forma crítica, reflexiva e participativa. Nesse cenário, o ensino busca adaptar-se a tais mudanças para superar o modelo tradicional e bancário de educação e para promover uma formação integral que priorize a alfabetização científica dos estudantes. Com base nessa perspectiva, o presente estudo tem como objetivo investigar como os professores de biologia do ensino médio de escolas públicas estaduais do município de Bom Jesus-Piauí, compreendem e aplicam o ensino de ciências por investigação (ECI) em suas práticas pedagógicas. A pesquisa adota uma abordagem qualitativa e…",
-   "title": "Ensino investigativo de biologia: conhecimento e desafios docentes em Bom Jesus, Piauí Inquiry-Based Biology Teaching: Teacher Knowledge and Challenges in Bom Jesus, Piauí Enseñanza Investigativa de la Biología: conocimiento y retos…",
-   "url": "https://doi.org/10.17227/bio-grafia.vol.19.num37-24732",
-   "summary": "Os avanços científicos e tecnológicos evidenciam a necessidade de preparar os indivíduos para atuarem na sociedade de forma crítica, reflexiva e participativa. Nesse cenário, o ensino busca adaptar-se a tais mudanças para superar o modelo tradicional e bancário de educação e para promover uma formação integral que priorize a alfabetização científica dos estudantes. Com base nessa perspectiva, o presente estudo tem como objetivo investigar como os professores de biologia do ensino médio de escolas públicas estaduais do município de Bom Jesus-Piauí, compreendem e aplicam o ensino de ciências por investigação (ECI) em suas práticas pedagógicas. A pesquisa adota uma abordagem qualitativa e…",
-   "date": "2026-07-01",
-   "source": "Bio-grafía",
-   "authors": "Clívia Alves da Silva, Zenóbia Fialho dos Santos, Maraysa Cristina Ribeiro Albuquerque",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Jesus histórico"
-   ]
-  },
-  {
-   "title_pt": "Bruce W. Longenecker, ed. Associações Greco-Romanas, Divindades e Cristianismo Primitivo",
-   "title": "Bruce W. Longenecker, ed. Greco-Roman Associations, Deities, and Early Christianity",
-   "url": "https://doi.org/10.5325/bullbiblrese.35.4.0541",
-   "summary": "",
-   "date": "2026-07-01",
-   "source": "Bulletin for Biblical Research",
-   "authors": "Bohye Kim",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Cristianismo primitivo"
-   ]
-  },
-  {
-   "title_pt": "Resenha de livro: Teologia Fundamentada na Bíblia Hebraica BackfishElizabethShafer-ElliottCynthia, Teologia Fundamentada na Bíblia Hebraica: Explorando o Contexto Cultural que Formou o Antigo Israel (Grand Rapids, Michigan, 2025, $ 29,99 pp. xx +…",
-   "title": "Book Review: Grounding Theology in the Hebrew Bible BackfishElizabethShafer-ElliottCynthia, Grounded Theology in the Hebrew Bible: Exploring the Cultural Context That Formed Ancient Israel (Grand Rapids, Michigan, 2025, $29.99 pp. xx +…",
-   "url": "https://doi.org/10.1177/00145246261456441",
-   "summary": "",
-   "date": "2026-07-01",
-   "source": "The Expository Times",
-   "authors": "Anja Klein",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Antigo Testamento",
-    "Línguas antigas",
-    "Interpretação e teologia",
-    "Livros e eventos"
-   ]
-  },
-  {
-   "title": "Augustine and Rhetoric: Argumentative Strategies in Early Christianity , edited by Adam Ployd and Rafał Toczko",
-   "url": "https://doi.org/10.5325/jhistrhetoric.29.2.0213",
-   "summary": "",
-   "date": "2026-07-01",
-   "source": "Journal for the History of Rhetoric",
-   "authors": "Nathan R. Wagner",
-   "category": "historia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Cristianismo primitivo"
-   ]
-  },
-  {
-   "title_pt": "Artefato em foco: o prisma de Taylor",
-   "summary_pt": "O ‘Taylor Prism’ está em exibição no Museu Britânico há 170 anos. Nomeado em homenagem ao Coronel R. Taylor, o diplomata britânico que o comprou na década de 1830, é um exemplo magistral da antiga escrita cuneiforme e artesanal assíria, com suas seis colunas bem inscritas com quase 40 cm de altura. Notável de se olhar, é ...",
-   "title": "Artefact in Focus: The Taylor Prism",
-   "url": "https://tyndalehouse.com/2026/07/01/artefact-in-focus-the-taylor-prism/",
-   "summary": "The ‘Taylor Prism’ has stood on display in the British Museum for 170 years. Named after Colonel R. Taylor, the British diplomat who purchased it in the 1830s, it is a masterful example of ancient Assyrian cuneiform and craftsmanship, with its six tightly-inscribed columns standing almost 40 cm tall. Remarkable to look at, it is ...",
-   "date": "2026-07-01",
-   "source": "Tyndale House",
-   "category": "manuscritos",
-   "kind": "instituicao",
-   "peer": false,
-   "tags": [
-    "Crítica textual",
-    "Egito e Mesopotâmia"
-   ]
-  },
-  {
-   "title": "Acts: An Interpretation Bible Commentary Acts: An Interpretation Bible Commentary by SkinnerMatthew L. Interpretation Bible Commentary. Louisville: Westminster John Knox, 2025. xvi + 321 pp. $45.00. ISBN 978-0-664-26428-4.",
-   "url": "https://doi.org/10.1177/00209643261435568",
-   "summary": "",
-   "date": "2026-07-01",
-   "source": "Interpretation: A Journal of Bible and Theology",
-   "authors": "F. Scott Spencer",
-   "category": "teologia",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Novo Testamento"
    ]
   }
  ]
