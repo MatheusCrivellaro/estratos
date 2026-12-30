@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:34+00:00",
+ "updated": "2026-12-30T06:10+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -111,7 +111,6 @@
   "Sociopolitical Sciences",
   "Speculum",
   "Stephanos Peer reviewed multilanguage scientific journal",
-  "Studi Slavistici",
   "Studia Paedagogica Ignatiana",
   "Studies in World Christianity",
   "TC: A Journal of Biblical Textual Criticism",
@@ -15041,21 +15040,6 @@
    "kind": "periodico",
    "peer": true,
    "tags": []
-  },
-  {
-   "title": "The Polish Translation of the Historia Trium Regum, from a Textual Criticism Perspective",
-   "url": "https://doi.org/10.36253/studi_slavis-19348",
-   "summary": "The anonymous Polish translation of Johannes of Hildesheim’s Historia Trium Regum, as handed down in a copy dated 1544, has received substantial attention. Scholars, mainly Polish, have focused their attention on the phonetic and orthographic peculiarities of the transmitting manuscript, and more generally on the place of the translation in the literary culture of Poland as the Middle Ages arrived at their delayed ending. However, there has been little concerted effort at comparing the translation with the Latin text, above all accounting for the possibilities of alteration in the handwritten transmission of the Latin, although it has been noted that without this ‘original’ text it can be…",
-   "date": "2026-07-02",
-   "source": "Studi Slavistici",
-   "authors": "Marcello Piacentini",
-   "category": "manuscritos",
-   "kind": "periodico",
-   "peer": true,
-   "tags": [
-    "Crítica textual",
-    "Línguas antigas"
-   ]
   }
  ]
 }
