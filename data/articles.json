@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:10+00:00",
+ "updated": "2026-12-30T15:07+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -131,6 +131,74 @@
   "Богословский сборник Тамбовской духовной семинарии"
  ],
  "articles": [
+  {
+   "title": "What Actually Were Prophets in the Old Testament? (Not what most people think!)",
+   "url": "https://ehrmanblog.org/what-actually-were-prophets-in-the-old-testament-not-what-most-people-think/",
+   "summary": "We have just passed through the Christmas season – Merrily for you, I hope, and the one time of the year that most Christians (in my experience) think about the Prophets of the Old Testament. The coming of Jesus is all about fulfillment of prophecy, right? That’s what Matthew 1-2 and more emphasize and hey,",
+   "date": "2026-12-30",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Antigo Testamento",
+    "Novo Testamento",
+    "Jesus histórico"
+   ]
+  },
+  {
+   "title": "The Dura-Europos Gallery",
+   "url": "http://paleojudaica.blogspot.com/2027/01/the-dura-europos-gallery.html",
+   "summary": "EXHIBITION REVIEW: New Thoughts on an Ancient Past #1: In Praise of the Dura-Europos Gallery. “New Thoughts on an Ancient Past” is Alex Geldzahler’s attempt to spotlight the overlooked artistic treasures at Yale (Alex Geldzahler, Yale Daily News) HT Rogue Classicism.The Yale University Art Gallery’s Ancient Art collection may be made for the camera, with its faux Gothic vaulted arches to its wide",
+   "date": "2026-12-30",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": []
+  },
+  {
+   "title": "Biblical Foundations for Christian Ecological Ethics: An Exploration of the Pauline Letters",
+   "url": "https://doi.org/10.3390/rel0004679584",
+   "summary": "This article develops biblical foundations for Christian ecological ethics by examining the creation theology, Christology, and eschatology of the Pauline corpus. Moving beyond the predominant scholarly focus on Romans 8:19–23 and Colossians 1:15–20, it draws together a wider range of Pauline texts concerning creation and life, alongside Paul’s exhortations to seek the good of others. Through an examination of Romans 1:19–20, Romans 4:17, and 1 Corinthians 15:35–44, it traces the continuity of God’s creative and life-giving activity from creation to eschatological resurrection. It further develops the ecological implications of the cosmic ecclesiology of Ephesians by exploring the…",
+   "date": "2026-12-30",
+   "source": "Religions",
+   "authors": "Seo-Jun Kim",
+   "category": "teologia",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Paulo e as epístolas",
+    "Interpretação e teologia"
+   ]
+  },
+  {
+   "title": "Bible and Interpretation's top seven for 2026.",
+   "url": "http://paleojudaica.blogspot.com/2026/12/bible-and-interpretations-top-seven-for.html",
+   "summary": "THE BIBLE AND INTERPRETATION: Best Articles Chosen by the Editors of The Bible and Interpretation for 2026. Visit PaleoJudaica daily for the latest news on ancient Judaism and the biblical world.",
+   "date": "2026-12-30",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": []
+  },
+  {
+   "title": "A New Survey of Ancient Jerusalem",
+   "url": "https://www.biblicalarchaeology.org/reviews/a-new-survey-of-ancient-jerusalem/",
+   "summary": "A Historical Archaeology of Jerusalem Bronze and Iron Ages By Yuval Gadot (Atlanta: SBL Press, 2026), 404 pp., 100 color illustrations and maps; $82.00 (hardback),",
+   "date": "2026-12-30",
+   "source": "Biblical Archaeology Society",
+   "category": "arqueologia",
+   "kind": "revista",
+   "peer": false,
+   "tags": [
+    "Jerusalém",
+    "Escavações",
+    "Israel antigo",
+    "Livros e eventos"
+   ]
+  },
   {
    "title": "Was Pseudo-Eupolemus a Samaritan?",
    "url": "http://paleojudaica.blogspot.com/2026/12/was-pseudo-eupolemus-samaritan.html",
