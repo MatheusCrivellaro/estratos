@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:18+00:00",
+ "updated": "2026-12-31T15:22+00:00",
  "sources": [
   "ARYS. Antigüedad: Religiones y Sociedades",
   "ASOR",
@@ -81,6 +81,7 @@
   "Karto-Teka Gdańska",
   "La Géographie",
   "Live Science",
+  "Lucida intervalla",
   "M/C Journal",
   "MELUS: Multi-Ethnic Literature of the United States",
   "Mediterranea, International Journal on the Transfer of Knowledge",
@@ -130,6 +131,33 @@
  ],
  "articles": [
   {
+   "title": "The Bible Places Blog's 2026 top-10 list",
+   "url": "http://paleojudaica.blogspot.com/2026/12/the-bible-places-blogs-2026-top-10-list.html",
+   "summary": "ANNUAL ARCHAEOLOGY LIST WATCH: Top 10 Discoveries of 2026 (Todd Bolen, Bible Places Blog). As always, Todd's end-of-year summary is the most comprehensive by far, covering vastly more than the modest ten discoveries in the title. PaleoJudaica has posted on many, by no means all, of the stories Todd mentions. Limiting it to his top 10, I posted substantive comments on the new inscription of",
+   "date": "2026-12-31",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Epigrafia e inscrições"
+   ]
+  },
+  {
+   "title": "Prophecy and Politics: The Unexpected Role of Early Israelite Prophets",
+   "url": "https://ehrmanblog.org/prophecy-and-politics-the-unexpected-role-of-early-israelite-prophets/",
+   "summary": "Ancient Israelite prophets were not actually what most Christians today (or possibly ever) have thought. I began to explain that in the previous post, and now I continue trying to show it. It's actually not hard to show. Ya just gotta read the texts! I've taken this discussion from my book The Bible: A Historical and",
+   "date": "2026-12-31",
+   "source": "The Bart Ehrman Blog",
+   "category": "historia",
+   "kind": "blog",
+   "peer": false,
+   "tags": [
+    "Antigo Testamento",
+    "Israel antigo"
+   ]
+  },
+  {
    "title": "Placing Pauline children",
    "url": "https://doi.org/10.38140/3qc83m64",
    "summary": "New avenues for investigating children in ancient contexts are focusing on their lived experiences. Space or place theory/theories, as another recent theoretical development in biblical studies appears to offer further benefit for exploring children and children discourse in the New Testament. In this contribution, connections between children and space in the New Testament and particularly the Pauline epistles are explored, considering the usefulness of children studies and space or place theory for each other. Both the spatialisation of children is investigated, as well as how space is infantilised in the New Testament. The article focuses first on children and how and in what ways (the…",
@@ -143,6 +171,39 @@
     "Novo Testamento",
     "Paulo e as epístolas"
    ]
+  },
+  {
+   "title": "PaleoJudaica's top ten for 2026",
+   "url": "http://paleojudaica.blogspot.com/2026/12/paleojudaicas-top-ten-for-2026.html",
+   "summary": "THE TOP TEN LIST YOU'VE BEEN WAITING FOR: I used to give an annual list of top PaleoJudaica stories in my anniversary posts, but in recent years I have been too busy in March to get around to it. So ... Below is my own list of PaleoJudaica's top-ten stories/posts for 2026. It's not about the most important archaeology or history stories of the year. The other annual lists cover those adequately",
+   "date": "2026-12-31",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": []
+  },
+  {
+   "title": "BHD's biblical archaeology top 10 list",
+   "url": "http://paleojudaica.blogspot.com/2026/12/bhds-biblical-archaeology-top-10-list.html",
+   "summary": "ANNUAL ARCHAEOLOGY LIST WATCH: Top 10 Biblical Archaeology Stories of 2026. Bible History Daily’s year in review (Lauren K. McCormick). PaleoJudaica noted a few of these stories, mostly without substantive commentary. But see my final post of 2026, coming soon. Visit PaleoJudaica daily for the latest news on ancient Judaism and the biblical world.",
+   "date": "2026-12-31",
+   "source": "PaleoJudaica",
+   "category": "manuscritos",
+   "kind": "blog",
+   "peer": false,
+   "tags": []
+  },
+  {
+   "title": "2026 AJR Year in Review",
+   "url": "https://www.ancientjewreview.com/read/2026/12/31/2026-ajr-year-in-review",
+   "summary": "Our ten most-read pieces published this year",
+   "date": "2026-12-31",
+   "source": "Ancient Jew Review",
+   "category": "historia",
+   "kind": "revista",
+   "peer": false,
+   "tags": []
   },
   {
    "title": "What Actually Were Prophets in the Old Testament? (Not what most people think!)",
@@ -1275,6 +1336,22 @@
    "peer": false,
    "tags": [
     "Jesus histórico"
+   ]
+  },
+  {
+   "title": "The Lexical Ranges in the Septuagint of Exodus",
+   "url": "https://doi.org/10.21301/lucida55121a",
+   "summary": "This paper examines several lexical features of Greek Exodus in relation to the long-standing question of the language of the Septuagint. After briefly considering subliterary and translation-induced vocabulary, the paper turns to legal terminology in Exodu 21–22 and to words with literary or poetic colouring, especially in the Song of Moses. The evidence suggests that Greek Exodus is not merely an artless translation into the vernacular, constrained by the underlying Hebrew, but a text in a composite idiom, drawing also on technical and literary resources.",
+   "date": "2026-12-18",
+   "source": "Lucida intervalla",
+   "authors": "Il Akkad",
+   "category": "manuscritos",
+   "kind": "periodico",
+   "peer": true,
+   "tags": [
+    "Antigo Testamento",
+    "Septuaginta",
+    "Línguas antigas"
    ]
   },
   {
